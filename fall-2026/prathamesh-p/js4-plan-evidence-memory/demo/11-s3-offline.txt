@@ -1,0 +1,6 @@
+S3-offline: appended 408 rows; C3 (v1 vs day 2) {'supported': 396, 'insufficient': 4}; C1 corrections 8; A6 refusals 43; GETs 0
+  C3 insufficient: greenhouse-datadog:7487353 location: Dublin, Ireland; United Kingdom, Remote (memory v1, 2 | no location field contains 'Dublin, Ireland; United Kingdom, Remote'; fields: ['Dublin, Ireland; London, United Kingdom', 'Dublin, Ireland',
+  C3 insufficient: greenhouse-datadog:8230620 location: Boston, Massachusetts, USA; California, USA, Remote;  | no location field contains 'Boston, Massachusetts, USA; California, USA, Remote; Colorado, USA, Remote; Denver, Colorado, USA; Massachusetts
+  C3 insufficient: greenhouse-datadog:8238457 location: Illinois, USA, Remote; Texas, USA, Remote (memory v1, | no location field contains 'Illinois, USA, Remote; Texas, USA, Remote'; fields: ['Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, 
+  C3 insufficient: greenhouse-datadog:8334294 location: Amsterdam, The Netherlands; Dublin, Ireland (memory v | no location field contains 'Amsterdam, The Netherlands; Dublin, Ireland'; fields: ['Paris, France', 'Paris, Paris, France', 'Paris']
+  A6 refused re-check of row 11 (C2 greenhouse-datadog:8418996 is new): identical input sha256s  (+42 more)

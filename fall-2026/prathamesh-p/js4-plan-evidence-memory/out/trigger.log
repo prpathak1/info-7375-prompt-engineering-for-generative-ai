@@ -1,0 +1,4 @@
+{"t": "2026-12-06T20:47:20.392825-0500", "event": "trigger_start", "notes_version": 17, "notes_count": 16, "lock_exists": false}
+{"t": "2026-12-06T20:47:20.446013-0500", "event": "crasher_exited", "exit_code": 9, "stdout": "crasher: holding lock, dying", "lock_exists": true}
+{"t": "2026-12-06T20:47:25.618001-0500", "event": "LockBusy", "waited_s": 5.03, "error": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\notes\\NOTES.json.lock is held; not breaking it automatically"}
+{"t": "2026-12-06T20:47:25.620659-0500", "event": "trigger_end", "notes_version": 17, "notes_count": 16, "lock_exists": true, "lock_content": "pid=26748 t=1796608040.4416676"}

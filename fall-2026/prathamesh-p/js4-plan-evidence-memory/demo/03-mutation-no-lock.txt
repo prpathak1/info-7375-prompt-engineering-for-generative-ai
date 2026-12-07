@@ -1,0 +1,16 @@
+======================================================================
+ERROR: test_two_writers_both_read_v3_exactly_one_stale (test_js4.TestMemoryVersionsAndLock.test_two_writers_both_read_v3_exactly_one_stale)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\js4-plan-evidence-memory\tests\test_js4.py", line 324, in test_two_writers_both_read_v3_exactly_one_stale
+    self.assertEqual(a.write(va, self.fact("A"), _after_compare=hook), 4)
+                     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\js4-plan-evidence-memory\memory.py", line 99, in write
+    fd = os.open(snap, os.O_CREAT | os.O_EXCL | os.O_WRONLY)  # a snapshot is never overwritten
+FileExistsError: [Errno 17] File exists: 'C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\state\\_test_tmp_lock_lhip579y\\seen.v4.json'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.017s
+
+FAILED (errors=1)
+failures 0 errors 1

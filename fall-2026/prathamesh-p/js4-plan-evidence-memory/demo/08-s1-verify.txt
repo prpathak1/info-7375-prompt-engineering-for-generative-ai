@@ -1,0 +1,2 @@
+verify.py: run 20261206T202845-ac3f68  agent status=finished exit=0
+verify.py: PASS (counts recomputed from raw, no suspicious drop, hashes match)

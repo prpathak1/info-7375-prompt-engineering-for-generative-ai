@@ -1,0 +1,7 @@
+[redact] found 0 matches
+Extra scan, 2026-12-06 20:48:38 EST (patterns named, not printed):
+  email-local: ./jobwatch.py 
+  email-domain: 
+  full-name-folder: ./redact_paths.py ./tests/hand_label_candidates.json 
+  real-resume: ./.gitignore 
+  email-domain in write-up .md files: 0

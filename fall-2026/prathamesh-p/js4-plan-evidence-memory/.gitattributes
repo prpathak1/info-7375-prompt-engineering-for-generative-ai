@@ -1,0 +1,8 @@
+# Files whose sha256 JS4 records as evidence: store their bytes exactly (no CRLF/LF conversion).
+memory/** -text
+notes/** -text
+traces/** -text
+runs/** -text
+out/** -text
+raw/2026-12-06/** -text
+fixtures/SEEDED-injection-pair.json -text

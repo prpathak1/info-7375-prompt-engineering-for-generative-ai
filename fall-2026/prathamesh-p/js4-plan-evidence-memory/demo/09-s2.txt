@@ -1,0 +1,3 @@
+S2: datadog: day1 392 day2 392 added 36 removed 36 kept 356 dup1 {} dup2 {} relist {'8401334': '7811662'}
+S2: fastly: day1 50 day2 50 added 6 removed 6 kept 44 dup1 {} dup2 {} relist {}
+S2: memory v2; notes v1; out/diff.json

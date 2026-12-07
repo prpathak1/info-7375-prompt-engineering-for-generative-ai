@@ -1,0 +1,1491 @@
+{
+  "run_id": "20261206T202845-ac3f68",
+  "label": null,
+  "started_at": "2026-12-06T20:28:45-0500",
+  "status": "finished",
+  "exit_code": 0,
+  "budgets": {
+    "boards": 4,
+    "requests": 6,
+    "seconds": 120
+  },
+  "boards": [
+    {
+      "board": "greenhouse-datadog",
+      "platform": "greenhouse",
+      "url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
+      "outcome": "ok",
+      "attempts": 1,
+      "attempt_log": [
+        {
+          "n": 1,
+          "http_status": 200,
+          "final_url": "https://boards-api.greenhouse.io/v1/boards/datadog/jobs?content=true",
+          "raw_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-datadog.20261206T202845-ac3f68.a1.json",
+          "fetch_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-datadog.20261206T202845-ac3f68.a1.fetch.txt",
+          "sha256": "03a2f32a68ba8f4b1bafe62767c2ce36a4afcf7bb68295f564d13248344b3d8f",
+          "bytes": 4911401
+        }
+      ],
+      "posting_count": 392,
+      "new_count": 36,
+      "new_ids": [
+        "8418996",
+        "8430192",
+        "8443296",
+        "8414434",
+        "8414272",
+        "8413903",
+        "8417134",
+        "8434351",
+        "8445859",
+        "8414181",
+        "8404440",
+        "8438412",
+        "8437666",
+        "8432127",
+        "8443249",
+        "8288916",
+        "7806043",
+        "7806117",
+        "8440361",
+        "8386438",
+        "8437261",
+        "8435670",
+        "8429524",
+        "8401334",
+        "8443242",
+        "8417709",
+        "8335306",
+        "8442831",
+        "8441588",
+        "8421876",
+        "8413335",
+        "6873775",
+        "8419878",
+        "7442122",
+        "8434672",
+        "8268065"
+      ],
+      "records": [
+        {
+          "posting_id": "8418996",
+          "posting_title": "Commercial Account Executive - France",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Commercial Account Executive - France"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8430192",
+          "posting_title": "Curriculum Manager, Product",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Curriculum Manager, Product"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8443296",
+          "posting_title": "Director, Product Design - Cloud Security",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Director, Product Design - Cloud Security"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8414434",
+          "posting_title": "Enterprise Sales Engineer - Germany",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Enterprise Sales Engineer - Germany"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8414272",
+          "posting_title": "Enterprise Sales Engineer - NorthCentral",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Enterprise Sales Engineer - NorthCentral"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8413903",
+          "posting_title": "Enterprise Sales Engineer - SLED",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Enterprise Sales Engineer - SLED"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8417134",
+          "posting_title": "Field Marketing Manager (Dubai)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Field Marketing Manager (Dubai)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8434351",
+          "posting_title": "Manager, Accounts Payable",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Manager, Accounts Payable"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8445859",
+          "posting_title": "Managing Counsel",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Managing Counsel"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8414181",
+          "posting_title": "Mid Market Account Executive - Thai Market",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Mid Market Account Executive - Thai Market"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8404440",
+          "posting_title": "Principal Partner Manager - Channels (GSI)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Principal Partner Manager - Channels (GSI)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8438412",
+          "posting_title": "Product Manager II, Open Telemetry",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Product Manager II, Open Telemetry"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8437666",
+          "posting_title": "Product Manager II - Real User Monitoring",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Product Manager II - Real User Monitoring"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8432127",
+          "posting_title": "Regional Director, Enterprise Sales",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Regional Director, Enterprise Sales"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8443249",
+          "posting_title": "Regional Manager, Sales Engineering - Key Accounts (Central)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Regional Manager, Sales Engineering - Key Accounts (Central)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8288916",
+          "posting_title": "Research Science Intern (PhD)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": [
+                  {
+                    "phrase": "export control",
+                    "field": "descriptionPlain",
+                    "matched": "export control"
+                  }
+                ]
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Research Science Intern (PhD)"
+              },
+              {
+                "resume_field": "visa.needs_sponsorship",
+                "resume_value": true,
+                "posting_field": "descriptionPlain",
+                "posting_value": "export control"
+              },
+              {
+                "resume_field": "constraints.excluded",
+                "resume_value": "roles restricted to U.S. persons under ITAR/EAR export control",
+                "posting_field": "descriptionPlain",
+                "posting_value": "export control"
+              },
+              {
+                "resume_field": "visa.us_person_for_itar",
+                "resume_value": false,
+                "posting_field": "descriptionPlain",
+                "posting_value": "export control"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "7806043",
+          "posting_title": "Sales Development Representative",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Sales Development Representative"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "7806117",
+          "posting_title": "Sales Development Representative",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Sales Development Representative"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8440361",
+          "posting_title": "Sales Development Representative (Indonesia Market)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Sales Development Representative (Indonesia Market)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8386438",
+          "posting_title": "Sales Engineer 3 (Customer Success)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Sales Engineer 3 (Customer Success)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8437261",
+          "posting_title": "Senior Partner Manager - Channels (Central EMEA)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Partner Manager - Channels (Central EMEA)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8435670",
+          "posting_title": "Senior Partner Manager - Channels (Global/India GSI)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Partner Manager - Channels (Global/India GSI)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8429524",
+          "posting_title": "Senior Product Solutions Architect, APM",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Product Solutions Architect, APM"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8401334",
+          "posting_title": "Senior Sales Engineer",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Sales Engineer"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8443242",
+          "posting_title": "Senior Sales Engineer - Key Accounts",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Sales Engineer - Key Accounts"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8417709",
+          "posting_title": "Senior Sales Engineer - SoCal",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Sales Engineer - SoCal"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8335306",
+          "posting_title": "Senior UX Researcher, Core Pillars",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior UX Researcher, Core Pillars"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8442831",
+          "posting_title": "Staff Product Manager, Developer Products",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Staff Product Manager, Developer Products"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8441588",
+          "posting_title": "Staff Software Engineer - Transactional Storage ",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Staff Software Engineer - Transactional Storage "
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8421876",
+          "posting_title": "Strategic Account Executive",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Strategic Account Executive"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8413335",
+          "posting_title": "Strategic Account Executive",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Strategic Account Executive"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "6873775",
+          "posting_title": "Strategic Account Executive",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Strategic Account Executive"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8419878",
+          "posting_title": "Strategic Account Executive",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Strategic Account Executive"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "7442122",
+          "posting_title": "Strategic Account Executive (Hong Kong Market)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Strategic Account Executive (Hong Kong Market)"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8434672",
+          "posting_title": "Talent Engagement Marketing Manager",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Talent Engagement Marketing Manager"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8268065",
+          "posting_title": "Technical Program Manager, Technical Solutions",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Technical Program Manager, Technical Solutions"
+              }
+            ]
+          }
+        }
+      ],
+      "previous_state_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\state\\history\\greenhouse-datadog.before-20261206T202845-ac3f68.json",
+      "state_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\state\\greenhouse-datadog.json",
+      "raw_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-datadog.20261206T202845-ac3f68.a1.json",
+      "baseline": false
+    },
+    {
+      "board": "greenhouse-fastly",
+      "platform": "greenhouse",
+      "url": "https://boards-api.greenhouse.io/v1/boards/fastly/jobs?content=true",
+      "outcome": "ok",
+      "attempts": 1,
+      "attempt_log": [
+        {
+          "n": 1,
+          "http_status": 200,
+          "final_url": "https://boards-api.greenhouse.io/v1/boards/fastly/jobs?content=true",
+          "raw_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-fastly.20261206T202845-ac3f68.a1.json",
+          "fetch_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-fastly.20261206T202845-ac3f68.a1.fetch.txt",
+          "sha256": "eb3f72bde66eaf1742a552486cfc4e401f4a9974d650e19c7f67bacdf252b1f6",
+          "bytes": 965360
+        }
+      ],
+      "posting_count": 50,
+      "new_count": 6,
+      "new_ids": [
+        "8446667",
+        "8430271",
+        "8431214",
+        "8441910",
+        "8412456",
+        "8412485"
+      ],
+      "records": [
+        {
+          "posting_id": "8446667",
+          "posting_title": "Customer Solutions Engineer",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [
+                  "BGP",
+                  "DNS",
+                  "routing",
+                  "load balancing"
+                ],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Customer Solutions Engineer"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "BGP",
+                "posting_field": "descriptionPlain",
+                "posting_value": "BGP"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "DNS",
+                "posting_field": "descriptionPlain",
+                "posting_value": "DNS"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "routing",
+                "posting_field": "descriptionPlain",
+                "posting_value": "routing"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "load balancing",
+                "posting_field": "descriptionPlain",
+                "posting_value": "Load Balancing"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8430271",
+          "posting_title": "Executive Assistant, Engineering",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Executive Assistant, Engineering"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8431214",
+          "posting_title": "Senior Program Manager, Network Infrastructure",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 3 (skills): 0 of 2 required skills.networking terms matched",
+            "gate_results": {
+              "title": {
+                "decision": "include",
+                "reason": "network role title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Program Manager, Network Infrastructure"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8441910",
+          "posting_title": "Senior Security Architect (FedRAMP)",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [
+                  "BGP",
+                  "routing"
+                ],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Security Architect (FedRAMP)"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "BGP",
+                "posting_field": "descriptionPlain",
+                "posting_value": "BGP"
+              },
+              {
+                "resume_field": "skills.networking",
+                "resume_value": "routing",
+                "posting_field": "descriptionPlain",
+                "posting_value": "routing"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8412456",
+          "posting_title": "Senior Security Engineer - Vulnerability Management",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Senior Security Engineer - Vulnerability Management"
+              }
+            ]
+          }
+        },
+        {
+          "posting_id": "8412485",
+          "posting_title": "Staff Security Engineer - Application Security",
+          "record": {
+            "label": "record",
+            "verdict": "not_relevant",
+            "needs_human": false,
+            "reason": "Gate 1 (title) exclude: no 'network' in title",
+            "gate_results": {
+              "title": {
+                "decision": "exclude",
+                "reason": "no 'network' in title"
+              },
+              "authorization": {
+                "hits": []
+              },
+              "skills": {
+                "matched": [],
+                "threshold": 2
+              }
+            },
+            "citations": [
+              {
+                "resume_field": "target.soc_code",
+                "resume_value": "15-1241",
+                "posting_field": "text",
+                "posting_value": "Staff Security Engineer - Application Security"
+              }
+            ]
+          }
+        }
+      ],
+      "previous_state_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\state\\history\\greenhouse-fastly.before-20261206T202845-ac3f68.json",
+      "state_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\state\\greenhouse-fastly.json",
+      "raw_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\raw\\2026-12-06\\greenhouse-fastly.20261206T202845-ac3f68.a1.json",
+      "baseline": false
+    }
+  ],
+  "escalations": [],
+  "not_attempted": [],
+  "requests_used": 2,
+  "seconds_used": 1.065,
+  "verify_reminder": "verify.py has NOT run. 'finished' only means every board reached a terminal outcome inside budget; it does not mean the result is right (GATE section 1). Run: python -I verify.py <this report>",
+  "trace_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\traces\\20261206T202845-ac3f68.jsonl",
+  "report_file": "C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js4-plan-evidence-memory\\runs\\20261206T202845-ac3f68-finished.json",
+  "refused_repeats": [],
+  "ended_at": "2026-12-06T20:28:46-0500"
+}

@@ -1,0 +1,58 @@
+S3: memory v3 (C1 listing states)
+S3: C1 contradicted gone         greenhouse-datadog:6185452 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/6185452 -> 404 at 2026-12-06T20:28:56-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:6522865 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/6522865 -> 404 at 2026-12-06T20:28:56-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7439152 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7439152 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7439573 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7439573 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7496237 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7496237 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7645709 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7645709 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7785319 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7785319 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 contradicted gone         greenhouse-datadog:7939294 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/7939294 -> 404 at 2026-12-06T20:28:57-0500: postin
+S3: C1 supported                 greenhouse-datadog:1497543 is live | GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs/1497543 -> 200 at 2026-12-06T20:28:57-0500
+S3: C1 supported                 greenhouse-fastly:7733190 is live | GET https://boards-api.greenhouse.io/v1/boards/fastly/jobs/7733190 -> 200 at 2026-12-06T20:28:57-0500
+S3: C2 supported                 greenhouse-datadog:8418996 is new | id 8418996 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8430192 is new | id 8430192 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8443296 is new | id 8443296 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8414434 is new | id 8414434 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8414272 is new | id 8414272 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8413903 is new | id 8413903 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8417134 is new | id 8417134 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8434351 is new | id 8434351 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8445859 is new | id 8445859 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8414181 is new | id 8414181 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8404440 is new | id 8404440 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8438412 is new | id 8438412 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8437666 is new | id 8437666 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8432127 is new | id 8432127 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8443249 is new | id 8443249 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8288916 is new | id 8288916 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:7806043 is new | id 7806043 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:7806117 is new | id 7806117 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8440361 is new | id 8440361 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8386438 is new | id 8386438 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8437261 is new | id 8437261 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8435670 is new | id 8435670 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8429524 is new | id 8429524 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8401334 is new | id 8401334 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8443242 is new | id 8443242 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8417709 is new | id 8417709 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8335306 is new | id 8335306 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8442831 is new | id 8442831 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8441588 is new | id 8441588 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8421876 is new | id 8421876 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8413335 is new | id 8413335 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:6873775 is new | id 6873775 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8419878 is new | id 8419878 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:7442122 is new | id 7442122 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8434672 is new | id 8434672 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-datadog:8268065 is new | id 8268065 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8446667 is new | id 8446667 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8430271 is new | id 8430271 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8431214 is new | id 8431214 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8441910 is new | id 8441910 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8412456 is new | id 8412456 is in day 2 and not in day 1
+S3: C2 supported                 greenhouse-fastly:8412485 is new | id 8412485 is in day 2 and not in day 1
+S3: C3 supported                 location: Boston, Massachusetts, USA | quote: 'Boston, Massachusetts, USA'
+S3: C3 supported                 location: Denver, CO; San Francisco, CA | quote: 'Denver, CO; San Francisco, CA'
+S3: C6 supported                 summary counts {'greenhouse-datadog': 392, 'greenhouse-fastl | greenhouse-datadog: trace 392 = summary 392; greenhouse-fastly: trace 50 = summary 50
+S3: C6 contradicted              summary counts {'SEEDED-board': 99} | SEEDED-board: trace 42 but summary 99
+S3: posting GETs used 10/10

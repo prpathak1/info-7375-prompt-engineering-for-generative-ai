@@ -1,0 +1,7 @@
+[redact] found 0 matches
+Extra scan, 2026-12-06 20:44:30 EST. Counts of files outside the write-up .md files matching each pattern; the patterns are named here, not printed:
+  email-local: ./jobwatch.py 
+  email-domain: 
+  full-name-folder: ./redact_paths.py ./tests/hand_label_candidates.json 
+  real-resume: ./.gitignore 
+  Notes: email-local matches jobwatch.py lines 224-225, a public GitHub username in a code citation inherited unchanged from JS3 (no email). full-name-folder matches redact_paths.py (its own pattern) and tests/hand_label_candidates.json (prose, inherited from JS3). resume.json matches .gitignore only (the exclusion rule). No real resume file present: fixtures/ holds resume.fictional.json and SEEDED-injection-pair.json.
