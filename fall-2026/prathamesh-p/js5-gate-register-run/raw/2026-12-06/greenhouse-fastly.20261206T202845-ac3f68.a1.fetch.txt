@@ -1,0 +1,14 @@
+file=greenhouse-fastly.20261206T202845-ac3f68.a1.json
+board=greenhouse-fastly
+platform=greenhouse
+url=https://boards-api.greenhouse.io/v1/boards/fastly/jobs?content=true
+final_url=https://boards-api.greenhouse.io/v1/boards/fastly/jobs?content=true
+attempt=1
+http_status=200
+bytes=965360
+sha256=eb3f72bde66eaf1742a552486cfc4e401f4a9974d650e19c7f67bacdf252b1f6
+parsed=yes
+fetched_utc=2026-12-07T01:28:46Z
+fetched_local=Sun Dec 06 20:28:46 Eastern Standard Time 2026
+run_id=20261206T202845-ac3f68
+label=None

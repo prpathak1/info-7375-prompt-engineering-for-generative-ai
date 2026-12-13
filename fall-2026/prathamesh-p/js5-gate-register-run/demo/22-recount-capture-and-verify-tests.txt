@@ -1,0 +1,7 @@
+Sun Dec 13 15:02:52 EST 2026
+--- capture tests:
+Ran 6 tests in 0.052s
+OK
+--- verify_release tests:
+Ran 9 tests in 0.024s
+OK

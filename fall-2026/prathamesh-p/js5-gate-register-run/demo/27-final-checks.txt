@@ -1,0 +1,15 @@
+Sun Dec 13 15:19:52 EST 2026
+=== suite
+Ran 306 tests in 14.903s
+OK
+=== plan_check
+plan_check: OK order=S0 -> S1 -> S2 -> S3 -> S4 -> S5
+=== check_claims
+[check_claims] live=20 unsupported=0 removed=2 -> CLAIM-GRAPH.md
+=== check_links
+[check_links] files=19 links=78 problems=0 -> PASS
+=== privacy
+[redact] found 0 matches
+./jobwatch.py
+(email scan done)
+Sun Dec 13 15:20:19 EST 2026

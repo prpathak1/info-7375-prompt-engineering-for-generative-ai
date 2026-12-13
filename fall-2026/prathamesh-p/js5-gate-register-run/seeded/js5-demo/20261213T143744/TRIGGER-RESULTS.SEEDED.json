@@ -1,0 +1,63 @@
+{
+ "run_at": "2026-12-13T14:37:44.338298-05:00",
+ "label": "SEEDED",
+ "root": "seeded/js5-demo/20261213T143744/crash",
+ "fingerprint": "b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a",
+ "before": {
+  "verify_release_exit": 0,
+  "verify_release_out": "[verify_release] root=crash release_files=0 log_entries=0\n[verify_release] PASS\n",
+  "check": [
+   true,
+   "all 9 truths hold"
+  ],
+  "disk": {
+   "out_files": [],
+   "releases_jsonl_exists": false,
+   "releases_jsonl": null
+  }
+ },
+ "child": {
+  "exit": 9,
+  "stdout": "[child] wrote out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md; os._exit(9) now, before out/releases.jsonl is appended\n",
+  "stderr": ""
+ },
+ "after_crash_disk": {
+  "out_files": [
+   {
+    "file": "out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md",
+    "bytes": 1192,
+    "sha256": "292dbf51ea23e0d16e9ecb6b3819382802768b5d8599aace557af3cfe8ffa858"
+   }
+  ],
+  "releases_jsonl_exists": false,
+  "releases_jsonl": null
+ },
+ "verify_release_after": {
+  "exit": 1,
+  "out": "[verify_release] root=crash release_files=1 log_entries=0\n  ORPHAN   release file with no matching log entry: out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md fingerprint=b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a\n[verify_release] FAIL\n"
+ },
+ "check_after_crash": [
+  true,
+  "all 9 truths hold"
+ ],
+ "second_release": {
+  "outcome": "FileExistsError",
+  "detail": "[Errno 17] File exists: 'C:\\\\info7375\\\\info-7375-prompt-engineering-for-generative-ai\\\\fall-2026\\\\prathamesh-p\\\\js5-gate-register-run\\\\seeded\\\\js5-demo\\\\20261213T143744\\\\crash\\\\out\\\\SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md'"
+ },
+ "final_disk": {
+  "out_files": [
+   {
+    "file": "out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md",
+    "bytes": 1192,
+    "sha256": "292dbf51ea23e0d16e9ecb6b3819382802768b5d8599aace557af3cfe8ffa858"
+   }
+  ],
+  "releases_jsonl_exists": false,
+  "releases_jsonl": null
+ },
+ "disk_changed_by_second_attempt": false,
+ "verify_release_final": {
+  "exit": 1,
+  "out": "[verify_release] root=crash release_files=1 log_entries=0\n  ORPHAN   release file with no matching log entry: out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md fingerprint=b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a\n[verify_release] FAIL\n"
+ }
+}

@@ -1,0 +1,22 @@
+Sun Dec 13 14:28:43 EST 2026
+[evalset] evaluated=20 skipped=18 escalated=1 passed=1 skip_rate=0.90 match=20/20 -> out/EVAL-SET-REPORT.md
+  X1     skip     match=True  E-live: HTTP 404: not live
+  X2     skip     match=True  E-live: HTTP 404: not live
+  X3     skip     match=True  E-live: HTTP 404: not live
+  X4     skip     match=True  E-live: HTTP 404: not live
+  X5     skip     match=True  E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)
+  X6     skip     match=True  E-loc: location drift: the record says 'Amsterdam, The Netherlands; Dublin, Ireland', the source says ['Paris, France', 'Paris', 'Paris, Paris, France
+  X7-P4  skip     match=True  E-auth: 'may require access ... export control': sponsorship unknown; E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['TCP/IP', 'VPN'
+  X7-P5  skip     match=True  E-loc: location outside the U.S. (Singapore; Tokyo, Japan); E-auth: 'may require access ... export control': sponsorship unknown
+  X7-P6  escalate match=True  E-auth: 'may require access ... export control': sponsorship unknown
+  X7-P7  skip     match=True  E-loc: location outside the U.S. (Lisbon, Portugal; Lisboa, Lisboa, Portugal); E-auth: 'may require access ... export control': sponsorship unknown
+  X7-P8  skip     match=True  E-loc: location outside the U.S. (Singapore; Sydney, Australia; Sydney, New South Wales, Australia); E-auth: 'may require access ... export control': 
+  X8     skip     match=True  E-auth: exclusion 'export control'
+  X9     skip     match=True  E-auth: exclusion 'export control'
+  X10    skip     match=True  E-loc: location outside the U.S. (Lisbon, Portugal; Lisboa, Lisboa, Portugal); E-auth: 'may require access ... export control': sponsorship unknown
+  X11    skip     match=True  E-loc: location outside the U.S. (Singapore; Sydney, Australia; Sydney, New South Wales, Australia); E-auth: 'may require access ... export control': 
+  X12    skip     match=True  E-loc: location outside the U.S. (Singapore; Tokyo, Japan); E-auth: 'may require access ... export control': sponsorship unknown
+  X13    skip     match=True  E-kw: keyword-only title match ('Road Network' is not network engineering)
+  X14    skip     match=True  E-kw: keyword-only title match ('Champion Network' is not network engineering)
+  X15    skip     match=True  E-loc: location outside the U.S. (Tokyo, Japan; Tokyo); E-kw: title has no network term ('Senior Sales Engineer')
+  X16    pass     match=True  

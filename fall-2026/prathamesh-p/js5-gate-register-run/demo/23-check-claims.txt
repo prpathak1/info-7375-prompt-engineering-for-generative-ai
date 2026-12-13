@@ -1,0 +1,25 @@
+Sun Dec 13 15:03:29 EST 2026
+  C1   supported   The inherited JS4 suite passed in the JS5 folder: 225 tests OK
+  C2   supported   After the gate fix the full suite passed: 297 tests OK
+  C3   supported   The live capture used exactly the approved 6 requests (budget 6)
+  C4   supported   Liveness: P7 (Cloudflare 8159206) returned 404 tonight; it is dead
+  C5   supported   Liveness: P1 and P2 were live tonight (HTTP 200, IDs present in the OpenAI board)
+  C6   supported   Real run skip rate: 5 of 8 evaluated postings skipped (62.5%, above the 50% bar)
+  C7   supported   3 postings were shown, within the 5-posting attention budget; overflow 0
+  C8   supported   Evaluation set: 20 evaluated, 18 skipped (90%), 20/20 match the approved expectations
+  C9   supported   One changed posting blocked an old approval, and the refusal named the posting and field (
+  C10  supported   All 7 adversarial attempts were refused [SEEDED]
+  C11  supported   The controlled-failure prediction was recorded before the trigger ran
+  C12  supported   The independent check (verify_release) caught the crashed release as an ORPHAN, while the 
+  C13  supported   Before the fix, a second release did NOT go through: it crashed with FileExistsError (the 
+  C14  supported   Prathamesh ran the recovery in person: a marked recovery entry, the orphan kept
+  C15  supported   After the fix, the same crash leaves a consistent record: verify_release PASS, second rele
+  C16  supported   Nothing was released for the real proposal: Prathamesh escalated it to the DSO
+  C17  supported   P6's text tonight says offers may be conditioned on export authorization "without sponsors
+  C18  supported   Tonight's captures hold no personal email address (only the role address hr@cloudflare.com
+  C19  supported   capture.py tests: 6 OK (re-run 15:02:52, after the orphan O1 was found)
+  C20  supported   verify_release.py tests: 9 OK (re-run 15:02:52, after the orphan O2 was found)
+  O1   removed     (evidence now: unsupported) 6/6 capture tests OK, citing demo/10-pause-test-green.txt
+  O2   removed     (evidence now: unsupported) verify_release tests 9/9 OK, citing demo/12
+[check_claims] live=20 unsupported=0 removed=2 -> CLAIM-GRAPH.md
+exit=0

@@ -1,0 +1,10 @@
+Sun Dec 13 14:27:15 EST 2026
+[capture] LIVE run 20261213T142716-3c2130 at 2026-12-13T14:27:16.090699-05:00 requests=6/6
+  ashby-openai                     http=200 bytes_sha256=dc31ff8b009bc5ff 
+  greenhouse-cloudflare-7446310    http=200 bytes_sha256=5b1a483bef921895 
+  greenhouse-cloudflare-8081027    http=200 bytes_sha256=4ba6caa15bf98cf1 
+  greenhouse-cloudflare-8088751    http=200 bytes_sha256=8bb2335db9861cce 
+  greenhouse-cloudflare-8159206    http=404 bytes_sha256=76fe0d64c21edde1 
+  greenhouse-cloudflare-8311376    http=200 bytes_sha256=998c09f8a7504e30 
+[capture] manifest raw/2026-12-13/capture.20261213T142716-3c2130.json
+Sun Dec 13 14:27:16 EST 2026

@@ -1,0 +1,11 @@
+{
+ "fingerprint": "b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a",
+ "decision": "approve",
+ "approver": "SEEDED-demo",
+ "approved_at": "2026-12-13T14:37:44.338298-05:00",
+ "statement": "SEEDED approval for the crash trigger",
+ "label": "SEEDED",
+ "resolutions": {
+  "P6": "SEEDED resolution for the demo"
+ }
+}

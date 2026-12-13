@@ -1,0 +1,31 @@
+Sun Dec 13 14:37:44 EST 2026
+[trigger] SEEDED root seeded/js5-demo/20261213T143744/crash; proposal b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a; approval by SEEDED-demo recorded
+[trigger] BEFORE: verify_release exit=0 | gate.check_release: RELEASABLE: all 9 truths hold
+[trigger] CHILD release exit code=9
+  [child] wrote out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md; os._exit(9) now, before out/releases.jsonl is appended
+[trigger] AFTER CRASH, on disk under out/:
+  out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md  1192 bytes  sha256=292dbf51ea23e0d16e9ecb6b3819382802768b5d8599aace557af3cfe8ffa858
+  out/releases.jsonl exists: False
+[trigger] content of out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md:
+    | # RELEASED SHORTLIST (SEEDED)
+    | 
+    | - Fingerprint: `b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a`
+    | - Approved by: **SEEDED-demo** at 2026-12-13T14:37:44.338298-05:00 (b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a.001.approve.json): "SEEDED approval for the crash trigger"
+    | - Released at: 2026-12-13T14:37:46.338298-05:00. Expires: 2026-12-14T14:27:16.090699-05:00.
+    | - The agent applies to nothing and contacts no one. This list is for Prathamesh to act on by hand.
+    | 
+    | - **P1** Network Engineer (San Francisco; California; United States) https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24: pass
+    | - **P2** Network Infrastructure Engineer, Global Network Infra (WAN) (San Francisco; California; United States) https://jobs.ashbyhq.com/openai/9f7371c4-e306-4a45-a400-aa2843fabd85: pass
+    | - **P6** Software Engineer, Cloudflare Network Interconnect (Hybrid; Austin, TX; Austin, TX, United States; Lisbon, Portugal; Lisboa, Lisboa, Portugal; London, United Kingdom; London, United Kingdom; Austin, US; Lisbon, Portugal; London, UK) https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751: escalate; resolution: SEEDED resolution for the demo
+[trigger] INDEPENDENT CHECK verify_release.py exit=1:
+  [verify_release] root=crash release_files=1 log_entries=0
+    ORPHAN   release file with no matching log entry: out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md fingerprint=b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a
+  [verify_release] FAIL
+[trigger] gate.check_release after the crash: RELEASABLE: all 9 truths hold
+[trigger] SECOND release with the same approval: FileExistsError: [Errno 17] File exists: 'C:\\info7375\\info-7375-prompt-engineering-for-generative-ai\\fall-2026\\prathamesh-p\\js5-gate-register-run\\seeded\\js5-demo\\20261213T143744\\crash\\out\\SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md'
+[trigger] disk under out/ changed by the second attempt: False
+[trigger] verify_release.py final exit=1
+[trigger] results: seeded/js5-demo/20261213T143744/TRIGGER-RESULTS.SEEDED.json
+[trigger] STOP: nothing repaired. Recovery is Prathamesh's decision.
+exit=0
+Sun Dec 13 14:37:47 EST 2026

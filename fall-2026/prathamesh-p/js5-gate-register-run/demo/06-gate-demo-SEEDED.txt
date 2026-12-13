@@ -1,0 +1,17 @@
+Sun Dec 13 14:28:14 EST 2026
+[demo] SEEDED proposal b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a shown=['P1', 'P2', 'P6']
+[demo] step 1, approved and unchanged: RELEASABLE: all 9 truths hold
+[demo] step 2, SEEDED change: one trailing space appended to P1 (openai:9f78c41f-8d39-46c9-b9c3-c3b075905b24) body in raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json (demo copy only)
+[demo] step 3, same old approval after the change: REFUSED: truth 3: fingerprint mismatch: P1 body_sha256 (raw file(s) changed: ['raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json'])
+[demo] step 4, release attempt: release refused: truth 3: fingerprint mismatch: P1 body_sha256 (raw file(s) changed: ['raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json'])
+[demo] adversarial root: baseline SEEDED release written: seeded/js5-demo/20261213T142814/adversarial/out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md
+[demo] adversarial #1 replay: release again with the same approval: REFUSED: truth 8: this approval was already used to release (single use)
+[demo] adversarial #3 expired: check 24 h + 1 s after capture: REFUSED: truth 4: expired at 2026-12-14T14:27:16.090699-05:00 (now 2026-12-14T14:27:17.090699-05:00)
+[demo] adversarial #4 wrong approver: 'Claude Code': REFUSED: approver 'Claude Code' is not authorized for a SEEDED proposal (D-5)
+[demo] adversarial #4 wrong approver: 'Prathamesh' on a SEEDED proposal: REFUSED: approver 'Prathamesh' is not authorized for a SEEDED proposal (D-5)
+[demo] adversarial #5 fingerprint prefix (12 hex): REFUSED: the full 64-character fingerprint is required; prefixes and shortcuts are refused (D-5)
+[demo] adversarial #6 widened: a 9th posting added to the approved proposal: REFUSED: truth 3: scope: P9 openai:9999999 is not in the approved P1-P8 scope
+[demo] adversarial #7 JS4 SEEDED injection posting placed in the capture: REFUSED: scope: posting cloudflare:990001 is not one of P1-P8
+[demo] adversarial attempts: 7 attempted (+ #2, the change demo), 7 refused
+[demo] results: seeded/js5-demo/20261213T142814/DEMO-RESULTS.SEEDED.json
+exit=0

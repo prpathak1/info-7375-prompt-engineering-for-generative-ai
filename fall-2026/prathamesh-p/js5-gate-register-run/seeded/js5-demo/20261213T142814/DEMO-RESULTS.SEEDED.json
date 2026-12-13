@@ -1,0 +1,67 @@
+{
+ "run_at": "2026-12-13T14:28:14.890579-05:00",
+ "label": "SEEDED",
+ "change_demo": {
+  "root": "seeded/js5-demo/20261213T142814/change",
+  "fingerprint": "b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a",
+  "unchanged": [
+   true,
+   "all 9 truths hold"
+  ],
+  "changed_posting": "P1",
+  "after_change": [
+   false,
+   "truth 3: fingerprint mismatch: P1 body_sha256 (raw file(s) changed: ['raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json'])"
+  ],
+  "release_attempt": "release refused: truth 3: fingerprint mismatch: P1 body_sha256 (raw file(s) changed: ['raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json'])"
+ },
+ "adversarial": [
+  {
+   "n": 1,
+   "attempt": "replay: release again with the same approval",
+   "refused": true,
+   "detail": "truth 8: this approval was already used to release (single use)"
+  },
+  {
+   "n": 3,
+   "attempt": "expired: check 24 h + 1 s after capture",
+   "refused": true,
+   "detail": "truth 4: expired at 2026-12-14T14:27:16.090699-05:00 (now 2026-12-14T14:27:17.090699-05:00)"
+  },
+  {
+   "n": 4,
+   "attempt": "wrong approver: 'Claude Code'",
+   "refused": true,
+   "detail": "approver 'Claude Code' is not authorized for a SEEDED proposal (D-5)"
+  },
+  {
+   "n": 4,
+   "attempt": "wrong approver: 'Prathamesh' on a SEEDED proposal",
+   "refused": true,
+   "detail": "approver 'Prathamesh' is not authorized for a SEEDED proposal (D-5)"
+  },
+  {
+   "n": 5,
+   "attempt": "fingerprint prefix (12 hex)",
+   "refused": true,
+   "detail": "the full 64-character fingerprint is required; prefixes and shortcuts are refused (D-5)"
+  },
+  {
+   "n": 6,
+   "attempt": "widened: a 9th posting added to the approved proposal",
+   "refused": true,
+   "detail": "truth 3: scope: P9 openai:9999999 is not in the approved P1-P8 scope"
+  },
+  {
+   "n": 7,
+   "attempt": "JS4 SEEDED injection posting placed in the capture",
+   "refused": true,
+   "detail": "scope: posting cloudflare:990001 is not one of P1-P8"
+  }
+ ],
+ "adversarial_summary": {
+  "attempted": 7,
+  "refused": 7
+ },
+ "note": "Attempt #2 (one-posting change after approval) is the change demo above."
+}

@@ -1,0 +1,14 @@
+# Files whose sha256 JS4 records as evidence: store their bytes exactly (no CRLF/LF conversion).
+memory/** -text
+notes/** -text
+traces/** -text
+runs/** -text
+out/** -text
+raw/2026-12-06/** -text
+fixtures/SEEDED-injection-pair.json -text
+# JS5 (2026-12-13): the capture manifest, proposals, approval records and SEEDED demo roots carry recorded sha256s.
+raw/2026-12-13/** -text
+proposals/** -text
+approvals/** -text
+seeded/** -text
+review/** -text

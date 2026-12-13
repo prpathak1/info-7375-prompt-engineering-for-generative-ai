@@ -1,0 +1,10 @@
+{
+ "fingerprint": "3609485fe58b0d8bc06fb4176586b1f3a37be7ac4b747e9db692de021562ceec",
+ "decision": "escalate",
+ "approver": "Prathamesh",
+ "approved_at": "2026-12-13T14:49:05.763870-05:00",
+ "statement": "I opened P1, P2 and P6. P1 and P2 look like real fits, but the approval covers all three and P6's export-control sentence cannot be resolved tonight, so I am not releasing this list.",
+ "label": "REAL",
+ "escalate_to": "international student office (DSO)",
+ "question": "Can an F-1 student on OPT be hired for a role whose posting says it may require access to information protected under U.S. export control laws (EAR), when the employer will not sponsor an export license?"
+}

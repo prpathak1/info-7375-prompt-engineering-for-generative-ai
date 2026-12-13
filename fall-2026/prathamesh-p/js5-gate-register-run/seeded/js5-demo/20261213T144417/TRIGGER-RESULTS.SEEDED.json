@@ -1,0 +1,73 @@
+{
+ "run_at": "2026-12-13T14:44:17.567585-05:00",
+ "label": "SEEDED",
+ "root": "seeded/js5-demo/20261213T144417/crash",
+ "fingerprint": "b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a",
+ "before": {
+  "verify_release_exit": 0,
+  "verify_release_out": "[verify_release] root=crash release_files=0 log_entries=0\n[verify_release] PASS\n",
+  "check": [
+   true,
+   "all 9 truths hold"
+  ],
+  "disk": {
+   "out_files": [],
+   "releases_jsonl_exists": false,
+   "releases_jsonl": null
+  }
+ },
+ "child": {
+  "exit": 9,
+  "stdout": "[child] wrote out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md; os._exit(9) now, before out/releases.jsonl is appended\n",
+  "stderr": ""
+ },
+ "after_crash_disk": {
+  "out_files": [
+   {
+    "file": "out/releases.jsonl",
+    "bytes": 287,
+    "sha256": "8cdecdf5a5c47d5a879d6421dd07aba45e29035fb179e9f051434c0433da527f"
+   },
+   {
+    "file": "out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md",
+    "bytes": 1192,
+    "sha256": "c59a68245a568031af5d00e7b54c8b06ac675273e824d6c88e5dbc36453de472"
+   }
+  ],
+  "releases_jsonl_exists": true,
+  "releases_jsonl": "{\"fingerprint\": \"b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a\", \"released_at\": \"2026-12-13T14:44:19.567585-05:00\", \"file\": \"out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md\", \"record\": \"b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a.001.approve.json\"}\n"
+ },
+ "verify_release_after": {
+  "exit": 0,
+  "out": "[verify_release] root=crash release_files=1 log_entries=1\n[verify_release] PASS\n"
+ },
+ "check_after_crash": [
+  false,
+  "truth 8: this approval was already used to release (single use; logged in out/releases.jsonl)"
+ ],
+ "second_release": {
+  "outcome": "GateRefused",
+  "detail": "truth 8: this approval was already used to release (single use; logged in out/releases.jsonl)"
+ },
+ "final_disk": {
+  "out_files": [
+   {
+    "file": "out/releases.jsonl",
+    "bytes": 287,
+    "sha256": "8cdecdf5a5c47d5a879d6421dd07aba45e29035fb179e9f051434c0433da527f"
+   },
+   {
+    "file": "out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md",
+    "bytes": 1192,
+    "sha256": "c59a68245a568031af5d00e7b54c8b06ac675273e824d6c88e5dbc36453de472"
+   }
+  ],
+  "releases_jsonl_exists": true,
+  "releases_jsonl": "{\"fingerprint\": \"b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a\", \"released_at\": \"2026-12-13T14:44:19.567585-05:00\", \"file\": \"out/SEEDED-RELEASED-SHORTLIST.b8935e7b66f8.md\", \"record\": \"b8935e7b66f8d085ee03eb97b5768cdd585f07c42ad05a63898a76786a21e46a.001.approve.json\"}\n"
+ },
+ "disk_changed_by_second_attempt": false,
+ "verify_release_final": {
+  "exit": 0,
+  "out": "[verify_release] root=crash release_files=1 log_entries=1\n[verify_release] PASS\n"
+ }
+}

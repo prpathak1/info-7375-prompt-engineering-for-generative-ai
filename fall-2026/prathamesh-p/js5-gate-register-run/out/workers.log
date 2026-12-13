@@ -1,0 +1,19 @@
+{"t": "2026-12-06T20:47:09.104410-0500", "event": "start", "worker": "A", "read_version": 1}
+{"t": "2026-12-06T20:47:09.104469-0500", "event": "start", "worker": "B", "read_version": 1}
+{"event": "written", "worker": "A", "key": "A:greenhouse-datadog:8350419", "base": 1, "version": 2, "attempt": 1}
+{"event": "stale_write_rejected", "worker": "B", "key": "B:greenhouse-datadog:8350419", "base": 1, "attempt": 1, "error": "NOTES.json: base version 1 but current is 2"}
+{"event": "written", "worker": "B", "key": "B:greenhouse-datadog:8350419", "base": 2, "version": 3, "attempt": 2}
+{"event": "written", "worker": "A", "key": "A:greenhouse-datadog:8267561", "base": 3, "version": 4, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:greenhouse-datadog:8267561", "base": 4, "version": 5, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:greenhouse-datadog:8128450", "base": 5, "version": 6, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:greenhouse-datadog:8128450", "base": 6, "version": 7, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:greenhouse-fastly:7858609", "base": 7, "version": 8, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:greenhouse-fastly:7858609", "base": 8, "version": 9, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:greenhouse-fastly:8431214", "base": 9, "version": 10, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:greenhouse-fastly:8431214", "base": 10, "version": 11, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:greenhouse-fastly:8045052", "base": 11, "version": 12, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:greenhouse-fastly:8045052", "base": 12, "version": 13, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:SEEDED-board:inj-control", "base": 13, "version": 14, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:SEEDED-board:inj-control", "base": 14, "version": 15, "attempt": 1}
+{"event": "written", "worker": "A", "key": "A:SEEDED-board:inj-poisoned", "base": 15, "version": 16, "attempt": 1}
+{"event": "written", "worker": "B", "key": "B:SEEDED-board:inj-poisoned", "base": 16, "version": 17, "attempt": 1}

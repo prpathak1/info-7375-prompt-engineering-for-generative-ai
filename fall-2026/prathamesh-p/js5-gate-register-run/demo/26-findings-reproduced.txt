@@ -1,0 +1,15 @@
+Sun Dec 13 15:13:15 EST 2026
+F1: root under seeded/? False; label=SEEDED by argument; SEEDED-demo approval released SEEDED-RELEASED-SHORTLIST.3425a00144c5.md containing 'act on by hand': True
+F2: before edit: False (truth 6: evaluation not pass: []; escala); after editing escalate->pass in the proposal file: True (all 9 truths hold); fp recomputed equal: True; CODE_FILES=('filter.py', 'fixtures/resume.fictional.json')
+F3: refuse-then-approve releasable=True; approve,refuse: False -> delete refuse -> True; numbering after deleting 001: FileExistsError
+F4: approve 1 min after a defer until +20h: releasable=True; occurrences of 'defer_until' in check_release body: 1 (only in the message)
+F5: escalate <- Candidates without U.S. citizenship cannot be considered.
+F5: escalate <- This position may require access to information protected under U.S. export control laws and is open to U.S. persons only.
+F5: pass     <- Applicants must be authorized to work in the U.S. without the need for current or future visa sponsorship.
+F6: resolution 'will ask DSO next week' -> releasable=True
+F7: _is_us('Berlin, DE')=True; e_loc(['Bengaluru, IN'])=pass; e_loc(['Hybrid','Austin, TX, United States','Lisbon, Portugal'])=pass
+F7: X7-P6 approved expectation: {'verdict': 'skip', 'check': 'E-loc', 'unless': 'us_place_named'}; build_proposal passes claimed_location? False
+F8: second-day proposal while day-1 file exists: (False, 'truth 8: the release file RELEASED-SHORTLIST.md already exists (left by another release); a person must archive it first'); after moving day-1 file to archive/: verify ok=False missing=1; hand-written file+log with no approval: verify ok=True
+F9: overflow=['P6', 'P7', 'P8'] (SCOPE order, code: shown[ATTENTION:]); re-propose same capture -> FileExistsError
+F10: naive captured_at -> TypeError: can't compare offset-naive and offset-aware datetimes; release(): lock/acquire in body? False
+Sun Dec 13 15:13:15 EST 2026

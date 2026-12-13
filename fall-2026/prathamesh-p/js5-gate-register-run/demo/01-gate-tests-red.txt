@@ -1,0 +1,28 @@
+Sun Dec 13 14:22:40 EST 2026
+E
+======================================================================
+ERROR: test_gate (unittest.loader._FailedTest.test_gate)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_gate
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\unittest\loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+  File "C:\Program Files\Python313\Lib\unittest\loader.py", line 339, in _get_module_from_name
+    __import__(name)
+    ~~~~~~~~~~^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\js5-gate-register-run\tests\test_gate.py", line 32, in <module>
+    import eval_gate  # noqa: E402
+    ^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'eval_gate'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+
+--- full suite:
+ImportError: Failed to import test module: test_gate
+ModuleNotFoundError: No module named 'eval_gate'
+Ran 226 tests in 10.569s
+FAILED (errors=1)

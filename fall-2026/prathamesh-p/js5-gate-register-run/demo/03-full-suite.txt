@@ -1,0 +1,11 @@
+Sun Dec 13 14:26:45 EST 2026
+..................................................................................................................................................................................................................[error] ConfigRefused: --max-requests 7 refused: a flag can only lower a GATE budget (1..6); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+[error] ConfigRefused: --max-boards 5 refused: a flag can only lower a GATE budget (1..4); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+[error] ConfigRefused: --max-seconds 121 refused: a flag can only lower a GATE budget (1..120); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+............................................................[error] write refused: <USER_HOME>\AppData\Local\Temp\js2-fetch-outside-6ce6wwbl\2026-12-13\zoox.json resolves to <USER_HOME>\AppData\Local\Temp\js2-fetch-outside-6ce6wwbl\2026-12-13\zoox.json, outside the project folder C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\js5-gate-register-run
+[error] status=error step=fetch; files written before the refusal: none
+...
+----------------------------------------------------------------------
+Ran 273 tests in 14.175s
+
+OK

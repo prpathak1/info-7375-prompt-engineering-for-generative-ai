@@ -1,0 +1,13 @@
+Sun Dec 13 14:42:51 EST 2026
+ERROR: test_occupied_release_file_name_is_GateRefused (test_gate.TestReleaseCrashFix.test_occupied_release_file_name_is_GateRefused)
+FileExistsError: [Errno 17] File exists: '<USER_HOME>\\AppData\\Local\\Temp\\js5gate_zrqu32zb\\out\\RELEASED-SHORTLIST.md'
+FAIL: test_crash_leaves_a_consistent_record (test_gate.TestReleaseCrashFix.test_crash_leaves_a_consistent_record)
+AssertionError: False is not true
+FAIL: test_crash_reproduced_then_gate_refuses_second_release (test_gate.TestReleaseCrashFix.test_crash_reproduced_then_gate_refuses_second_release)
+AssertionError: True is not false : all 9 truths hold
+FAIL: test_log_is_appended_before_the_release_file_is_written (test_gate.TestReleaseCrashFix.test_log_is_appended_before_the_release_file_is_written)
+AssertionError: False is not true : {'logged_first': False}
+FAIL: test_orphan_release_file_without_log_is_refused (test_gate.TestReleaseCrashFix.test_orphan_release_file_without_log_is_refused)
+AssertionError: True is not false
+Ran 6 tests in 0.307s
+FAILED (failures=4, errors=1)

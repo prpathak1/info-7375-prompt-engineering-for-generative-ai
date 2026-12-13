@@ -1,0 +1,8 @@
+resume.json
+**/resume.json
+__pycache__/
+# 10.5 MB ShieldAI day-1 capture: kept locally as evidence; its hash, headers and fetch metadata are tracked
+raw/2026-10-30/shieldai.json
+# JS5 (REGISTER, sheet C, 2026-12-13 14:35:16): SEEDED demo copies of tonight's raw capture are not committed;
+# their sha256s are in seeded/js5-demo/IGNORED-COPIES.sha256. Demo results, proposals, approvals and out/ are committed.
+seeded/js5-demo/*/*/raw/
