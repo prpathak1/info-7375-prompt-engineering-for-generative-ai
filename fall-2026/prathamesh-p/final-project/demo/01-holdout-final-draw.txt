@@ -1,0 +1,3 @@
+[holdout_final] seed=20261219 eligible=299 A=28 B=271 drew 30
+  sha256 a50c778b95595ddf5b5bc2b8f7fcde981f65ccceca472457b8e8a08cc522ad75  holdout/HOLDOUT-FINAL.json
+  sha256 9c279942a17347446f8754fcf2b6d11d623baadb4413a8efb706531a6feb7d88  LABEL-SHEET-FINAL.md

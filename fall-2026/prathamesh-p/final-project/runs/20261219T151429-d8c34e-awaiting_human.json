@@ -1,0 +1,16 @@
+{
+ "run_id": "20261219T151429-d8c34e",
+ "mode": "live",
+ "proposal": "proposals/0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.json",
+ "trace": "traces/20261219T151429-d8c34e.jsonl",
+ "max_requests": 6,
+ "max_seconds": 120,
+ "max_shown": 5,
+ "steps": 4,
+ "manifest": "raw/2026-12-19/capture.20261219T151429-d8c34e.json",
+ "fingerprint": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45",
+ "status": "awaiting_human",
+ "exit": 0,
+ "record": "runs/20261219T151429-d8c34e-awaiting_human.json",
+ "finished_at": "2026-12-19T15:14:33.055189-05:00"
+}

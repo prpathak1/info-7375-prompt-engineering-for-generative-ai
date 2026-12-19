@@ -1,0 +1,140 @@
+test_a_refused_decision_writes_no_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_a_refused_decision_writes_no_anchor_line) ... ERROR
+test_each_agent_decision_appends_one_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_each_agent_decision_appends_one_anchor_line) ... ERROR
+test_a_stale_lock_refuses_until_a_person_removes_it (test_f10_and_ledger.TestF10ReleaseLock.test_a_stale_lock_refuses_until_a_person_removes_it) ... FAIL
+test_lock_is_released_after_a_normal_release (test_f10_and_ledger.TestF10ReleaseLock.test_lock_is_released_after_a_normal_release) ... ok
+test_naive_captured_at_is_refused_not_a_typeerror (test_f10_and_ledger.TestF10ReleaseLock.test_naive_captured_at_is_refused_not_a_typeerror) ... FAIL
+test_two_concurrent_releases_log_exactly_once (test_f10_and_ledger.TestF10ReleaseLock.test_two_concurrent_releases_log_exactly_once) ... FAIL
+test_cli_exit_codes (test_f10_and_ledger.TestVerifyLedger.test_cli_exit_codes) ... FAIL
+test_consistent_ledger_passes (test_f10_and_ledger.TestVerifyLedger.test_consistent_ledger_passes) ... FAIL
+test_deleting_the_newest_record_fails (test_f10_and_ledger.TestVerifyLedger.test_deleting_the_newest_record_fails) ... FAIL
+test_editing_a_record_fails (test_f10_and_ledger.TestVerifyLedger.test_editing_a_record_fails) ... FAIL
+test_imports_nothing_from_gate (test_f10_and_ledger.TestVerifyLedger.test_imports_nothing_from_gate) ... FAIL
+test_record_without_anchor_fails (test_f10_and_ledger.TestVerifyLedger.test_record_without_anchor_fails) ... FAIL
+test_release_log_naming_a_missing_record_fails (test_f10_and_ledger.TestVerifyLedger.test_release_log_naming_a_missing_record_fails) ... FAIL
+
+======================================================================
+ERROR: test_a_refused_decision_writes_no_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_a_refused_decision_writes_no_anchor_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 126, in test_a_refused_decision_writes_no_anchor_line
+    agent.decide(self.root, prop["fingerprint"], "approve", "SEEDED-demo", T0, statement="x")
+    ^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'decide'
+
+======================================================================
+ERROR: test_each_agent_decision_appends_one_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_each_agent_decision_appends_one_anchor_line)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 114, in test_each_agent_decision_appends_one_anchor_line
+    agent.decide(self.root, fp, "defer", "Prathamesh", T0, statement="later",
+    ^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'decide'
+
+======================================================================
+FAIL: test_a_stale_lock_refuses_until_a_person_removes_it (test_f10_and_ledger.TestF10ReleaseLock.test_a_stale_lock_refuses_until_a_person_removes_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 88, in test_a_stale_lock_refuses_until_a_person_removes_it
+    with self.assertRaises(gate.GateRefused) as cm:
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_naive_captured_at_is_refused_not_a_typeerror (test_f10_and_ledger.TestF10ReleaseLock.test_naive_captured_at_is_refused_not_a_typeerror)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 103, in test_naive_captured_at_is_refused_not_a_typeerror
+    with self.assertRaises(gate.GateRefused) as cm:
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_two_concurrent_releases_log_exactly_once (test_f10_and_ledger.TestF10ReleaseLock.test_two_concurrent_releases_log_exactly_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 80, in test_two_concurrent_releases_log_exactly_once
+    self.assertEqual(len([l for l in log if l.strip()]), 1, f"both releases logged: {results}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 1 : both releases logged: ['released', 'refused: truth 8: out/RELEASED-SHORTLIST.md appeared on disk during the release; the log entry was written, the file was not; run verify_release.py (it will report MISSING) and recover by review (File exists)']
+
+======================================================================
+FAIL: test_cli_exit_codes (test_f10_and_ledger.TestVerifyLedger.test_cli_exit_codes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_consistent_ledger_passes (test_f10_and_ledger.TestVerifyLedger.test_consistent_ledger_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_deleting_the_newest_record_fails (test_f10_and_ledger.TestVerifyLedger.test_deleting_the_newest_record_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_editing_a_record_fails (test_f10_and_ledger.TestVerifyLedger.test_editing_a_record_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_imports_nothing_from_gate (test_f10_and_ledger.TestVerifyLedger.test_imports_nothing_from_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_record_without_anchor_fails (test_f10_and_ledger.TestVerifyLedger.test_record_without_anchor_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+======================================================================
+FAIL: test_release_log_naming_a_missing_record_fails (test_f10_and_ledger.TestVerifyLedger.test_release_log_naming_a_missing_record_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 134, in setUp
+    self.vl = _load("verify_ledger")
+              ~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_f10_and_ledger.py", line 30, in _load
+    raise AssertionError(f"RED: {name}.py does not exist yet")
+AssertionError: RED: verify_ledger.py does not exist yet
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.589s
+
+FAILED (failures=10, errors=2)

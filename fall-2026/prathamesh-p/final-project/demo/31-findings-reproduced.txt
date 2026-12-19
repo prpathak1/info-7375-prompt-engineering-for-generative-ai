@@ -1,0 +1,14 @@
+F1: after deleting 002.refuse: releasable=False (truth 2: ledger broken: the gate's log out/decisions.jsonl h); after a new 002.approve: releasable=True (all 9 truths hold)
+F2: 002.refuse.json edited to decision=approve: releasable=True (all 9 truths hold); verify_ledger ok=False (no anchor in this world)
+F3: run with max_requests=2 -> budget_exhausted (manifest complete=False); replay of that manifest -> awaiting_human, proposal=True
+F4: A: SEEDED-demo approval accepted; releasable=True (all 9 truths hold). B: verdict edited + fp recomputed, approved with no resolution: releasable=True (all 9 truths hold)
+F5: final=pass     js5=skip     <- Cloudflare will not sponsor work visas for this role.
+F5: final=pass     js5=skip     <- We are unable to sponsor H-1B visas.
+F5: source line: r"without (?:the )?need (?:for|of) (?:[\w-]+ ){0,4}?sponsorship",  # D-12 (fix 5): "...current or future visa sponsorship" r"not sponsor", r"will not 
+F6: after one release, out/ removed ('archived'): releasable again=True (all 9 truths hold)
+F7: e_loc(['Tbilisi, Georgia'])=pass; e_loc(['Georgia'])=pass
+F8: final=skip     js5=skip     <- We welcome applicants with or without visa sponsorship needs.
+F8: final=skip     js5=skip     <- Build tooling for export control compliance.
+F8: final=escalate js5=escalate <- There is no relocation and U.S. citizenship is required.
+F9: naive defer_until -> check: TypeError: can't compare offset-naive and offset-aware datetimes; a defer to the year 2000 was accepted and then approved: releasable=True
+F10: agent.py checks earlier runs of the day? False; PAUSE checked only in pause_check step: 1 mentions, re-check before propose? False; CLI clamps --max-requests to 6? False; gate docstring still names filter.py: False

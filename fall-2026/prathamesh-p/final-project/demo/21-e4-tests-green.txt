@@ -1,0 +1,10 @@
+test_deleting_the_newest_record_of_any_kind_names_the_gate_log (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_record_of_any_kind_names_the_gate_log) ... ok
+test_deleting_the_newest_refusal_is_refused_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_refusal_is_refused_by_the_gate) ... ok
+test_every_record_is_logged_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_every_record_is_logged_by_the_gate) ... ok
+test_normal_approval_is_still_releasable (test_e4_gate_log.TestGateDecisionLog.test_normal_approval_is_still_releasable) ... ok
+test_restoring_the_same_seq_makes_the_counts_equal (test_e4_gate_log.TestGateDecisionLog.test_restoring_the_same_seq_makes_the_counts_equal) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.175s
+
+OK

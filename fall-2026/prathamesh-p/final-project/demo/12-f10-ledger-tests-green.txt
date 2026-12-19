@@ -1,0 +1,25 @@
+test_a_refused_decision_writes_no_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_a_refused_decision_writes_no_anchor_line) ... ok
+test_each_agent_decision_appends_one_anchor_line (test_f10_and_ledger.TestDecisionAnchor.test_each_agent_decision_appends_one_anchor_line) ... ok
+test_a_stale_lock_refuses_until_a_person_removes_it (test_f10_and_ledger.TestF10ReleaseLock.test_a_stale_lock_refuses_until_a_person_removes_it) ... ok
+test_lock_is_released_after_a_normal_release (test_f10_and_ledger.TestF10ReleaseLock.test_lock_is_released_after_a_normal_release) ... ok
+test_naive_captured_at_is_refused_not_a_typeerror (test_f10_and_ledger.TestF10ReleaseLock.test_naive_captured_at_is_refused_not_a_typeerror) ... ok
+test_two_concurrent_releases_log_exactly_once (test_f10_and_ledger.TestF10ReleaseLock.test_two_concurrent_releases_log_exactly_once) ... ok
+test_cli_exit_codes (test_f10_and_ledger.TestVerifyLedger.test_cli_exit_codes) ... ok
+test_consistent_ledger_passes (test_f10_and_ledger.TestVerifyLedger.test_consistent_ledger_passes) ... ok
+test_deleting_the_newest_record_fails (test_f10_and_ledger.TestVerifyLedger.test_deleting_the_newest_record_fails) ... ok
+test_editing_a_record_fails (test_f10_and_ledger.TestVerifyLedger.test_editing_a_record_fails) ... ok
+test_imports_nothing_from_gate (test_f10_and_ledger.TestVerifyLedger.test_imports_nothing_from_gate) ... ok
+test_record_without_anchor_fails (test_f10_and_ledger.TestVerifyLedger.test_record_without_anchor_fails) ... ok
+test_release_log_naming_a_missing_record_fails (test_f10_and_ledger.TestVerifyLedger.test_release_log_naming_a_missing_record_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.938s
+
+OK
+[verify_ledger] root=js5gate__oz4zfr1 records_on_disk=2 anchor_lines=2
+  52c8f53f34b6...  anchored=2 on_disk=2
+[verify_ledger] PASS
+[verify_ledger] root=js5gate__oz4zfr1 records_on_disk=1 anchor_lines=2
+  52c8f53f34b6...  anchored=2 on_disk=1
+  MISSING 52c8f53f34b66e26d1f03f8151cfd2661de3757b9f10384400d708249356896c.002.refuse.json: anchored (refuse by Prathamesh at 2026-12-13T16:02:00-05:00) but not in approvals/
+[verify_ledger] FAIL

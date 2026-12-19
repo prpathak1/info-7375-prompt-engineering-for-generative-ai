@@ -1,0 +1,10 @@
+{
+ "fingerprint": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632",
+ "decision": "refuse",
+ "approver": "SEEDED-demo",
+ "approved_at": "2026-12-19T15:11:56.684910-05:00",
+ "statement": "RECOVERY of deleted 018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632.002.refuse.json (anchored sha256 30d968c4014e...), reviewed by Prathamesh: I reviewed approvals/ and runs/decisions.jsonl: refusal 002 was deleted after it was anchored; restoring the refusal",
+ "label": "SEEDED",
+ "seq": 2,
+ "prev_sha256": "7881cbc7e49759bc63d74e2cbe7e06c65dbe651753701fb8bf3b970586bef99a"
+}

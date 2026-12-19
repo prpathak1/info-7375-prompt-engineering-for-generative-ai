@@ -1,0 +1,8 @@
+file=greenhouse-cloudflare-8311376.20261219T151429-d8c34e.json
+url=https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8311376
+http_status=200
+bytes=16690
+sha256=4ef86019381b8e0010e3b76960d061a4579b5cfba641741c5a289804a720682b
+fetched_local=2026-12-19T15:14:30.677880-05:00
+run_id=20261219T151429-d8c34e
+error=None

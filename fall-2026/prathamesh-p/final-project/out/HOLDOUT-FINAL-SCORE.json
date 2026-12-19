@@ -1,0 +1,453 @@
+{
+ "scored_at": "2026-12-19 15:42:33 Eastern Standard Time",
+ "command": "python -I score_holdout_final.py",
+ "inputs_sha256": {
+  "holdout/HOLDOUT-FINAL.json": "a50c778b95595ddf5b5bc2b8f7fcde981f65ccceca472457b8e8a08cc522ad75",
+  "holdout/LABELS-FINAL.json": "3bc5683844c7ae472944b1d77e42f4c29f91f28b6db661e9d872bd51d6206df6",
+  "eval_gate.py": "6118c838999c53ff7c32a4838d38b72786ded94f8abdf4c7c0526b3bd40d5598",
+  "holdout/scoring/eval_gate.pre-fix5.py": "ae52ca574fa240f9ca1af11ca4a1584e0017e0885fd2285064ed9c37953e1bba",
+  "raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json": "dc31ff8b009bc5ff7b5319217d544f8c593f58556af4b20894469b26abd6b584",
+  "fixtures/resume.fictional.json": "937da8fba746b6cd797eb9a336dc15ff86c82f31e900a0ab556626acb48ed0c4"
+ },
+ "counts": {
+  "correct drop": 29,
+  "cheap error (not_fit reaches)": 0,
+  "COSTLY ERROR (fit/unsure dropped)": 1,
+  "correct reach": 0
+ },
+ "labels": {
+  "fit": 0,
+  "unsure": 1,
+  "not_fit": 29
+ },
+ "changed_by_fix5": [],
+ "rows": [
+  {
+   "fid": "F01",
+   "id": "ffabb49d-c6cd-42c0-829f-d058ff314d47",
+   "title": "Engineering Manager, Infrastructure - Core Experimentation",
+   "label": "not_fit",
+   "label_reason": "Engineering management role",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Engineering Manager, Infrastructure - Core Experimentation')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F02",
+   "id": "339fccac-b6ad-4663-b62f-ecaebd32fa8a",
+   "title": "Senior Employee Relations Partner",
+   "label": "not_fit",
+   "label_reason": "10+ years, HR role, London",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)",
+    "E-kw: E-kw: title has no network term ('Senior Employee Relations Partner')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F03",
+   "id": "f772d873-6bfb-4ed1-bfae-af9fafc3e561",
+   "title": "Integrations Architect - Enterprise Systems",
+   "label": "not_fit",
+   "label_reason": "10+ years, enterprise integration architecture",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Integrations Architect - Enterprise Systems')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F04",
+   "id": "c3c752e9-e996-40b0-b0d3-be58aa209d26",
+   "title": "2026 Data Center OpenHouse, Eastland, Texas",
+   "label": "unsure",
+   "label_reason": "Data center infrastructure, specific role and seniority unclear",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('2026 Data Center OpenHouse, Eastland, Texas')"
+   ],
+   "outcome": "COSTLY ERROR (fit/unsure dropped)",
+   "exposed": null
+  },
+  {
+   "fid": "F05",
+   "id": "f9818cd7-66b3-4d68-a354-868ea1ce976e",
+   "title": "Applied AI Architect, Large Enterprise",
+   "label": "not_fit",
+   "label_reason": "Applied AI architecture, Paris",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (Paris, France; Île-de-France; France)",
+    "E-kw: E-kw: title has no network term ('Applied AI Architect, Large Enterprise')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F06",
+   "id": "5b9d3824-12a3-4574-9d85-932b690ad43f",
+   "title": "Software Engineer, Workplace Systems",
+   "label": "not_fit",
+   "label_reason": "Full-stack application development",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Software Engineer, Workplace Systems')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F07",
+   "id": "972ad402-3747-41d3-8407-51ac6178aa9c",
+   "title": "Growth Client Partner, Scaled Ads (MM - DACH Market)",
+   "label": "not_fit",
+   "label_reason": "Advertising sales, Dublin",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (Dublin, Ireland; Leinster; Ireland)",
+    "E-kw: E-kw: title has no network term ('Growth Client Partner, Scaled Ads (MM - DACH Market)')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F08",
+   "id": "e1823ba3-a94c-410f-b064-217a1d71c866",
+   "title": "Software Engineer, Space Foundations — Real-Time Systems",
+   "label": "not_fit",
+   "label_reason": "Product-focused software engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Software Engineer, Space Foundations — Real-Time Systems')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F09",
+   "id": "5a693757-8c54-43a2-abd7-44ab598d4c6e",
+   "title": "Manufacturing Quality Engineer, Data Center Modular Builds",
+   "label": "not_fit",
+   "label_reason": "10+ years, manufacturing quality engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Manufacturing Quality Engineer, Data Center Modular Builds')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F10",
+   "id": "f23e6564-d8a4-403c-87ac-5c77c810bf3d",
+   "title": "Security Incident Response Team Manager",
+   "label": "not_fit",
+   "label_reason": "Security incident response management",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Security Incident Response Team Manager')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F11",
+   "id": "9a57d693-24ad-4457-a408-50617551ea5e",
+   "title": "Partner Applied AI Engineer, Google Cloud ",
+   "label": "not_fit",
+   "label_reason": "Applied AI and customer engagement",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Partner Applied AI Engineer, Google Cloud ')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F12",
+   "id": "588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+   "title": "Strategic Finance, B2B Partnerships & Marketplace",
+   "label": "not_fit",
+   "label_reason": "8+ years, strategic finance",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Strategic Finance, B2B Partnerships & Marketplace')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F13",
+   "id": "eecf56df-1a74-4497-a8cd-ea3890d4155a",
+   "title": "Program Manager, Critical Harm Operations",
+   "label": "not_fit",
+   "label_reason": "8+ years, operations program management",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Program Manager, Critical Harm Operations')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F14",
+   "id": "681d205f-5b03-4d4d-a024-5ae7815bfde5",
+   "title": "Program Manager, Infrastructure Systems Transformation",
+   "label": "not_fit",
+   "label_reason": "10+ years, infrastructure program management",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Program Manager, Infrastructure Systems Transformation')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F15",
+   "id": "3ae2f8d2-b687-493e-a963-e175fdbd17b9",
+   "title": "Brand Data Infrastructure Lead",
+   "label": "not_fit",
+   "label_reason": "8+ years, marketing data infrastructure",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Brand Data Infrastructure Lead')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F16",
+   "id": "544f33f5-c3f1-47db-b4c0-ef5f82ac618e",
+   "title": "Channel Lead, Hardware",
+   "label": "not_fit",
+   "label_reason": "Retail strategy and channel marketing",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Channel Lead, Hardware')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F17",
+   "id": "5a16b8f1-53a4-462b-af46-49872bf2549e",
+   "title": "Electrical Engineer, Power & Charging Systems",
+   "label": "not_fit",
+   "label_reason": "Electrical and power engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Electrical Engineer, Power & Charging Systems')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F18",
+   "id": "98f65aa5-0f19-4942-9296-63382883dc55",
+   "title": "Site Selection Lead",
+   "label": "not_fit",
+   "label_reason": "6+ years, site selection and development",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Site Selection Lead')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F19",
+   "id": "5d258f2f-6031-477d-b49c-aabd9e4ca443",
+   "title": "Hardware Design Engineer, AI for Chip Design",
+   "label": "not_fit",
+   "label_reason": "Chip design engineering, export-control eligibility unclear",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-auth: E-auth: exclusion 'export control'",
+    "E-kw: E-kw: title has no network term ('Hardware Design Engineer, AI for Chip Design')"
+   ],
+   "outcome": "correct drop",
+   "exposed": "Claude Code saw eval_gate's verdict on F19's export sentence at 14:40 (FRICTIONAL F7c); Prathamesh's label was made blind"
+  },
+  {
+   "fid": "F20",
+   "id": "e3f811af-474c-45dd-8563-ba9877e78046",
+   "title": "Device Safety & Risk Operations Fraud Specialist - Toronto",
+   "label": "not_fit",
+   "label_reason": "8+ years, risk operations, Canada",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (Ontario - Remote; Canada)",
+    "E-kw: E-kw: title has no network term ('Device Safety & Risk Operations Fraud Specialist - Toronto')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F21",
+   "id": "10980026-e468-4516-958c-7c697793d1d4",
+   "title": "Software Engineer, Identity Platform ",
+   "label": "not_fit",
+   "label_reason": "5+ years, identity platform software engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Software Engineer, Identity Platform ')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F22",
+   "id": "26aa2f13-c8b1-4abd-a94c-7be0c453d824",
+   "title": "Product Marketing Manager, Hardware (Japan)",
+   "label": "not_fit",
+   "label_reason": "Product marketing, Japan",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (Tokyo, Japan; Japan)",
+    "E-kw: E-kw: title has no network term ('Product Marketing Manager, Hardware (Japan)')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F23",
+   "id": "b57d8763-c8aa-47db-b8c5-9f1807499372",
+   "title": "Sr Structured Finance Execution Lead",
+   "label": "not_fit",
+   "label_reason": "10–15 years, structured finance",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Sr Structured Finance Execution Lead')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F24",
+   "id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+   "title": "Principal Software Engineer, Model Serving Platform (Performance)",
+   "label": "not_fit",
+   "label_reason": "Principal-level software engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Principal Software Engineer, Model Serving Platform (Performance)')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F25",
+   "id": "c355b400-c2e7-4297-a842-1024d10b2aa3",
+   "title": "Client Partner, Ads Solutions - Retail/E-Commerce",
+   "label": "not_fit",
+   "label_reason": "Advertising sales",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Client Partner, Ads Solutions - Retail/E-Commerce')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F26",
+   "id": "d7a54e99-137c-4608-af98-5ff88df54685",
+   "title": "Visual Merchant, Hardware",
+   "label": "not_fit",
+   "label_reason": "Visual merchandising",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Visual Merchant, Hardware')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F27",
+   "id": "70cfa7de-bf97-41e3-9784-8e123439a1d8",
+   "title": "Engineering Manager, Robotics Embedded Systems",
+   "label": "not_fit",
+   "label_reason": "Robotics engineering management",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Engineering Manager, Robotics Embedded Systems')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F28",
+   "id": "83b21911-d467-44ab-af3b-c0b898488ab4",
+   "title": "Forward Deployed Engineer (FDE), Cyber - London",
+   "label": "not_fit",
+   "label_reason": "5+ years, London",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-loc: E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)",
+    "E-kw: E-kw: title has no network term ('Forward Deployed Engineer (FDE), Cyber - London')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F29",
+   "id": "6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
+   "title": "Incident Commander, Detection & Response - US",
+   "label": "not_fit",
+   "label_reason": "Incident response leadership, not entry-level",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Incident Commander, Detection & Response - US')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  },
+  {
+   "fid": "F30",
+   "id": "a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+   "title": "Geotechnical Engineer, Data Center Development",
+   "label": "not_fit",
+   "label_reason": "Geotechnical engineering",
+   "verdict": "skip",
+   "verdict_pre_fix5": "skip",
+   "deciding": [
+    "E-kw: E-kw: title has no network term ('Geotechnical Engineer, Data Center Development')"
+   ],
+   "outcome": "correct drop",
+   "exposed": null
+  }
+ ]
+}

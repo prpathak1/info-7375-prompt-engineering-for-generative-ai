@@ -1,0 +1,385 @@
+{
+ "label": "SEEDED",
+ "created_at": "2026-12-19T15:04:40.718451-05:00",
+ "manifest": {
+  "file": "raw/2026-12-13/capture.20261213T142716-3c2130.json",
+  "sha256": "0ff537b6aa4c3ea9844f47cfc01c8f531f51a129004222c7078f13b99f14db1e"
+ },
+ "capture_files": [
+  {
+   "file": "raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json",
+   "sha256": "dc31ff8b009bc5ff7b5319217d544f8c593f58556af4b20894469b26abd6b584"
+  },
+  {
+   "file": "raw/2026-12-13/greenhouse-cloudflare-7446310.20261213T142716-3c2130.json",
+   "sha256": "5b1a483bef921895401c2c5fad0fd1689a281b4e487cff511b68edbc51e91b4e"
+  },
+  {
+   "file": "raw/2026-12-13/greenhouse-cloudflare-8081027.20261213T142716-3c2130.json",
+   "sha256": "4ba6caa15bf98cf14a08a3b02ac5fb6ff859d38bb4f03d90db779cd58c960b38"
+  },
+  {
+   "file": "raw/2026-12-13/greenhouse-cloudflare-8088751.20261213T142716-3c2130.json",
+   "sha256": "8bb2335db9861cce02068f95e0aaa8407d1a2df48bc8da086cb7a063ed0aaa5f"
+  },
+  {
+   "file": "raw/2026-12-13/greenhouse-cloudflare-8159206.20261213T142716-3c2130.json",
+   "sha256": "76fe0d64c21edde1aa258ae01c07a04323d95ab31b21822348d9e3f1f400dffe"
+  },
+  {
+   "file": "raw/2026-12-13/greenhouse-cloudflare-8311376.20261213T142716-3c2130.json",
+   "sha256": "998c09f8a7504e307e05a84b406153506ba029d6a7cdff66ee2f0cd26746f5d5"
+  }
+ ],
+ "captured_at": "2026-12-19T15:04:40.718451-05:00",
+ "expires_at": "2026-12-20T15:04:40.718451-05:00",
+ "code_hashes": {
+  "gate.py": "47bb2b6887f4ca57509a15d7093f0b51a3e67d5ea32780461166cd7185ea4b35",
+  "eval_gate.py": "ae52ca574fa240f9ca1af11ca4a1584e0017e0885fd2285064ed9c37953e1bba",
+  "capture.py": "60df6491b78699e2fc2b01a47c83348ed060e84c7801ac8de45fac33976be067",
+  "agent.py": "5cfa1dcb8184954f9dacf3c282e35eb5e03195315be60d59b82586b0eea5d71a",
+  "fixtures/resume.fictional.json": "937da8fba746b6cd797eb9a336dc15ff86c82f31e900a0ab556626acb48ed0c4"
+ },
+ "postings": [
+  {
+   "p": "P1",
+   "board": "openai",
+   "id": "9f78c41f-8d39-46c9-b9c3-c3b075905b24",
+   "title": "Network Engineer",
+   "location": "San Francisco; California; United States",
+   "url": "https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24",
+   "updated_at": "2026-08-14T00:59:50.761+00:00",
+   "body_sha256": "f3bf5421376032ea512b975fca5d745c995f162f3dd1b30f4fb0e3981a33d573",
+   "raw_file": "raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json",
+   "fingerprint": "5e2efca611be24a009b82d9492ebdf1f97cb6b1f3948debbcf7ec8e5e89acf1a",
+   "http_status": 200,
+   "eval": {
+    "verdict": "pass",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "pass",
+      "reason": "U.S. place named",
+      "quote": "California"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "pass",
+      "reason": "posting is silent on authorization and sponsorship (not 'sponsors')",
+      "quote": null
+     },
+     {
+      "check": "E-kw",
+      "verdict": "pass",
+      "reason": "6 real skills: ['BGP', 'OSPF', 'VPN', 'firewall', 'routing', 'switching']; boilerplate-only: []",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P2",
+   "board": "openai",
+   "id": "9f7371c4-e306-4a45-a400-aa2843fabd85",
+   "title": "Network Infrastructure Engineer, Global Network Infra (WAN)",
+   "location": "San Francisco; California; United States",
+   "url": "https://jobs.ashbyhq.com/openai/9f7371c4-e306-4a45-a400-aa2843fabd85",
+   "updated_at": "2026-10-29T02:42:10.106+00:00",
+   "body_sha256": "baab8509092beb281f08b8a10afc618d07e4bd86e0ef2637c0fe61ba19367191",
+   "raw_file": "raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json",
+   "fingerprint": "1d5a2a9a27782d0fca9e00c5a0be745076ac9463e8e52c67513a31925fffb6f1",
+   "http_status": 200,
+   "eval": {
+    "verdict": "pass",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "pass",
+      "reason": "U.S. place named",
+      "quote": "California"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "pass",
+      "reason": "posting is silent on authorization and sponsorship (not 'sponsors')",
+      "quote": null
+     },
+     {
+      "check": "E-kw",
+      "verdict": "pass",
+      "reason": "3 real skills: ['BGP', 'TCP/IP', 'routing']; boilerplate-only: []",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P6",
+   "board": "cloudflare",
+   "id": "8088751",
+   "title": "Software Engineer, Cloudflare Network Interconnect",
+   "location": "Hybrid; Austin, TX; Austin, TX, United States; Lisbon, Portugal; Lisboa, Lisboa, Portugal; London, United Kingdom; London, United Kingdom; Austin, US; Lisbon, Portugal; London, UK",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751",
+   "updated_at": "2026-12-04T14:24:15-05:00",
+   "body_sha256": "bd0ced061491166612c23c3ad2e9fc028cd82f4d6d9e1a5b376bc4c2317d6d31",
+   "raw_file": "raw/2026-12-13/greenhouse-cloudflare-8088751.20261213T142716-3c2130.json",
+   "fingerprint": "32f2a0c72df8b7043313e28ff763eba3b9c436c160431112e33d0139e23fe684",
+   "http_status": 200,
+   "eval": {
+    "verdict": "escalate",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "pass",
+      "reason": "U.S. place named",
+      "quote": "Austin, TX"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "escalate",
+      "reason": "E-auth: 'may require access ... export control': sponsorship unknown",
+      "quote": "This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations."
+     },
+     {
+      "check": "E-kw",
+      "verdict": "pass",
+      "reason": "3 real skills: ['BGP', 'VLAN', 'routing']; boilerplate-only: ['DNS']",
+      "quote": null
+     }
+    ]
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "p": "P3",
+   "board": "openai",
+   "id": "a80e213f-c592-4337-a410-e5bf94f4e40d",
+   "http_status": 200,
+   "reasons": [
+    "E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)"
+   ],
+   "eval": {
+    "verdict": "skip",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "skip",
+      "reason": "E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)",
+      "quote": "London, UK"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "pass",
+      "reason": "posting is silent on authorization and sponsorship (not 'sponsors')",
+      "quote": null
+     },
+     {
+      "check": "E-kw",
+      "verdict": "pass",
+      "reason": "2 real skills: ['routing', 'switching']; boilerplate-only: []",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P4",
+   "board": "cloudflare",
+   "id": "7446310",
+   "http_status": 200,
+   "reasons": [
+    "E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['TCP/IP', 'VPN', 'DNS', 'routing']"
+   ],
+   "eval": {
+    "verdict": "skip",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "pass",
+      "reason": "U.S. place named",
+      "quote": "Austin, TX"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "escalate",
+      "reason": "E-auth: 'may require access ... export control': sponsorship unknown",
+      "quote": "This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations."
+     },
+     {
+      "check": "E-kw",
+      "verdict": "skip",
+      "reason": "E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['TCP/IP', 'VPN', 'DNS', 'routing']",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P5",
+   "board": "cloudflare",
+   "id": "8081027",
+   "http_status": 200,
+   "reasons": [
+    "E-loc: location outside the U.S. (Singapore; Tokyo, Japan)"
+   ],
+   "eval": {
+    "verdict": "skip",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "skip",
+      "reason": "E-loc: location outside the U.S. (Singapore; Tokyo, Japan)",
+      "quote": "Singapore"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "escalate",
+      "reason": "E-auth: 'may require access ... export control': sponsorship unknown",
+      "quote": "This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations."
+     },
+     {
+      "check": "E-kw",
+      "verdict": "pass",
+      "reason": "5 real skills: ['BGP', 'TCP/IP', 'DNS', 'firewall', 'routing']; boilerplate-only: []",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P7",
+   "board": "cloudflare",
+   "id": "8159206",
+   "http_status": 404,
+   "reasons": [
+    "E-live: HTTP 404: not live"
+   ],
+   "eval": {
+    "verdict": "skip",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "skip",
+      "reason": "E-live: HTTP 404: not live",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "not_run",
+      "reason": "no posting object",
+      "quote": null
+     },
+     {
+      "check": "E-auth",
+      "verdict": "not_run",
+      "reason": "no posting object",
+      "quote": null
+     },
+     {
+      "check": "E-kw",
+      "verdict": "not_run",
+      "reason": "no posting object",
+      "quote": null
+     }
+    ]
+   }
+  },
+  {
+   "p": "P8",
+   "board": "cloudflare",
+   "id": "8311376",
+   "http_status": 200,
+   "reasons": [
+    "E-loc: location outside the U.S. (Singapore; Sydney, Australia; Sydney, New South Wales, Australia)",
+    "E-kw: keyword-only match: 1 real skill(s) ['load balancing']; boilerplate-only: ['DNS']"
+   ],
+   "eval": {
+    "verdict": "skip",
+    "checks": [
+     {
+      "check": "E-live",
+      "verdict": "pass",
+      "reason": "HTTP 200, id present",
+      "quote": null
+     },
+     {
+      "check": "E-loc",
+      "verdict": "skip",
+      "reason": "E-loc: location outside the U.S. (Singapore; Sydney, Australia; Sydney, New South Wales, Australia)",
+      "quote": "Singapore"
+     },
+     {
+      "check": "E-auth",
+      "verdict": "escalate",
+      "reason": "E-auth: 'may require access ... export control': sponsorship unknown",
+      "quote": "This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations."
+     },
+     {
+      "check": "E-kw",
+      "verdict": "skip",
+      "reason": "E-kw: keyword-only match: 1 real skill(s) ['load balancing']; boilerplate-only: ['DNS']",
+      "quote": null
+     }
+    ]
+   }
+  }
+ ],
+ "overflow": [],
+ "skip_rate": {
+  "evaluated": 8,
+  "skipped": 5,
+  "escalated": 1,
+  "passed": 2
+ },
+ "attention": {
+  "budget": 5,
+  "shown": 3,
+  "overflow": 0
+ },
+ "corpus_files": {
+  "cloudflare": [
+   "raw/2026-11-10/greenhouse-cloudflare.20261110T095231-e3cc74.a1.json"
+  ]
+ },
+ "corpus_hashes": {
+  "raw/2026-11-10/greenhouse-cloudflare.20261110T095231-e3cc74.a1.json": "7580b6b6ed9d778d8578a38880c6a1fdb01d33032aa247d1a8af602b2aa8f935"
+ },
+ "fingerprint": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632"
+}

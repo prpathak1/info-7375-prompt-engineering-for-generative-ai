@@ -1,0 +1,19 @@
+[agent] run 20261219T151429-d8c34e (live) -> awaiting_human (exit 0) in 4 steps
+proposal 0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45  label=REAL
+  captured_at=2026-12-19T15:14:29.518562-05:00  expires_at=2026-12-20T15:14:29.518562-05:00
+  evaluated=8 skipped=5 escalated=1 passed=2 skip_rate=5/8  shown=3/5 overflow=0
+  SHOWN P1 pass     openai:9f78c41f-8d39-46c9-b9c3-c3b075905b24 'Network Engineer' [San Francisco; California; United States]
+        https://jobs.ashbyhq.com/openai/9f78c41f-8d39-46c9-b9c3-c3b075905b24
+  SHOWN P2 pass     openai:9f7371c4-e306-4a45-a400-aa2843fabd85 'Network Infrastructure Engineer, Global Network Infra (WAN)' [San Francisco; California; United States]
+        https://jobs.ashbyhq.com/openai/9f7371c4-e306-4a45-a400-aa2843fabd85
+  SHOWN P6 escalate cloudflare:8088751 'Software Engineer, Cloudflare Network Interconnect' [Hybrid; Austin, TX; Austin, TX, United States; Lisbon, Portugal; Lisboa, Lisboa, Portugal; London, United Kingdom; London, United Kingdom; Austin, US; Lisbon, Portugal; London, UK]
+        https://boards.greenhouse.io/cloudflare/jobs/8088751?gh_jid=8088751
+        ESCALATE E-auth: 'may require access ... export control': sponsorship unknown | quote: 'This position may require access to information protected under U.S. export control laws, including the U.S. Export Administration Regulations.'
+  SKIP  P3 openai:a80e213f-c592-4337-a410-e5bf94f4e40d http=200 :: E-loc: location outside the U.S. (London, UK; Greater London; United Kingdom)
+  SKIP  P4 cloudflare:7446310 http=200 :: E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['TCP/IP', 'VPN', 'DNS', 'routing']
+  SKIP  P5 cloudflare:8081027 http=200 :: E-loc: location outside the U.S. (Singapore; Tokyo, Japan)
+  SKIP  P7 cloudflare:8159206 http=200 :: E-loc: location outside the U.S. (Lisbon, Portugal; Lisboa, Lisboa, Portugal)
+  SKIP  P8 cloudflare:8311376 http=200 :: E-loc: location outside the U.S. (Singapore; Sydney, Australia; Sydney, New South Wales, Australia) | E-kw: keyword-only match: 1 real skill(s) ['load balancing']; boilerplate-only: ['DNS']
+[agent] STOPPED at the human gate. Proposal: proposals/0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.json
+[agent] Decide with: python -I agent.py approve|refuse|defer|escalate --fingerprint 0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45 --approver Prathamesh --statement "..."
+[agent] trace traces/20261219T151429-d8c34e.jsonl  record runs/20261219T151429-d8c34e-awaiting_human.json

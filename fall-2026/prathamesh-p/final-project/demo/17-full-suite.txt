@@ -1,0 +1,50 @@
+..............................................................................................x.......................................................................................................................................................................[error] ConfigRefused: --max-requests 7 refused: a flag can only lower a GATE budget (1..6); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+[error] ConfigRefused: --max-boards 5 refused: a flag can only lower a GATE budget (1..4); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+[error] ConfigRefused: --max-seconds 121 refused: a flag can only lower a GATE budget (1..120); raising it needs a dated GATE.md amendment by Prathamesh (step: configuration)
+................................................................................usage: recover_release.py [-h] --root ROOT [--show] [--approver APPROVER]
+                          [--statement STATEMENT]
+recover_release.py: error: --approver and --statement are required (or use --show)
+....[error] write refused: <USER_HOME>\AppData\Local\Temp\js2-fetch-outside-t2klbj1e\2026-12-19\zoox.json resolves to <USER_HOME>\AppData\Local\Temp\js2-fetch-outside-t2klbj1e\2026-12-19\zoox.json, outside the project folder C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project
+[error] status=error step=fetch; files written before the refusal: none
+............
+----------------------------------------------------------------------
+Ran 358 tests in 33.231s
+
+OK (expected failures=1)
+[verify_ledger] root=js5gate_er4k3f4r records_on_disk=2 anchor_lines=2
+  7940d360e749...  anchored=2 on_disk=2
+[verify_ledger] PASS
+[verify_ledger] root=js5gate_er4k3f4r records_on_disk=1 anchor_lines=2
+  7940d360e749...  anchored=2 on_disk=1
+  MISSING 7940d360e749bd3d01b6c331897f06bead6e5783241ddcd045b0d49654194a8e.002.refuse.json: anchored (refuse by Prathamesh at 2026-12-13T16:02:00-05:00) but not in approvals/
+[verify_ledger] FAIL
+[refused] <USER_HOME>\AppData\Local\Temp\tmp6_1v8ekm\h.json exists; the final held-out sample is drawn once. Delete it by hand only with Prathamesh's approval.
+[loop] status=error exit=2 boards=0 requests=0/6 seconds=0.002/120 report=C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\state\_test_tmp_loop_fc4507c9\runs\20261219T150639-6259dc-error.json
+[loop] status=error exit=2 boards=0 requests=0/6 seconds=0.002/120 report=C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\state\_test_tmp_loop_fc4507c9\runs\20261219T150639-3eac4e-error.json
+[loop] status=error exit=2 boards=0 requests=0/6 seconds=0.002/120 report=C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\state\_test_tmp_loop_fc4507c9\runs\20261219T150639-4c1cad-error.json
+[loop] status=budget_exhausted exit=4 boards=2 requests=1/1 seconds=0.025/120 report=C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\state\_test_tmp_loop_rjqrlthw\runs\20261219T150639-bc787a-budget_exhausted.json
+  [board] lever-zoox                                    ok               attempts=1 postings=2 new=0
+  [board] ashby-openai                                  not_attempted    attempts=0 why=-
+[recover] appended recovery entry for out/SEEDED-RELEASED-SHORTLIST.aaaaaaaaaaaa.md fingerprint=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa release_file_sha256=ec44c7719da50ec3235118bf30c0d9ff5864755c4f0fb4357134d7fd4ecf6177 by Prathamesh at 2026-12-19T15:06:44.741732-05:00
+[recover] verify_release now: PASS
+[recover] REFUSED: needs exactly one orphan and nothing else wrong; found orphans=1 missing=1 duplicates=0 unreadable=0
+[recover] REFUSED: needs exactly one orphan and nothing else wrong; found orphans=0 missing=0 duplicates=0 unreadable=0
+[recover] REFUSED: needs exactly one orphan and nothing else wrong; found orphans=2 missing=0 duplicates=0 unreadable=0
+[recover] REFUSED: a non-empty --statement is required
+[recover] REFUSED: approver must be exactly 'Prathamesh', got 'Claude Code'
+[recover] REFUSED: approver must be exactly 'Prathamesh', got 'SEEDED-demo'
+[recover] REFUSED: approver must be exactly 'Prathamesh', got 'prathamesh'
+[recover] REFUSED: approver must be exactly 'Prathamesh', got ''
+[show] <USER_HOME>/AppData/Local/Temp/js5rr_jvz2hi6u/out/ (read only)
+  out/SEEDED-RELEASED-SHORTLIST.aaaaaaaaaaaa.md  116 bytes  sha256=ec44c7719da50ec3235118bf30c0d9ff5864755c4f0fb4357134d7fd4ecf6177
+[show] content of out/SEEDED-RELEASED-SHORTLIST.aaaaaaaaaaaa.md:
+    | # RELEASED SHORTLIST (SEEDED)
+    | 
+    | - Fingerprint: `aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa`
+[show] out/releases.jsonl: does not exist
+[show] verify_release: FAIL; orphans=1 missing=0 duplicates=0 unreadable=0
+[verify_release] root=js5vr_4o9ll63r release_files=0 log_entries=0
+[verify_release] PASS
+[verify_release] root=js5vr_4o9ll63r release_files=1 log_entries=0
+  ORPHAN   release file with no matching log entry: out/RELEASED-SHORTLIST.md fingerprint=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+[verify_release] FAIL

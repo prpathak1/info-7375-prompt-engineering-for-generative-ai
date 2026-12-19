@@ -1,0 +1,72 @@
+test_recovery_line_is_written_before_the_record (test_recover_ledger.TestRecoverLedger.test_recovery_line_is_written_before_the_record) ... ERROR
+test_recovery_restores_the_refusal_and_verify_passes (test_recover_ledger.TestRecoverLedger.test_recovery_restores_the_refusal_and_verify_passes) ... ERROR
+test_refused_when_the_record_is_not_missing (test_recover_ledger.TestRecoverLedger.test_refused_when_the_record_is_not_missing) ... ERROR
+test_refused_when_the_record_was_never_anchored (test_recover_ledger.TestRecoverLedger.test_refused_when_the_record_was_never_anchored) ... ERROR
+test_reviewer_must_be_the_human (test_recover_ledger.TestRecoverLedger.test_reviewer_must_be_the_human) ... ERROR
+test_trigger_state_is_what_the_premortem_predicted (test_recover_ledger.TestRecoverLedger.test_trigger_state_is_what_the_premortem_predicted) ... ok
+test_unreviewed_rerecording_still_fails_verify (test_recover_ledger.TestRecoverLedger.test_unreviewed_rerecording_still_fails_verify) ... ok
+
+======================================================================
+ERROR: test_recovery_line_is_written_before_the_record (test_recover_ledger.TestRecoverLedger.test_recovery_line_is_written_before_the_record)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 72, in test_recovery_line_is_written_before_the_record
+    self.recover()
+    ~~~~~~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 56, in recover
+    return self.agent.recover_ledger(**args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'recover_ledger'
+
+======================================================================
+ERROR: test_recovery_restores_the_refusal_and_verify_passes (test_recover_ledger.TestRecoverLedger.test_recovery_restores_the_refusal_and_verify_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 63, in test_recovery_restores_the_refusal_and_verify_passes
+    self.recover()
+    ~~~~~~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 56, in recover
+    return self.agent.recover_ledger(**args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'recover_ledger'
+
+======================================================================
+ERROR: test_refused_when_the_record_is_not_missing (test_recover_ledger.TestRecoverLedger.test_refused_when_the_record_is_not_missing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 83, in test_refused_when_the_record_is_not_missing
+    self.recover(lost_record=f"{self.fp}.001.approve.json")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 56, in recover
+    return self.agent.recover_ledger(**args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'recover_ledger'
+
+======================================================================
+ERROR: test_refused_when_the_record_was_never_anchored (test_recover_ledger.TestRecoverLedger.test_refused_when_the_record_was_never_anchored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 87, in test_refused_when_the_record_was_never_anchored
+    self.recover(lost_record=f"{self.fp}.009.refuse.json")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 56, in recover
+    return self.agent.recover_ledger(**args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'recover_ledger'
+
+======================================================================
+ERROR: test_reviewer_must_be_the_human (test_recover_ledger.TestRecoverLedger.test_reviewer_must_be_the_human)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 91, in test_reviewer_must_be_the_human
+    self.recover(reviewer="SEEDED-demo")
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_recover_ledger.py", line 56, in recover
+    return self.agent.recover_ledger(**args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'agent' has no attribute 'recover_ledger'
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.328s
+
+FAILED (errors=5)

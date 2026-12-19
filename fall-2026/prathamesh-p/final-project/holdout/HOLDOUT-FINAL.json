@@ -1,0 +1,451 @@
+{
+  "seed": 20261219,
+  "created": "2026-12-19 14:39:07 Eastern Standard Time",
+  "command": "python -I holdout_final.py --seed 20261219",
+  "source": "raw/2026-12-13/ashby-openai.20261213T142716-3c2130.json",
+  "excluded_from": [
+    "raw/2026-11-10/ashby-openai.20261110T095231-e3cc74.a1.json",
+    "raw/2026-11-10/openai.json",
+    "eval/EVAL-SET.json",
+    "holdout/HOLDOUT.json",
+    "JS5 capture manifest (P1-P8)"
+  ],
+  "population": {
+    "source_postings": 904,
+    "eligible_unexposed": 299,
+    "stratum_A": 28,
+    "stratum_B": 271
+  },
+  "strata": {
+    "A": "title matches \\b(network(s|ing)?|infrastructure|security|reliability|SRE|systems?|cloud|platform|datacenter|data center|hardware|site)\\b; 20 drawn",
+    "B": "all other eligible; 10 drawn"
+  },
+  "rule": "Final held-out: drawn before any fix; never used to tune any rule, weight or prompt; scored once, after the fixes. Labels by Prathamesh alone, blind to eval_gate output, with no Claude drafting.",
+  "postings": [
+    {
+      "fid": "F01",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "ffabb49d-c6cd-42c0-829f-d058ff314d47",
+      "title": "Engineering Manager, Infrastructure - Core Experimentation",
+      "locations": [
+        "Seattle"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/ffabb49d-c6cd-42c0-829f-d058ff314d47",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F02",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "339fccac-b6ad-4663-b62f-ecaebd32fa8a",
+      "title": "Senior Employee Relations Partner",
+      "locations": [
+        "London, UK"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/339fccac-b6ad-4663-b62f-ecaebd32fa8a",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F03",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "f772d873-6bfb-4ed1-bfae-af9fafc3e561",
+      "title": "Integrations Architect - Enterprise Systems",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/f772d873-6bfb-4ed1-bfae-af9fafc3e561",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F04",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "c3c752e9-e996-40b0-b0d3-be58aa209d26",
+      "title": "2026 Data Center OpenHouse, Eastland, Texas",
+      "locations": [
+        "US - Remote"
+      ],
+      "workplace": "Remote",
+      "url": "https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F05",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "f9818cd7-66b3-4d68-a354-868ea1ce976e",
+      "title": "Applied AI Architect, Large Enterprise",
+      "locations": [
+        "Paris, France"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/f9818cd7-66b3-4d68-a354-868ea1ce976e",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F06",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "title": "Software Engineer, Workplace Systems",
+      "locations": [
+        "Mountain View",
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F07",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "972ad402-3747-41d3-8407-51ac6178aa9c",
+      "title": "Growth Client Partner, Scaled Ads (MM - DACH Market)",
+      "locations": [
+        "Dublin, Ireland"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/972ad402-3747-41d3-8407-51ac6178aa9c",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F08",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "e1823ba3-a94c-410f-b064-217a1d71c866",
+      "title": "Software Engineer, Space Foundations \u2014 Real-Time Systems",
+      "locations": [
+        "Seattle"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/e1823ba3-a94c-410f-b064-217a1d71c866",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F09",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "5a693757-8c54-43a2-abd7-44ab598d4c6e",
+      "title": "Manufacturing Quality Engineer, Data Center Modular Builds",
+      "locations": [
+        "US - Remote"
+      ],
+      "workplace": "Remote",
+      "url": "https://jobs.ashbyhq.com/openai/5a693757-8c54-43a2-abd7-44ab598d4c6e",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F10",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "f23e6564-d8a4-403c-87ac-5c77c810bf3d",
+      "title": "Security Incident Response Team Manager",
+      "locations": [
+        "San Francisco",
+        "US - Remote"
+      ],
+      "workplace": null,
+      "url": "https://jobs.ashbyhq.com/openai/f23e6564-d8a4-403c-87ac-5c77c810bf3d",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F11",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "9a57d693-24ad-4457-a408-50617551ea5e",
+      "title": "Partner Applied AI Engineer, Google Cloud ",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/9a57d693-24ad-4457-a408-50617551ea5e",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F12",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+      "title": "Strategic Finance, B2B Partnerships & Marketplace",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/588ed38f-cdd8-49aa-9a1e-c4a44cf35285",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F13",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "eecf56df-1a74-4497-a8cd-ea3890d4155a",
+      "title": "Program Manager, Critical Harm Operations",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/eecf56df-1a74-4497-a8cd-ea3890d4155a",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F14",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "681d205f-5b03-4d4d-a024-5ae7815bfde5",
+      "title": "Program Manager, Infrastructure Systems Transformation",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/681d205f-5b03-4d4d-a024-5ae7815bfde5",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F15",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "3ae2f8d2-b687-493e-a963-e175fdbd17b9",
+      "title": "Brand Data Infrastructure Lead",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/3ae2f8d2-b687-493e-a963-e175fdbd17b9",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F16",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "544f33f5-c3f1-47db-b4c0-ef5f82ac618e",
+      "title": "Channel Lead, Hardware",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/544f33f5-c3f1-47db-b4c0-ef5f82ac618e",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F17",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "5a16b8f1-53a4-462b-af46-49872bf2549e",
+      "title": "Electrical Engineer, Power & Charging Systems",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "OnSite",
+      "url": "https://jobs.ashbyhq.com/openai/5a16b8f1-53a4-462b-af46-49872bf2549e",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F18",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "98f65aa5-0f19-4942-9296-63382883dc55",
+      "title": "Site Selection Lead",
+      "locations": [
+        "San Francisco",
+        "Seattle"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/98f65aa5-0f19-4942-9296-63382883dc55",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F19",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "5d258f2f-6031-477d-b49c-aabd9e4ca443",
+      "title": "Hardware Design Engineer, AI for Chip Design",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F20",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "e3f811af-474c-45dd-8563-ba9877e78046",
+      "title": "Device Safety & Risk Operations Fraud Specialist - Toronto",
+      "locations": [
+        "Ontario - Remote"
+      ],
+      "workplace": "Remote",
+      "url": "https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F21",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "10980026-e468-4516-958c-7c697793d1d4",
+      "title": "Software Engineer, Identity Platform ",
+      "locations": [
+        "San Francisco",
+        "Mountain View"
+      ],
+      "workplace": "OnSite",
+      "url": "https://jobs.ashbyhq.com/openai/10980026-e468-4516-958c-7c697793d1d4",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F22",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "26aa2f13-c8b1-4abd-a94c-7be0c453d824",
+      "title": "Product Marketing Manager, Hardware (Japan)",
+      "locations": [
+        "Tokyo, Japan"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/26aa2f13-c8b1-4abd-a94c-7be0c453d824",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F23",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "b57d8763-c8aa-47db-b8c5-9f1807499372",
+      "title": "Sr Structured Finance Execution Lead",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/b57d8763-c8aa-47db-b8c5-9f1807499372",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F24",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "title": "Principal Software Engineer, Model Serving Platform (Performance)",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/afbb911e-31db-4cfc-959a-87bbe8912f09",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F25",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "c355b400-c2e7-4297-a842-1024d10b2aa3",
+      "title": "Client Partner, Ads Solutions - Retail/E-Commerce",
+      "locations": [
+        "San Francisco",
+        "New York City"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/c355b400-c2e7-4297-a842-1024d10b2aa3",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F26",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "d7a54e99-137c-4608-af98-5ff88df54685",
+      "title": "Visual Merchant, Hardware",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/d7a54e99-137c-4608-af98-5ff88df54685",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F27",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "70cfa7de-bf97-41e3-9784-8e123439a1d8",
+      "title": "Engineering Manager, Robotics Embedded Systems",
+      "locations": [
+        "San Francisco"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/70cfa7de-bf97-41e3-9784-8e123439a1d8",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F28",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "83b21911-d467-44ab-af3b-c0b898488ab4",
+      "title": "Forward Deployed Engineer (FDE), Cyber - London",
+      "locations": [
+        "London, UK"
+      ],
+      "workplace": "Hybrid",
+      "url": "https://jobs.ashbyhq.com/openai/83b21911-d467-44ab-af3b-c0b898488ab4",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F29",
+      "stratum": "B",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
+      "title": "Incident Commander, Detection & Response - US",
+      "locations": [
+        "US - Remote"
+      ],
+      "workplace": "Remote",
+      "url": "https://jobs.ashbyhq.com/openai/6cc80c7c-c4ec-41e8-bbdd-a66be512106b",
+      "captured": "2026-12-13"
+    },
+    {
+      "fid": "F30",
+      "stratum": "A",
+      "board": "openai",
+      "platform": "ashby",
+      "id": "a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+      "title": "Geotechnical Engineer, Data Center Development",
+      "locations": [
+        "US - Remote"
+      ],
+      "workplace": "Remote",
+      "url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+      "captured": "2026-12-13"
+    }
+  ]
+}

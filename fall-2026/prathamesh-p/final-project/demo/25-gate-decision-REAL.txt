@@ -1,0 +1,34 @@
+Sat Dec 19 15:19:38 EST 2026
+== approvals/
+0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json
+== record
+{
+ "fingerprint": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45",
+ "decision": "escalate",
+ "approver": "Prathamesh",
+ "approved_at": "2026-12-19T15:19:33.137575-05:00",
+ "statement": "I read the proposal. P1 and P2 look like real fits, but the approval covers all three and P6's export-control sentence still cannot be resolved, so I am not releasing this list.",
+ "label": "REAL",
+ "escalate_to": "international student office (DSO)",
+ "question": "Can an F-1 student on OPT be hired for a role whose posting says it may require access to information protected under U.S. export control laws (EAR)?",
+ "seq": 1,
+ "prev_sha256": null
+}
+== runs/decisions.jsonl
+{"fingerprint": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45", "seq": 1, "decision": "escalate", "approver": "Prathamesh", "record_file": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json", "record_sha256": "b57ceea7cc61925385efba2b0618d3065725b3ffd4bcba6876ffab6f99dd25b0", "recorded_at": "2026-12-19T15:19:33.137575-05:00"}
+== out/decisions.jsonl
+{"fingerprint": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45", "seq": 1, "decision": "escalate", "record_file": "0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json", "record_sha256": "b57ceea7cc61925385efba2b0618d3065725b3ffd4bcba6876ffab6f99dd25b0", "at": "2026-12-19T15:19:33.137575-05:00"}
+== python -I agent.py check --fingerprint 0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45
+[check] REFUSED: truth 2: the last decision is 'escalate' to international student office (DSO): Can an F-1 student on OPT be hired for a role whose posting says it may require access to information protected under U.S. export control laws (EAR)? (0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json)
+exit=1
+== python -I verify_ledger.py
+[verify_ledger] root=final-project records_on_disk=1 anchor_lines=1
+  0fe6dd476bbc...  anchored=1 on_disk=1
+[verify_ledger] PASS
+exit=0
+== ls out/
+EVAL-SET-REPORT.md
+decisions.all.v0.3.jsonl
+decisions.jsonl
+eval-set.json
+evidence.jsonl

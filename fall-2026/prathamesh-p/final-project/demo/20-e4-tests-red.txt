@@ -1,0 +1,46 @@
+test_deleting_the_newest_record_of_any_kind_names_the_gate_log (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_record_of_any_kind_names_the_gate_log) ... FAIL
+test_deleting_the_newest_refusal_is_refused_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_refusal_is_refused_by_the_gate) ... FAIL
+test_every_record_is_logged_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_every_record_is_logged_by_the_gate) ... FAIL
+test_normal_approval_is_still_releasable (test_e4_gate_log.TestGateDecisionLog.test_normal_approval_is_still_releasable) ... ok
+test_restoring_the_same_seq_makes_the_counts_equal (test_e4_gate_log.TestGateDecisionLog.test_restoring_the_same_seq_makes_the_counts_equal) ... ok
+
+======================================================================
+FAIL: test_deleting_the_newest_record_of_any_kind_names_the_gate_log (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_record_of_any_kind_names_the_gate_log)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_e4_gate_log.py", line 63, in test_deleting_the_newest_record_of_any_kind_names_the_gate_log
+    self.assertIn("out/decisions.jsonl", why)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'out/decisions.jsonl' not found in "truth 2: the last decision is 'defer' until 2026-12-13T16:01:00-05:00 (7940d360e749bd3d01b6c331897f06bead6e5783241ddcd045b0d49654194a8e.001.defer.json)"
+
+======================================================================
+FAIL: test_deleting_the_newest_refusal_is_refused_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_deleting_the_newest_refusal_is_refused_by_the_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_e4_gate_log.py", line 50, in test_deleting_the_newest_refusal_is_refused_by_the_gate
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_every_record_is_logged_by_the_gate (test_e4_gate_log.TestGateDecisionLog.test_every_record_is_logged_by_the_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_e4_gate_log.py", line 42, in test_every_record_is_logged_by_the_gate
+    self.assertEqual([(l["fingerprint"], l["seq"], l["decision"]) for l in lines], [(self.fp, 1, "approve")])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != [('7940d360e749bd3d01b6c331897f06bead6e578[37 chars]ve')]
+
+Second list contains 1 additional elements.
+First extra element 0:
+('7940d360e749bd3d01b6c331897f06bead6e5783241ddcd045b0d49654194a8e', 1, 'approve')
+
+- []
++ [('7940d360e749bd3d01b6c331897f06bead6e5783241ddcd045b0d49654194a8e',
++   1,
++   'approve')]
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.141s
+
+FAILED (failures=3)

@@ -1,0 +1,12 @@
+test_draw_is_reproducible_from_the_seed (test_holdout_final.TestHoldoutFinal.test_draw_is_reproducible_from_the_seed) ... ok
+test_js3_holdout_and_eval_set_ids_are_excluded (test_holdout_final.TestHoldoutFinal.test_js3_holdout_and_eval_set_ids_are_excluded) ... ok
+test_no_eligible_posting_was_exposed_before (test_holdout_final.TestHoldoutFinal.test_no_eligible_posting_was_exposed_before) ... ok
+test_refuses_to_overwrite (test_holdout_final.TestHoldoutFinal.test_refuses_to_overwrite) ... ok
+test_sheet_shows_no_verdicts (test_holdout_final.TestHoldoutFinal.test_sheet_shows_no_verdicts) ... ok
+test_stored_set_matches_the_seeded_draw (test_holdout_final.TestHoldoutFinal.test_stored_set_matches_the_seeded_draw) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.414s
+
+OK
+[refused] <USER_HOME>\AppData\Local\Temp\tmphgk8cv96\h.json exists; the final held-out sample is drawn once. Delete it by hand only with Prathamesh's approval.

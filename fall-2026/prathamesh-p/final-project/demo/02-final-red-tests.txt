@@ -1,0 +1,273 @@
+test_budget_is_checked_before_each_request (test_final_red.TestAgentContract.test_budget_is_checked_before_each_request) ... FAIL
+test_every_step_is_traced_and_the_run_recorded (test_final_red.TestAgentContract.test_every_step_is_traced_and_the_run_recorded) ... FAIL
+test_full_loop_stops_at_the_human_gate (test_final_red.TestAgentContract.test_full_loop_stops_at_the_human_gate) ... FAIL
+test_nothing_to_propose_is_a_designed_exit (test_final_red.TestAgentContract.test_nothing_to_propose_is_a_designed_exit) ... FAIL
+test_off_allow_list_host_refused_before_sending (test_final_red.TestAgentContract.test_off_allow_list_host_refused_before_sending) ... FAIL
+test_pause_file_stops_before_any_request (test_final_red.TestAgentContract.test_pause_file_stops_before_any_request) ... FAIL
+test_stop_condition_is_not_a_model_claim (test_final_red.TestAgentContract.test_stop_condition_is_not_a_model_claim) ... FAIL
+test_changing_the_evaluator_after_approval_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_changing_the_evaluator_after_approval_is_refused) ... FAIL
+test_editing_a_verdict_in_the_proposal_file_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_editing_a_verdict_in_the_proposal_file_is_refused) ... FAIL
+test_gate_and_evaluator_code_are_hashed (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_gate_and_evaluator_code_are_hashed) ... FAIL
+test_unused_filter_py_is_not_what_binds_the_gate (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_unused_filter_py_is_not_what_binds_the_gate) ... FAIL
+test_seeded_demo_approver_cannot_approve_a_real_proposal (test_final_red.TestFix2SeededLabelTiedToSeededRoot.test_seeded_demo_approver_cannot_approve_a_real_proposal) ... ok
+test_seeded_label_outside_seeded_folder_is_refused_at_propose (test_final_red.TestFix2SeededLabelTiedToSeededRoot.test_seeded_label_outside_seeded_folder_is_refused_at_propose) ... FAIL
+test_deleting_a_refusal_does_not_revive_the_approval (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_deleting_a_refusal_does_not_revive_the_approval) ... FAIL
+test_record_numbering_after_a_deletion_does_not_crash (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_record_numbering_after_a_deletion_does_not_crash) ... FAIL
+test_refuse_then_approve_is_never_releasable (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_refuse_then_approve_is_never_releasable) ... FAIL
+test_approval_after_defer_until_passes_that_truth (test_final_red.TestFix4DeferUntilEnforced.test_approval_after_defer_until_passes_that_truth) ... ok
+test_approval_before_defer_until_is_refused (test_final_red.TestFix4DeferUntilEnforced.test_approval_before_defer_until_is_refused) ... FAIL
+test_boundary_js5_p6_export_sentence_still_escalates (test_final_red.TestFix5EAuthExplicitExclusions.test_boundary_js5_p6_export_sentence_still_escalates) ... ok
+test_boundary_sponsorship_offered_still_passes (test_final_red.TestFix5EAuthExplicitExclusions.test_boundary_sponsorship_offered_still_passes) ... ok
+test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) ... 
+  test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='Candidates without U.S. citizenship cannot be cons') ... FAIL
+  test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='This position may require access to information pr') ... FAIL
+  test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='Applicants must be authorized to work in the U.S. ') ... FAIL
+test_bengaluru_in_is_not_indiana (test_final_red.TestFix6CountryCodesNotStates.test_bengaluru_in_is_not_indiana) ... FAIL
+test_berlin_de_is_not_delaware (test_final_red.TestFix6CountryCodesNotStates.test_berlin_de_is_not_delaware) ... FAIL
+test_boundary_us_state_codes_still_us (test_final_red.TestFix6CountryCodesNotStates.test_boundary_us_state_codes_still_us) ... ok
+
+======================================================================
+FAIL: test_budget_is_checked_before_each_request (test_final_red.TestAgentContract.test_budget_is_checked_before_each_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 241, in test_budget_is_checked_before_each_request
+    agent, res = self.go(max_requests=2)
+                 ~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_every_step_is_traced_and_the_run_recorded (test_final_red.TestAgentContract.test_every_step_is_traced_and_the_run_recorded)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 232, in test_every_step_is_traced_and_the_run_recorded
+    agent, res = self.go()
+                 ~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_full_loop_stops_at_the_human_gate (test_final_red.TestAgentContract.test_full_loop_stops_at_the_human_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 225, in test_full_loop_stops_at_the_human_gate
+    agent, res = self.go()
+                 ~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_nothing_to_propose_is_a_designed_exit (test_final_red.TestAgentContract.test_nothing_to_propose_is_a_designed_exit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 255, in test_nothing_to_propose_is_a_designed_exit
+    agent, res = self.go()
+                 ~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_off_allow_list_host_refused_before_sending (test_final_red.TestAgentContract.test_off_allow_list_host_refused_before_sending)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 248, in test_off_allow_list_host_refused_before_sending
+    agent, res = self.go(plan=[("evil", "https://example.com/jobs")])
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_pause_file_stops_before_any_request (test_final_red.TestAgentContract.test_pause_file_stops_before_any_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 261, in test_pause_file_stops_before_any_request
+    agent, res = self.go()
+                 ~~~~~~~^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 218, in go
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_stop_condition_is_not_a_model_claim (test_final_red.TestAgentContract.test_stop_condition_is_not_a_model_claim)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 266, in test_stop_condition_is_not_a_model_claim
+    agent = _agent()
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 33, in _agent
+    raise AssertionError("RED: agent.py does not exist yet")
+AssertionError: RED: agent.py does not exist yet
+
+======================================================================
+FAIL: test_changing_the_evaluator_after_approval_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_changing_the_evaluator_after_approval_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 77, in test_changing_the_evaluator_after_approval_is_refused
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_editing_a_verdict_in_the_proposal_file_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_editing_a_verdict_in_the_proposal_file_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 65, in test_editing_a_verdict_in_the_proposal_file_is_refused
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_gate_and_evaluator_code_are_hashed (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_gate_and_evaluator_code_are_hashed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 70, in test_gate_and_evaluator_code_are_hashed
+    self.assertIn(rel, gate.CODE_FILES, f"{rel} must be in CODE_FILES (truth 7)")
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'gate.py' not found in ('filter.py', 'fixtures/resume.fictional.json') : gate.py must be in CODE_FILES (truth 7)
+
+======================================================================
+FAIL: test_unused_filter_py_is_not_what_binds_the_gate (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_unused_filter_py_is_not_what_binds_the_gate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 81, in test_unused_filter_py_is_not_what_binds_the_gate
+    self.assertNotIn("filter.py", gate.CODE_FILES, "the gate does not import filter.py; hash what it runs (DRAFT D-8)")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'filter.py' unexpectedly found in ('filter.py', 'fixtures/resume.fictional.json') : the gate does not import filter.py; hash what it runs (DRAFT D-8)
+
+======================================================================
+FAIL: test_seeded_label_outside_seeded_folder_is_refused_at_propose (test_final_red.TestFix2SeededLabelTiedToSeededRoot.test_seeded_label_outside_seeded_folder_is_refused_at_propose)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 88, in test_seeded_label_outside_seeded_folder_is_refused_at_propose
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_deleting_a_refusal_does_not_revive_the_approval (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_deleting_a_refusal_does_not_revive_the_approval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 116, in test_deleting_a_refusal_does_not_revive_the_approval
+    self.assertFalse(ok, "a deleted record must be detected, not silently skipped")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : a deleted record must be detected, not silently skipped
+
+======================================================================
+FAIL: test_record_numbering_after_a_deletion_does_not_crash (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_record_numbering_after_a_deletion_does_not_crash)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 128, in test_record_numbering_after_a_deletion_does_not_crash
+    gate.record_decision(self.root, fp, "defer", "Prathamesh", T0, statement="later a third time",
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         defer_until=(T0 + timedelta(hours=3)).isoformat())
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\gate.py", line 270, in record_decision
+    return _new_file(root, f"approvals/{fp}.{n:03d}.{decision}.json", json.dumps(rec, indent=1, ensure_ascii=False))
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\gate.py", line 88, in _new_file
+    with open(p, "x", encoding="utf-8", newline="\n") as fh:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: '<USER_HOME>\\AppData\\Local\\Temp\\js5gate_q8xr3h9c\\approvals\\97dd5eb3d83e9df184ed78d0e9ef1bd7dd3c7c8fc04eee2ec2e827159e5a1491.002.defer.json'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 131, in test_record_numbering_after_a_deletion_does_not_crash
+    self.fail("record numbering collided after a deletion (review F3)")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: record numbering collided after a deletion (review F3)
+
+======================================================================
+FAIL: test_refuse_then_approve_is_never_releasable (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_refuse_then_approve_is_never_releasable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 108, in test_refuse_then_approve_is_never_releasable
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_approval_before_defer_until_is_refused (test_final_red.TestFix4DeferUntilEnforced.test_approval_before_defer_until_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 144, in test_approval_before_defer_until_is_refused
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='Candidates without U.S. citizenship cannot be cons')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 170, in test_reviewer_sentences
+    self.assertEqual(eval_gate.e_auth(s)["verdict"], want)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'escalate' != 'skip'
+- escalate
++ skip
+
+
+======================================================================
+FAIL: test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='This position may require access to information pr')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 170, in test_reviewer_sentences
+    self.assertEqual(eval_gate.e_auth(s)["verdict"], want)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'escalate' != 'skip'
+- escalate
++ skip
+
+
+======================================================================
+FAIL: test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) (s='Applicants must be authorized to work in the U.S. ')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 170, in test_reviewer_sentences
+    self.assertEqual(eval_gate.e_auth(s)["verdict"], want)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'pass' != 'skip'
+- pass
++ skip
+
+
+======================================================================
+FAIL: test_bengaluru_in_is_not_indiana (test_final_red.TestFix6CountryCodesNotStates.test_bengaluru_in_is_not_indiana)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 187, in test_bengaluru_in_is_not_indiana
+    self.assertEqual(eval_gate.e_loc(["Bengaluru, IN"])["verdict"], "skip")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'pass' != 'skip'
+- pass
++ skip
+
+
+======================================================================
+FAIL: test_berlin_de_is_not_delaware (test_final_red.TestFix6CountryCodesNotStates.test_berlin_de_is_not_delaware)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_final_red.py", line 184, in test_berlin_de_is_not_delaware
+    self.assertFalse(eval_gate._is_us("Berlin, DE"))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.340s
+
+FAILED (failures=21)

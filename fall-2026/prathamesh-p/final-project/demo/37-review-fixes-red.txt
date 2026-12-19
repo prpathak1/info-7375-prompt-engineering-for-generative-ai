@@ -1,0 +1,162 @@
+test_budgets_above_d3_are_refused_before_any_request (test_review_fixes.TestFinding10BudgetCapAndDocstring.test_budgets_above_d3_are_refused_before_any_request) ... FAIL
+test_gate_docstring_no_longer_names_filter_py (test_review_fixes.TestFinding10BudgetCapAndDocstring.test_gate_docstring_no_longer_names_filter_py) ... FAIL
+test_a_logged_refusal_is_final_even_if_a_hand_written_record_replaces_it (test_review_fixes.TestFinding1NoDecisionOnABrokenLog.test_a_logged_refusal_is_final_even_if_a_hand_written_record_replaces_it) ... FAIL
+test_record_decision_refuses_after_the_newest_refusal_was_deleted (test_review_fixes.TestFinding1NoDecisionOnABrokenLog.test_record_decision_refuses_after_the_newest_refusal_was_deleted) ... FAIL
+test_editing_the_newest_record_content_is_refused (test_review_fixes.TestFinding2NewestRecordCannotBeEdited.test_editing_the_newest_record_content_is_refused) ... FAIL
+test_file_name_and_content_decision_must_agree (test_review_fixes.TestFinding2NewestRecordCannotBeEdited.test_file_name_and_content_decision_must_agree) ... FAIL
+test_incomplete_manifest_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_incomplete_manifest_is_refused) ... FAIL
+test_manifest_with_an_unattempted_request_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_manifest_with_an_unattempted_request_is_refused) ... FAIL
+test_unlabelled_manifest_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_unlabelled_manifest_is_refused) ... FAIL
+test_edited_verdict_with_recomputed_fingerprint_is_refused (test_review_fixes.TestFinding4ProposalsDoNotVouchForThemselves.test_edited_verdict_with_recomputed_fingerprint_is_refused) ... FAIL
+test_seeded_label_in_a_real_root_cannot_be_approved_or_released (test_review_fixes.TestFinding4ProposalsDoNotVouchForThemselves.test_seeded_label_in_a_real_root_cannot_be_approved_or_released) ... FAIL
+test_every_js5_phrase_is_still_active (test_review_fixes.TestFinding5RestoredPhrases.test_every_js5_phrase_is_still_active) ... ok
+test_not_sponsor (test_review_fixes.TestFinding5RestoredPhrases.test_not_sponsor) ... ok
+test_unable_to_sponsor (test_review_fixes.TestFinding5RestoredPhrases.test_unable_to_sponsor) ... ok
+test_will_not_sponsor (test_review_fixes.TestFinding5RestoredPhrases.test_will_not_sponsor) ... ok
+test_defer_past_expiry_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_defer_past_expiry_is_refused) ... FAIL
+test_naive_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_naive_defer_until_is_refused) ... FAIL
+test_past_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_past_defer_until_is_refused) ... FAIL
+test_unparseable_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_unparseable_defer_until_is_refused) ... FAIL
+
+======================================================================
+FAIL: test_budgets_above_d3_are_refused_before_any_request (test_review_fixes.TestFinding10BudgetCapAndDocstring.test_budgets_above_d3_are_refused_before_any_request)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 205, in test_budgets_above_d3_are_refused_before_any_request
+    self.assertEqual(res["status"], "policy_refused", kw)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'error' != 'policy_refused'
+- error
++ policy_refused
+ : {'max_requests': 7}
+
+======================================================================
+FAIL: test_gate_docstring_no_longer_names_filter_py (test_review_fixes.TestFinding10BudgetCapAndDocstring.test_gate_docstring_no_longer_names_filter_py)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 211, in test_gate_docstring_no_longer_names_filter_py
+    self.assertNotIn("filter.py", (HERE / "gate.py").read_text(encoding="utf-8").split('"""')[1])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'filter.py' unexpectedly found in 'gate.py: the human approval gate of APPROVAL.md (D-0..D-12 APPROVED by Prathamesh 2026-12-13 14:17:07 EST).\nStandard library only.\n\nThe gate guards one action: writing out/RELEASED-SHORTLIST.md (D-0). The agent never applies, emails, messages or logs in.\n\n  python -I gate.py propose --manifest raw/<day>/capture.<run>.json [--corpus cloudflare=raw/...json ...]\n  python -I gate.py show      --proposal proposals/<fp>.json\n  python -I gate.py approve   --fingerprint <64 hex> --approver Prathamesh --statement "..." [--resolve P4="..."]\n  python -I gate.py refuse    --fingerprint <64 hex> --approver Prathamesh --statement "..."\n  python -I gate.py defer     --fingerprint <64 hex> --approver Prathamesh --statement "..." --defer-until <ISO time>\n  python -I gate.py escalate  --fingerprint <64 hex> --approver Prathamesh --statement "..." --escalate-to <role> --question "..."\n  python -I gate.py check     --proposal proposals/<fp>.json\n  python -I gate.py release   --proposal proposals/<fp>.json\n\nClaude Code never runs approve/refuse/defer/escalate on a REAL proposal (D-5, procedural: same Windows user).\n\nRelease predicate, checked in this order; the first false truth stops the release and names itself (APPROVAL §2.1):\n  1 an approval record exists, with an authorized approver for the proposal\'s label and all required fields\n  2 the last record\'s decision is "approve"\n  3 the fingerprint recomputed now (scope, raw-file sha256s, per-posting fields re-extracted from the raw files)\n    equals the proposal\'s and the record\'s; a changed posting is named with the changed field\n  4 now < expires_at (captured_at + 24 h; never extended)\n  5 every proposed posting was HTTP 200 with its id present in this capture\n  6 every proposed posting\'s evaluation is pass, or escalate with a resolution in the approval record\n  7 filter.py and the persona fixture have the sha256 recorded in the proposal\n  8 this fingerprint has not been released before (single use): not in the log, no release file on disk names it,\n    and the release file name is free (fixed 2026-12-13 after the controlled failure; FAILURE.md section 4)\n  9 no PAUSE file\n'
+
+======================================================================
+FAIL: test_a_logged_refusal_is_final_even_if_a_hand_written_record_replaces_it (test_review_fixes.TestFinding1NoDecisionOnABrokenLog.test_a_logged_refusal_is_final_even_if_a_hand_written_record_replaces_it)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 89, in test_a_logged_refusal_is_final_even_if_a_hand_written_record_replaces_it
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_record_decision_refuses_after_the_newest_refusal_was_deleted (test_review_fixes.TestFinding1NoDecisionOnABrokenLog.test_record_decision_refuses_after_the_newest_refusal_was_deleted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 76, in test_record_decision_refuses_after_the_newest_refusal_was_deleted
+    with self.assertRaises(gate.GateRefused) as cm:
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_editing_the_newest_record_content_is_refused (test_review_fixes.TestFinding2NewestRecordCannotBeEdited.test_editing_the_newest_record_content_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 101, in test_editing_the_newest_record_content_is_refused
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_file_name_and_content_decision_must_agree (test_review_fixes.TestFinding2NewestRecordCannotBeEdited.test_file_name_and_content_decision_must_agree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 108, in test_file_name_and_content_decision_must_agree
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_incomplete_manifest_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_incomplete_manifest_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 130, in test_incomplete_manifest_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_manifest_with_an_unattempted_request_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_manifest_with_an_unattempted_request_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 142, in test_manifest_with_an_unattempted_request_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_unlabelled_manifest_is_refused (test_review_fixes.TestFinding3OnlyCompleteLabelledCaptures.test_unlabelled_manifest_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 135, in test_unlabelled_manifest_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_edited_verdict_with_recomputed_fingerprint_is_refused (test_review_fixes.TestFinding4ProposalsDoNotVouchForThemselves.test_edited_verdict_with_recomputed_fingerprint_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 169, in test_edited_verdict_with_recomputed_fingerprint_is_refused
+    self.assertFalse(ok)
+    ~~~~~~~~~~~~~~~~^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_seeded_label_in_a_real_root_cannot_be_approved_or_released (test_review_fixes.TestFinding4ProposalsDoNotVouchForThemselves.test_seeded_label_in_a_real_root_cannot_be_approved_or_released)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 153, in test_seeded_label_in_a_real_root_cannot_be_approved_or_released
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_defer_past_expiry_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_defer_past_expiry_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 184, in test_defer_past_expiry_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_naive_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_naive_defer_until_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 175, in test_naive_defer_until_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_past_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_past_defer_until_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 179, in test_past_defer_until_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+======================================================================
+FAIL: test_unparseable_defer_until_is_refused (test_review_fixes.TestFinding9DeferUntilValidated.test_unparseable_defer_until_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\info7375\info-7375-prompt-engineering-for-generative-ai\fall-2026\prathamesh-p\final-project\tests\test_review_fixes.py", line 189, in test_unparseable_defer_until_is_refused
+    with self.assertRaises(gate.GateRefused):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: GateRefused not raised
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.468s
+
+FAILED (failures=15)

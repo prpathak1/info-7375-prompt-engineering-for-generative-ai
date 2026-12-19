@@ -1,0 +1,30 @@
+test_budget_is_checked_before_each_request (test_final_red.TestAgentContract.test_budget_is_checked_before_each_request) ... ok
+test_every_step_is_traced_and_the_run_recorded (test_final_red.TestAgentContract.test_every_step_is_traced_and_the_run_recorded) ... ok
+test_full_loop_stops_at_the_human_gate (test_final_red.TestAgentContract.test_full_loop_stops_at_the_human_gate) ... ok
+test_nothing_to_propose_is_a_designed_exit (test_final_red.TestAgentContract.test_nothing_to_propose_is_a_designed_exit) ... ok
+test_off_allow_list_host_refused_before_sending (test_final_red.TestAgentContract.test_off_allow_list_host_refused_before_sending) ... ok
+test_pause_file_stops_before_any_request (test_final_red.TestAgentContract.test_pause_file_stops_before_any_request) ... ok
+test_stop_condition_is_not_a_model_claim (test_final_red.TestAgentContract.test_stop_condition_is_not_a_model_claim) ... ok
+test_changing_the_evaluator_after_approval_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_changing_the_evaluator_after_approval_is_refused) ... ok
+test_editing_a_verdict_in_the_proposal_file_is_refused (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_editing_a_verdict_in_the_proposal_file_is_refused) ... ok
+test_gate_and_evaluator_code_are_hashed (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_gate_and_evaluator_code_are_hashed) ... ok
+test_unused_filter_py_is_not_what_binds_the_gate (test_final_red.TestFix1FingerprintBindsVerdictsCodeAndCorpus.test_unused_filter_py_is_not_what_binds_the_gate) ... ok
+test_seeded_demo_approver_cannot_approve_a_real_proposal (test_final_red.TestFix2SeededLabelTiedToSeededRoot.test_seeded_demo_approver_cannot_approve_a_real_proposal) ... ok
+test_seeded_label_outside_seeded_folder_is_refused_at_propose (test_final_red.TestFix2SeededLabelTiedToSeededRoot.test_seeded_label_outside_seeded_folder_is_refused_at_propose) ... ok
+test_deleting_a_middle_record_is_detected (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_deleting_a_middle_record_is_detected) ... ok
+test_deleting_the_newest_refusal_does_not_revive_the_approval (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_deleting_the_newest_refusal_does_not_revive_the_approval) ... expected failure
+test_record_numbering_after_a_deletion_does_not_crash (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_record_numbering_after_a_deletion_does_not_crash) ... ok
+test_refuse_then_approve_is_never_releasable (test_final_red.TestFix3RefusalFinalAndLedgerIntact.test_refuse_then_approve_is_never_releasable) ... ok
+test_approval_after_defer_until_passes_that_truth (test_final_red.TestFix4DeferUntilEnforced.test_approval_after_defer_until_passes_that_truth) ... ok
+test_approval_before_defer_until_is_refused (test_final_red.TestFix4DeferUntilEnforced.test_approval_before_defer_until_is_refused) ... ok
+test_boundary_js5_p6_export_sentence_still_escalates (test_final_red.TestFix5EAuthExplicitExclusions.test_boundary_js5_p6_export_sentence_still_escalates) ... ok
+test_boundary_sponsorship_offered_still_passes (test_final_red.TestFix5EAuthExplicitExclusions.test_boundary_sponsorship_offered_still_passes) ... ok
+test_reviewer_sentences (test_final_red.TestFix5EAuthExplicitExclusions.test_reviewer_sentences) ... ok
+test_bengaluru_in_is_not_indiana (test_final_red.TestFix6CountryCodesNotStates.test_bengaluru_in_is_not_indiana) ... ok
+test_berlin_de_is_not_delaware (test_final_red.TestFix6CountryCodesNotStates.test_berlin_de_is_not_delaware) ... ok
+test_boundary_us_state_codes_still_us (test_final_red.TestFix6CountryCodesNotStates.test_boundary_us_state_codes_still_us) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.575s
+
+OK (expected failures=1)

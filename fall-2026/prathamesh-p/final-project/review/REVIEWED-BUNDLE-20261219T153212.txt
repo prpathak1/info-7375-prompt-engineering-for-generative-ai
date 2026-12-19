@@ -1,0 +1,1622 @@
+===== FILE: agent.py (sha256 70d55285fea287ce8359e06e5c6aeede98a618a63c1c1e034d11dea394cb5812) =====
+#!/usr/bin/env python3
+"""agent.py: the one entry point of the Honest Shortlist agent (FINAL-GATE.md, APPROVED 2026-12-19 14:51:26 EST).
+
+One run is a bounded loop over fixed steps. Each step observes, decides, acts, and writes one trace line:
+
+    pause_check -> fetch -> filter -> propose -> stop (awaiting_human)
+
+- FETCH: the 6 approved GETs (capture.PLAN), HTTPS, two hosts, port 443. The whole plan is checked against the
+  allow-list BEFORE anything is sent (D-6); the request budget is checked BEFORE each request (D-3). No retries.
+- FILTER: eval_gate E-live, E-loc, E-auth, E-kw on P1-P8 (no model, D-4 Option A).
+- PROPOSE: gate.build_proposal, fingerprinted, written once to proposals/.
+- STOP: the loop ends only in a terminal state (TERMINAL). It never releases: release is a separate human command.
+
+The stop condition is the step machine plus the budgets (MAX_STEPS, max_requests, max_seconds). Nothing a model
+says can end or extend a run; there is no model call in this file.
+
+Usage:
+    python -I agent.py run                                  # LIVE: 6 GETs, then stop at the human gate
+    python -I agent.py run --replay raw/2026-12-13/capture.20261213T142716-3c2130.json   # offline, no network
+    python -I agent.py run --max-requests 2                 # deliberate failure: budget_exhausted (exit 4)
+    python -I agent.py status
+    python -I agent.py check   --fingerprint <64 hex>
+    python -I agent.py approve --fingerprint <64 hex> --approver Prathamesh --statement "..." [--resolve P6="..."]
+    python -I agent.py refuse | defer | escalate  (same flags as gate.py) ;  python -I agent.py release --fingerprint <64 hex>
+Exit codes: 0 awaiting_human, 2 error, 3 incomplete, 4 budget_exhausted, 5 nothing_to_propose, 6 policy_refused, 7 paused.
+"""
+from __future__ import annotations
+
+import importlib.util
+import json
+import os
+import secrets
+import sys
+import time
+from datetime import datetime
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+
+def _load(name):
+    path = HERE / f"{name}.py"
+    mod = sys.modules.get(name)
+    if mod is not None and Path(getattr(mod, "__file__", "")).resolve() == path:
+        return mod
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[name] = mod
+    spec.loader.exec_module(mod)
+    return mod
+
+
+gate = _load("gate")
+capture = _load("capture")
+
+TERMINAL = {"awaiting_human": 0, "error": 2, "incomplete": 3, "budget_exhausted": 4,
+            "nothing_to_propose": 5, "policy_refused": 6, "paused": 7}
+STEPS = ("pause_check", "fetch", "filter", "propose", "stop")
+MAX_STEPS = 10           # hard ceiling on loop iterations (D-3); the machine needs 5
+MAX_REQUESTS = 6         # D-3
+MAX_SECONDS = 120        # D-3
+MAX_SHOWN = gate.ATTENTION
+
+
+class _Run:
+    def __init__(self, root, run_id, now, clock):
+        self.root, self.run_id, self.now, self.clock = Path(root), run_id, now, clock
+        self.trace_rel = f"traces/{run_id}.jsonl"
+        self.t0 = time.monotonic()
+
+    def trace(self, step, **obs):
+        line = {"run_id": self.run_id, "step": step, "at": (self.clock() if self.clock else self.now).isoformat(), **obs}
+        p = self.root / self.trace_rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        with open(p, "a", encoding="utf-8", newline="\n") as fh:
+            fh.write(json.dumps(line, ensure_ascii=False) + "\n")
+
+    def elapsed(self):
+        return time.monotonic() - self.t0
+
+
+def _fetch(r, transport, plan, max_requests, max_seconds):
+    """Returns (manifest_rel, status_or_None). status is a terminal status when the run must stop here."""
+    for key, url in plan:  # D-6: the whole plan is checked before the first byte is sent
+        try:
+            capture.check(url)
+        except capture.HostRefused as e:
+            r.trace("fetch", decision="refuse_plan", key=key, url=url, reason=str(e))
+            return None, "policy_refused"
+    day = r.now.strftime("%Y-%m-%d")
+    reqs, sent, status = [], 0, None
+    for key, url in plan:
+        if status is None and sent >= max_requests:
+            status = "budget_exhausted"
+        if status is None and r.elapsed() > max_seconds:
+            status = "budget_exhausted"
+        if status is not None:
+            reqs.append({"key": key, "url": url, "http_status": None, "raw_file": None, "sha256": None,
+                         "fetched_at": None, "note": "not attempted: budget"})
+            r.trace("fetch", decision="not_attempted_budget", key=key, sent=sent, max_requests=max_requests)
+            continue
+        sent += 1
+        t = r.clock() if r.clock else r.now
+        st, body, err = capture.fetch_one(url, transport)
+        rel = f"raw/{day}/{key}.{r.run_id}.json"
+        digest = gate.sha(body)
+        capture._write_once(r.root, rel, body)
+        meta = (f"file={Path(rel).name}\nurl={url}\nhttp_status={st}\nbytes={len(body)}\nsha256={digest}\n"
+                f"fetched_local={t.isoformat()}\nrun_id={r.run_id}\nerror={err}\n")
+        capture._write_once(r.root, f"raw/{day}/{key}.{r.run_id}.fetch.txt", meta.encode("utf-8"))
+        reqs.append({"key": key, "url": url, "http_status": st, "raw_file": rel, "sha256": digest,
+                     "fetched_at": t.isoformat(), "error": err})
+        r.trace("fetch", decision="get", key=key, http_status=st, bytes=len(body), sha256=digest, error=err,
+                sent=sent, max_requests=max_requests)
+    if status is None and any(q.get("error") for q in reqs):
+        status = "incomplete"   # a transport error: the capture cannot be trusted as a whole
+    man = {"run_id": r.run_id, "label": "REAL", "captured_at": r.now.isoformat(), "requests_sent": sent,
+           "budget": max_requests, "requests": reqs, "complete": status is None}
+    man_rel = f"raw/{day}/capture.{r.run_id}.json"
+    capture._write_once(r.root, man_rel, json.dumps(man, indent=1).encode("utf-8"))
+    return man_rel, status
+
+
+def run(root, *, transport=None, now, run_id, max_requests=MAX_REQUESTS, max_seconds=MAX_SECONDS,
+        max_shown=MAX_SHOWN, plan=None, corpus=None, replay=None, clock=None):
+    """Run the loop once. Returns {"status", "exit", "proposal", "trace", "record", "steps", ...}.
+    replay: a stored capture manifest (rel path) used instead of FETCH; no network."""
+    root = Path(root)
+    r = _Run(root, run_id, now, clock)
+    plan = list(plan if plan is not None else capture.PLAN)
+    res = {"run_id": run_id, "mode": "replay" if replay else "live", "proposal": None, "trace": r.trace_rel,
+           "max_requests": max_requests, "max_seconds": max_seconds, "max_shown": max_shown, "steps": 0}
+    status, manifest_rel, prop = None, replay, None
+    state = "pause_check"
+    try:
+        for _ in range(MAX_STEPS):
+            res["steps"] += 1
+            if state == "pause_check":
+                paused = (root / "PAUSE").exists()
+                r.trace("pause_check", decision="stop" if paused else "continue", pause_file=paused)
+                if paused:
+                    status = "paused"
+                state = "fetch"
+            elif state == "fetch":
+                if replay:
+                    r.trace("fetch", decision="replay", manifest=replay)
+                else:
+                    manifest_rel, status = _fetch(r, transport, plan, max_requests, max_seconds)
+                res["manifest"] = manifest_rel
+                state = "filter"
+            elif state == "filter":
+                prop = gate.build_proposal(root, manifest_rel, corpus or {}, now)
+                sr = prop["skip_rate"]
+                r.trace("filter", evaluated=sr["evaluated"], skipped=sr["skipped"], escalated=sr["escalated"],
+                        passed=sr["passed"], verdicts={**{p["p"]: p["eval"]["verdict"] for p in prop["postings"]},
+                                                       **{s["p"]: "skip" for s in prop["skipped"]}})
+                state = "propose"
+            elif state == "propose":
+                if not prop["postings"]:
+                    r.trace("propose", decision="nothing_to_propose", skipped=[s["p"] for s in prop["skipped"]])
+                    status = "nothing_to_propose"
+                else:
+                    path = gate.write_proposal(root, prop)
+                    res["proposal"] = Path(os.path.realpath(path)).relative_to(Path(os.path.realpath(root))).as_posix()
+                    res["fingerprint"] = prop["fingerprint"]
+                    r.trace("propose", decision="write_proposal", fingerprint=prop["fingerprint"],
+                            shown=[p["p"] for p in prop["postings"]], expires_at=prop["expires_at"])
+                    status = "awaiting_human"
+                state = "stop"
+            if status is not None:
+                break
+        else:
+            status = "error"
+            res["error"] = f"MAX_STEPS={MAX_STEPS} reached without a terminal state"
+    except (gate.GateRefused, capture.HostRefused) as e:
+        status, res["error"] = "policy_refused", f"{type(e).__name__}: {e}"
+    except Exception as e:  # noqa: BLE001 - every failure still ends in a designed, recorded exit
+        status, res["error"] = "error", f"{type(e).__name__}: {e}"
+    res["status"], res["exit"] = status, TERMINAL[status]
+    r.trace("stop", status=status, exit=res["exit"], proposal=res["proposal"], error=res.get("error"))
+    res["record"] = f"runs/{run_id}-{status}.json"
+    rec = root / res["record"]
+    rec.parent.mkdir(parents=True, exist_ok=True)
+    with open(rec, "x", encoding="utf-8", newline="\n") as fh:  # write-once
+        fh.write(json.dumps({**res, "finished_at": (clock() if clock else now).isoformat()}, indent=1) + "\n")
+    return res
+
+
+# ---------------------------------------------------------------- human decisions (sheet E1, approved 2026-12-19 15:01:14)
+ANCHOR = "runs/decisions.jsonl"
+
+
+def decide(root, fp, decision, approver, now, **kw):
+    """Record one human decision through the gate, then append one line to runs/decisions.jsonl (append-only).
+    The anchor is what verify_ledger.py (independent of gate.py) compares approvals/ against. A decision the gate
+    refuses writes no anchor line."""
+    root = Path(root)
+    path = gate.record_decision(root, fp, decision, approver, now, **kw)
+    rec = json.loads(path.read_text(encoding="utf-8"))
+    line = {"fingerprint": fp, "seq": rec["seq"], "decision": decision, "approver": approver,
+            "record_file": path.name, "record_sha256": gate.file_sha(path.parent, path.name),
+            "recorded_at": now.isoformat()}
+    a = root / ANCHOR
+    a.parent.mkdir(parents=True, exist_ok=True)
+    with open(a, "a", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(line, ensure_ascii=False) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+    return path
+
+
+RECOVERIES = "runs/ledger-recoveries.jsonl"
+
+
+def recover_ledger(root, fp, lost_record, reviewer, statement, now, approver):
+    """Reviewed recovery of a deleted decision record (sheet E3, option (a), approved 2026-12-19 15:01:14).
+    Only a record that the anchor holds and approvals/ lacks; only the NEWEST one (so it gets back its own number);
+    only a refusal (a recovery restores, it never changes a decision). The recovery line is written FIRST."""
+    root = Path(root)
+    if reviewer not in gate.APPROVERS["REAL"]:
+        raise gate.GateRefused(f"the reviewer must be the human ({sorted(gate.APPROVERS['REAL'])}), not {reviewer!r}")
+    anchors = [json.loads(l) for l in (root / ANCHOR).read_text(encoding="utf-8").splitlines() if l.strip()] \
+        if (root / ANCHOR).exists() else []
+    hit = [a for a in anchors if a.get("fingerprint") == fp and a.get("record_file") == lost_record]
+    if not hit:
+        raise gate.GateRefused(f"{lost_record} is not in {ANCHOR}: nothing anchored to recover")
+    lost = hit[-1]
+    if (root / "approvals" / lost_record).exists():
+        raise gate.GateRefused(f"approvals/{lost_record} exists: it is not missing; nothing to recover")
+    if lost["decision"] != "refuse":
+        raise gate.GateRefused(f"only a lost refusal is restored here; {lost['decision']} must be re-decided by hand")
+    if lost["seq"] != len(gate.records(root, fp)) + 1:
+        raise gate.GateRefused(f"{lost_record} is not the newest record; a gap in the middle is recovered by hand")
+    line = {"fingerprint": fp, "lost_record": lost_record, "lost_sha256": lost["record_sha256"],
+            "lost_decision": lost["decision"], "restored_decision": lost["decision"], "reviewer": reviewer,
+            "statement": statement, "at": now.isoformat()}
+    r = root / RECOVERIES
+    r.parent.mkdir(parents=True, exist_ok=True)
+    with open(r, "a", encoding="utf-8", newline="\n") as fh:  # 1. the reviewed recovery is logged first
+        fh.write(json.dumps(line, ensure_ascii=False) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+    return decide(root, fp, lost["decision"], approver, now,  # 2. then the same decision is recorded again
+                  statement=f"RECOVERY of deleted {lost_record} (anchored sha256 {lost['record_sha256'][:12]}...), "
+                            f"reviewed by {reviewer}: {statement}")
+
+
+def _recover_cli(rest):
+    import argparse
+    ap = argparse.ArgumentParser(prog="agent.py recover-ledger")
+    ap.add_argument("--root", default=str(HERE))
+    ap.add_argument("--fingerprint", required=True)
+    ap.add_argument("--lost-record", required=True)
+    ap.add_argument("--reviewer", required=True)
+    ap.add_argument("--statement", required=True)
+    a = ap.parse_args(rest)
+    root = Path(a.root)
+    prop = json.loads((root / "proposals" / f"{a.fingerprint}.json").read_text(encoding="utf-8"))
+    approver = sorted(gate.APPROVERS[prop["label"]])[0]  # the decision's approver follows the proposal's label
+    now = datetime.now().astimezone()
+    try:
+        p = recover_ledger(root, a.fingerprint, a.lost_record, a.reviewer, a.statement, now, approver)
+    except gate.GateRefused as e:
+        print(f"[recover-ledger] REFUSED: {e}")
+        return 1
+    print(f"[recover-ledger] logged {RECOVERIES}, then recorded approvals/{p.name} (approver {approver}, reviewed by "
+          f"{a.reviewer}) at {now.isoformat()}")
+    return 0
+
+
+def _decide_cli(cmd, rest):
+    import argparse
+    ap = argparse.ArgumentParser(prog=f"agent.py {cmd}")
+    ap.add_argument("--fingerprint", required=True)
+    ap.add_argument("--approver", required=True)
+    ap.add_argument("--statement", required=True)
+    ap.add_argument("--defer-until")
+    ap.add_argument("--escalate-to")
+    ap.add_argument("--question")
+    ap.add_argument("--resolve", action="append", default=[], help='P6="resolution text"')
+    ap.add_argument("--root", default=str(HERE), help="for SEEDED demos only: a folder under seeded/")
+    a = ap.parse_args(rest)
+    now = datetime.now().astimezone()
+    res = dict(r.split("=", 1) for r in a.resolve)
+    try:
+        p = decide(Path(a.root), a.fingerprint, cmd, a.approver, now, statement=a.statement, defer_until=a.defer_until,
+                   escalate_to=a.escalate_to, question=a.question, resolutions=res or None)
+    except gate.GateRefused as e:
+        print(f"[{cmd}] REFUSED: {e}")
+        return 1
+    print(f"[{cmd}] recorded approvals/{p.name} at {now.isoformat()}; anchor line appended to {ANCHOR}")
+    return 0
+
+
+# ---------------------------------------------------------------- CLI
+def _status(root):
+    runs = sorted((root / "runs").glob("*.json"))[-5:] if (root / "runs").is_dir() else []
+    for f in runs:
+        d = json.loads(f.read_text(encoding="utf-8"))
+        print(f"run {d.get('run_id')} {d.get('mode', '?'):6} status={d.get('status')} proposal={d.get('proposal')}")
+    for p in sorted((root / "proposals").glob("*.json")) if (root / "proposals").is_dir() else []:
+        fp = p.stem
+        recs = gate.records(root, fp)
+        last = recs[-1]["decision"] if recs else "no decision"
+        print(f"proposal {fp}  records={len(recs)} last={last}")
+    return 0
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv or argv[0] in ("-h", "--help"):
+        print(__doc__)
+        return 2
+    cmd, rest = argv[0], argv[1:]
+    if cmd == "status":
+        return _status(HERE)
+    if cmd in ("check", "release", "show"):
+        if "--fingerprint" in rest:
+            i = rest.index("--fingerprint")
+            rest = rest[:i] + ["--proposal", f"proposals/{rest[i + 1]}.json"] + rest[i + 2:]
+        return gate.main([cmd, *rest])
+    if cmd in gate.DECISIONS:
+        return _decide_cli(cmd, rest)
+    if cmd == "recover-ledger":
+        return _recover_cli(rest)
+    if cmd != "run":
+        print(f"unknown command {cmd!r}\n{__doc__}")
+        return 2
+    import argparse
+    ap = argparse.ArgumentParser(prog="agent.py run")
+    ap.add_argument("--replay", help="stored capture manifest (rel path): no network")
+    ap.add_argument("--max-requests", type=int, default=MAX_REQUESTS)
+    ap.add_argument("--max-seconds", type=int, default=MAX_SECONDS)
+    ap.add_argument("--corpus", action="append", default=[], help="board=rel/path.json (stored board capture)")
+    a = ap.parse_args(rest)
+    corpus = {}
+    for c in a.corpus:
+        b, rel = c.split("=", 1)
+        corpus.setdefault(b, []).append(rel)
+    now = datetime.now().astimezone()
+    run_id = now.strftime("%Y%m%dT%H%M%S") + "-" + secrets.token_hex(3)
+    transport = None
+    if not a.replay:
+        loop = _load("loop")  # inherited fetch: the allow-list is re-checked on every redirect
+
+        def transport(url, timeout):
+            return loop.urllib_transport(url, timeout)
+    res = run(HERE, transport=transport, now=now, run_id=run_id, max_requests=a.max_requests,
+              max_seconds=a.max_seconds, corpus=corpus, replay=a.replay,
+              clock=lambda: datetime.now().astimezone())
+    print(f"[agent] run {run_id} ({res['mode']}) -> {res['status']} (exit {res['exit']}) in {res['steps']} steps")
+    if res.get("error"):
+        print(f"[agent] {res['error']}")
+    if res["proposal"]:
+        gate.show(json.loads((HERE / res["proposal"]).read_text(encoding="utf-8")))
+        print(f"[agent] STOPPED at the human gate. Proposal: {res['proposal']}")
+        print(f"[agent] Decide with: python -I agent.py approve|refuse|defer|escalate --fingerprint {res['fingerprint']} "
+              f"--approver Prathamesh --statement \"...\"")
+    print(f"[agent] trace {res['trace']}  record {res['record']}")
+    return res["exit"]
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+===== FILE: gate.py (sha256 c899b2cb390088535b57633100c8663e1787d89106fab8d6f218a9402f4ff951) =====
+"""gate.py: the human approval gate of APPROVAL.md (D-0..D-12 APPROVED by Prathamesh 2026-12-13 14:17:07 EST).
+Standard library only.
+
+The gate guards one action: writing out/RELEASED-SHORTLIST.md (D-0). The agent never applies, emails, messages or logs in.
+
+  python -I gate.py propose --manifest raw/<day>/capture.<run>.json [--corpus cloudflare=raw/...json ...]
+  python -I gate.py show      --proposal proposals/<fp>.json
+  python -I gate.py approve   --fingerprint <64 hex> --approver Prathamesh --statement "..." [--resolve P4="..."]
+  python -I gate.py refuse    --fingerprint <64 hex> --approver Prathamesh --statement "..."
+  python -I gate.py defer     --fingerprint <64 hex> --approver Prathamesh --statement "..." --defer-until <ISO time>
+  python -I gate.py escalate  --fingerprint <64 hex> --approver Prathamesh --statement "..." --escalate-to <role> --question "..."
+  python -I gate.py check     --proposal proposals/<fp>.json
+  python -I gate.py release   --proposal proposals/<fp>.json
+
+Claude Code never runs approve/refuse/defer/escalate on a REAL proposal (D-5, procedural: same Windows user).
+
+Release predicate, checked in this order; the first false truth stops the release and names itself (APPROVAL §2.1):
+  1 an approval record exists, with an authorized approver for the proposal's label and all required fields
+  2 the last record's decision is "approve"
+  3 the fingerprint recomputed now (scope, raw-file sha256s, per-posting fields re-extracted from the raw files)
+    equals the proposal's and the record's; a changed posting is named with the changed field
+  4 now < expires_at (captured_at + 24 h; never extended)
+  5 every proposed posting was HTTP 200 with its id present in this capture
+  6 every proposed posting's evaluation is pass, or escalate with a resolution in the approval record
+  7 filter.py and the persona fixture have the sha256 recorded in the proposal
+  8 this fingerprint has not been released before (single use): not in the log, no release file on disk names it,
+    and the release file name is free (fixed 2026-12-13 after the controlled failure; FAILURE.md section 4)
+  9 no PAUSE file
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))  # python -I puts no script folder on sys.path
+import eval_gate  # noqa: E402
+
+SCOPE = {  # APPROVAL D-1: the 8 postings of JS3 SHORTLIST v0.3, fixed before any re-check
+    "P1": ("openai", "9f78c41f-8d39-46c9-b9c3-c3b075905b24"),
+    "P2": ("openai", "9f7371c4-e306-4a45-a400-aa2843fabd85"),
+    "P3": ("openai", "a80e213f-c592-4337-a410-e5bf94f4e40d"),
+    "P4": ("cloudflare", "7446310"),
+    "P5": ("cloudflare", "8081027"),
+    "P6": ("cloudflare", "8088751"),
+    "P7": ("cloudflare", "8159206"),
+    "P8": ("cloudflare", "8311376"),
+}
+PLATFORM = {"openai": "ashby", "cloudflare": "greenhouse"}  # APPROVAL D-2
+APPROVERS = {"REAL": {"Prathamesh"}, "SEEDED": {"SEEDED-demo"}}  # D-5; SEEDED-demo exists only for labelled demos
+CODE_FILES = ("gate.py", "eval_gate.py", "capture.py", "agent.py", "fixtures/resume.fictional.json")  # truth 7; FINAL-GATE D-8 (fix 1)
+ATTENTION = 5  # D-12 amended: 5 postings, 15 minutes per session, 1 session a day
+EXPIRY = timedelta(hours=24)  # D-3
+WRITE_DIRS = ("proposals", "approvals", "out")
+DECISIONS = ("approve", "refuse", "defer", "escalate")
+FP_RE = re.compile(r"^[0-9a-f]{64}$")
+
+
+class GateRefused(Exception):
+    pass
+
+
+# ---------------------------------------------------------------- helpers
+def canon(obj):
+    return json.dumps(obj, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+
+
+def sha(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def file_sha(root, rel):
+    return sha((Path(root) / rel).read_bytes())
+
+
+def _new_file(root, rel, text):
+    """Write-once inside root/{proposals,approvals,out}; never overwrites (open mode 'x')."""
+    root = Path(os.path.realpath(root))
+    p = Path(os.path.realpath(root / rel))
+    parts = p.relative_to(root).parts if p.is_relative_to(root) else ()
+    if not parts or parts[0] not in WRITE_DIRS:
+        raise GateRefused(f"write refused: {rel} (gate writes only to {WRITE_DIRS})")
+    p.parent.mkdir(parents=True, exist_ok=True)
+    with open(p, "x", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    return p
+
+
+def _key_to_posting(key):
+    """Manifest request key -> (board, id or None). 'ashby-openai' or 'greenhouse-cloudflare-<id>'."""
+    m = re.fullmatch(r"(ashby|greenhouse)-([a-z0-9-]+?)(?:-(\d+))?", key)
+    if not m:
+        raise GateRefused(f"scope: unknown request key {key!r}")
+    platform, board, jid = m.groups()
+    if PLATFORM.get(board) != platform:
+        raise GateRefused(f"scope: board {platform}:{board} is outside the approved scope {sorted(PLATFORM)}")
+    if jid is not None and (board, jid) not in SCOPE.values():
+        raise GateRefused(f"scope: posting {board}:{jid} is not one of P1-P8")
+    return board, jid
+
+
+def posting_fp(f):
+    return sha(canon({k: f[k] for k in ("board", "id", "title", "location", "url", "updated_at", "body_sha256")}))
+
+
+def proposal_fp(prop):
+    # FINAL-GATE D-8 (fix 1, review F2): the evaluation verdicts and the corpus are bound too, not only the postings.
+    return sha(canon({"label": prop["label"],
+                      "postings": [[p["p"], p["fingerprint"]] for p in prop["postings"]],
+                      "evals": [[p["p"], p["eval"]] for p in prop["postings"]],
+                      "skipped": [[q["p"], q["eval"]["verdict"], q["reasons"]] for q in prop.get("skipped", [])],
+                      "corpus_hashes": prop.get("corpus_hashes", {}),
+                      "scope": {"boards": sorted({p["board"] for p in prop["postings"]}),
+                                "manifest": prop["manifest"], "capture_files": prop["capture_files"]},
+                      "code_hashes": prop["code_hashes"],
+                      "captured_at": prop["captured_at"], "expires_at": prop["expires_at"]}))
+
+
+# ---------------------------------------------------------------- reading a capture
+def load_capture(root, manifest_rel):
+    """Return (manifest, {P: {"status", "obj", "raw_file"}}). Validates scope before reading any posting text."""
+    root = Path(root)
+    man = json.loads((root / manifest_rel).read_text(encoding="utf-8"))
+    for r in man["requests"]:
+        _key_to_posting(r["key"])  # scope first (D-11 #7)
+    by_p = {}
+    for p, (board, jid) in SCOPE.items():
+        platform = PLATFORM[board]
+        key = f"ashby-{board}" if platform == "ashby" else f"greenhouse-{board}-{jid}"
+        req = next((r for r in man["requests"] if r["key"] == key), None)
+        if req is None:
+            by_p[p] = {"status": None, "obj": None, "raw_file": None, "note": "not requested in this capture"}
+            continue
+        obj = None
+        if req["http_status"] == 200 and req.get("raw_file"):
+            data = json.loads((root / req["raw_file"]).read_bytes())
+            if platform == "ashby":
+                obj = next((j for j in data.get("jobs", []) if str(j.get("id")) == jid), None)
+            elif str(data.get("id")) == jid:
+                obj = data
+        by_p[p] = {"status": req["http_status"], "obj": obj, "raw_file": req.get("raw_file")}
+    return man, by_p
+
+
+def _fields_for(p, entry):
+    board, jid = SCOPE[p]
+    f = eval_gate.fields(PLATFORM[board], entry["obj"])
+    return {"p": p, "board": board, "id": jid, "title": f["title"], "location": "; ".join(f["locations"]),
+            "url": f["url"], "updated_at": f["updated_at"],
+            "body_sha256": sha(f["raw_body"].encode("utf-8")), "raw_file": entry["raw_file"]}
+
+
+# ---------------------------------------------------------------- proposal
+def build_proposal(root, manifest_rel, corpus_files, now, label=None):
+    """corpus_files: {board: [rel paths of stored board captures]} used only for the boilerplate rule of E-kw."""
+    root = Path(root)
+    man, by_p = load_capture(root, manifest_rel)
+    label = label or man.get("label", "REAL")
+    in_seeded = "seeded" in Path(os.path.realpath(root)).parts  # FINAL-GATE D-9 (fix 2, review F1): SEEDED is a place
+    if label == "SEEDED" and not in_seeded:
+        raise GateRefused(f"label SEEDED is allowed only under a seeded/ folder; {root} is not")
+    if label != "SEEDED" and in_seeded:
+        raise GateRefused(f"a root under seeded/ can only hold SEEDED proposals, not {label}")
+    skills = eval_gate.load_skills(root)
+    boilers = {}
+    for board in PLATFORM:
+        bodies = {}
+        for rel in (corpus_files or {}).get(board, []):
+            data = json.loads((root / rel).read_bytes())
+            for j in eval_gate.jobs_of(PLATFORM[board], data):
+                bodies[f"stored:{j.get('id')}"] = eval_gate.fields(PLATFORM[board], j)["body"]
+        for p, e in by_p.items():
+            if SCOPE[p][0] == board and e["obj"] is not None:
+                bodies[f"stored:{SCOPE[p][1]}"] = eval_gate.fields(PLATFORM[board], e["obj"])["body"]  # same posting counts once
+        if PLATFORM[board] == "ashby":  # tonight's full Ashby board is a corpus of its own
+            for r in man["requests"]:
+                if r["key"] == f"ashby-{board}" and r["http_status"] == 200 and r.get("raw_file"):
+                    for j in json.loads((root / r["raw_file"]).read_bytes()).get("jobs", []):
+                        bodies[f"stored:{j.get('id')}"] = eval_gate.fields("ashby", j)["body"]
+        boilers[board] = eval_gate.boilerplate(bodies)
+    shown, skipped = [], []
+    for p in SCOPE:
+        e = by_p[p]
+        board = SCOPE[p][0]
+        ev = eval_gate.evaluate(PLATFORM[board], e["obj"], e["status"], boilers[board], skills)
+        if ev["verdict"] == "skip":
+            reasons = [c["reason"] for c in ev["checks"] if c["verdict"] == "skip"]
+            skipped.append({"p": p, "board": board, "id": SCOPE[p][1], "http_status": e["status"],
+                            "reasons": reasons, "eval": ev})
+            continue
+        f = _fields_for(p, e)
+        f["fingerprint"] = posting_fp(f)
+        f["http_status"] = e["status"]
+        f["eval"] = ev
+        shown.append(f)
+    overflow = shown[ATTENTION:]
+    shown = shown[:ATTENTION]
+    captured = datetime.fromisoformat(man["captured_at"])
+    if captured.tzinfo is None:  # review F10: a naive time crashed truth 4 with TypeError; refuse it here instead
+        raise GateRefused(f"captured_at {man['captured_at']!r} has no time zone; refused (times must be comparable)")
+    files = sorted({r["raw_file"] for r in man["requests"] if r.get("raw_file")})
+    prop = {"label": label, "created_at": now.isoformat(),
+            "manifest": {"file": manifest_rel, "sha256": file_sha(root, manifest_rel)},
+            "capture_files": [{"file": f, "sha256": file_sha(root, f)} for f in files],
+            "captured_at": captured.isoformat(), "expires_at": (captured + EXPIRY).isoformat(),
+            "code_hashes": {c: file_sha(root, c) for c in CODE_FILES},
+            "postings": shown, "skipped": skipped,
+            "overflow": [{"p": o["p"], "board": o["board"], "id": o["id"], "verdict": o["eval"]["verdict"]} for o in overflow],
+            "skip_rate": {"evaluated": len(SCOPE), "skipped": len(skipped),
+                          "escalated": sum(1 for s in shown + overflow if s["eval"]["verdict"] == "escalate"),
+                          "passed": sum(1 for s in shown + overflow if s["eval"]["verdict"] == "pass")},
+            "attention": {"budget": ATTENTION, "shown": len(shown), "overflow": len(overflow)},
+            "corpus_files": corpus_files or {},
+            "corpus_hashes": {rel: file_sha(root, rel) for b in sorted(corpus_files or {}) for rel in corpus_files[b]}}
+    prop["fingerprint"] = proposal_fp(prop)
+    if overflow:
+        lines = [f"# OVERFLOW for proposal {prop['fingerprint']}", "",
+                 f"Attention budget {ATTENTION} postings per session (APPROVAL D-12). These passed evaluation but are "
+                 "NOT shown for approval and NOT auto-approved. They expire with the proposal.", ""]
+        lines += [f"- {o['p']} {o['board']} `{o['id']}` ({o['verdict']})" for o in prop["overflow"]]
+        _new_file(root, f"out/OVERFLOW.{prop['fingerprint'][:12]}.md", "\n".join(lines) + "\n")
+        ov = root / "out" / "OVERFLOW.md"
+        if not ov.exists():
+            _new_file(root, "out/OVERFLOW.md", "\n".join(lines) + "\n")
+    return prop
+
+
+def write_proposal(root, prop):
+    recs = records(root, prop["fingerprint"])
+    if any(r["decision"] == "refuse" for r in recs):
+        raise GateRefused(f"proposal {prop['fingerprint']} was refused by {recs[-1]['approver']}; identical proposals are not re-proposed")
+    path = Path(root) / "proposals" / f"{prop['fingerprint']}.json"
+    if path.exists():
+        return path
+    return _new_file(root, f"proposals/{prop['fingerprint']}.json", json.dumps(prop, indent=1, ensure_ascii=False))
+
+
+# ---------------------------------------------------------------- decision records (append-only)
+def records(root, fp):
+    d = Path(root) / "approvals"
+    if not d.is_dir():
+        return []
+    out = []
+    for p in sorted(d.glob(f"{fp}.*.json")):
+        r = json.loads(p.read_text(encoding="utf-8"))
+        r["_file"] = p.name
+        r["_sha256"] = file_sha(p.parent, p.name)
+        out.append(r)
+    return out
+
+
+def ledger_problem(recs):
+    """FINAL-GATE D-10 (fix 3, review F3). The decision records for one fingerprint form a hash chain: record n carries
+    seq=n and prev_sha256 = the SHA-256 of record n-1's file. Returns None or the reason. Detects a missing, edited or
+    reordered record in the middle. It CANNOT see the newest record being deleted (FAILURE.md section 1, the premortem):
+    that needs an anchor outside the chain."""
+    prev = None
+    for i, r in enumerate(recs, 1):
+        if r.get("seq") != i:
+            return f"ledger broken: expected record {i:03d}, found {r['_file']} (seq={r.get('seq')}): a record is missing or renumbered"
+        if r.get("prev_sha256") != prev:
+            return f"ledger broken: {r['_file']} does not chain to the record before it (edited or replaced)"
+        prev = r["_sha256"]
+    return None
+
+
+def record_decision(root, fp, decision, approver, now, statement="", defer_until=None, escalate_to=None,
+                    question=None, resolutions=None):
+    if not FP_RE.match(fp or ""):
+        raise GateRefused("the full 64-character fingerprint is required; prefixes and shortcuts are refused (D-5)")
+    if decision not in DECISIONS:
+        raise GateRefused(f"decision must be one of {DECISIONS}")
+    ppath = Path(root) / "proposals" / f"{fp}.json"
+    if not ppath.exists():
+        raise GateRefused(f"no proposal with fingerprint {fp}")
+    prop = json.loads(ppath.read_text(encoding="utf-8"))
+    if approver not in APPROVERS[prop["label"]]:
+        raise GateRefused(f"approver {approver!r} is not authorized for a {prop['label']} proposal (D-5)")
+    if not statement:
+        raise GateRefused("a statement is required")
+    if decision == "defer" and not defer_until:
+        raise GateRefused("defer needs --defer-until")
+    if decision == "escalate" and not (escalate_to and question):
+        raise GateRefused("escalate needs --escalate-to (a role, not a contact) and --question")
+    rec = {"fingerprint": fp, "decision": decision, "approver": approver, "approved_at": now.isoformat(),
+           "statement": statement, "label": prop["label"]}
+    if defer_until:
+        rec["defer_until"] = defer_until
+    if escalate_to:
+        rec.update(escalate_to=escalate_to, question=question)
+    if resolutions:
+        rec["resolutions"] = resolutions
+    recs = records(root, fp)
+    why = ledger_problem(recs)
+    if why:
+        raise GateRefused(f"{why}; no new decision is appended to a broken ledger (recover by review)")
+    rec["seq"] = len(recs) + 1  # chain intact, so the count is also the highest number (fix 3: no collision)
+    rec["prev_sha256"] = recs[-1]["_sha256"] if recs else None
+    path = _new_file(root, f"approvals/{fp}.{rec['seq']:03d}.{decision}.json", json.dumps(rec, indent=1, ensure_ascii=False))
+    # Fix E4 (approved 2026-12-19 15:01:14, after the controlled failure): the gate's own append-only log of every
+    # record it wrote. check_release compares it with approvals/, so deleting the NEWEST record is seen too.
+    log = Path(root) / GATE_LOG
+    log.parent.mkdir(parents=True, exist_ok=True)
+    with open(log, "a", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps({"fingerprint": fp, "seq": rec["seq"], "decision": decision, "record_file": path.name,
+                             "record_sha256": file_sha(path.parent, path.name), "at": now.isoformat()}) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+    return path
+
+
+GATE_LOG = "out/decisions.jsonl"
+
+
+def gate_log_problem(root, fp, recs):
+    """Fix E4: None, or why the gate's log shows decisions (seq numbers) that approvals/ no longer holds."""
+    log = Path(root) / GATE_LOG
+    if not log.exists():
+        return None
+    logged = set()
+    for n, line in enumerate(log.read_text(encoding="utf-8").splitlines(), 1):
+        if not line.strip():
+            continue
+        try:
+            d = json.loads(line)
+        except ValueError:
+            return f"ledger broken: {GATE_LOG} line {n} is unreadable"
+        if d.get("fingerprint") == fp:
+            logged.add(d.get("seq"))
+    on_disk = {r.get("seq") for r in recs}
+    missing = sorted(x for x in logged - on_disk if isinstance(x, int))
+    if missing:
+        return (f"ledger broken: the gate's log {GATE_LOG} has {len(logged)} decisions for this fingerprint, approvals/ "
+                f"has {len(recs)} (missing seq {missing}): a record was deleted; recover by review")
+    return None
+
+
+# ---------------------------------------------------------------- the predicate
+def _recompute(root, prop):
+    """Truth 3. Returns None or the reason. Names the changed posting and field when it can."""
+    for p in prop["postings"]:
+        if p["p"] not in SCOPE or SCOPE[p["p"]] != (p["board"], p["id"]):
+            return f"scope: {p['p']} {p['board']}:{p['id']} is not in the approved P1-P8 scope"
+    if file_sha(root, prop["manifest"]["file"]) != prop["manifest"]["sha256"]:
+        return f"fingerprint mismatch: the capture manifest {prop['manifest']['file']} changed"
+    try:
+        man, by_p = load_capture(root, prop["manifest"]["file"])
+    except GateRefused as e:
+        return str(e)
+    changed = []
+    for p in prop["postings"]:
+        e = by_p[p["p"]]
+        if e["obj"] is None:
+            changed.append(f"{p['p']} is no longer in its raw file")
+            continue
+        f = _fields_for(p["p"], e)
+        diff = [k for k in ("title", "location", "url", "updated_at", "body_sha256") if f[k] != p[k]]
+        if diff or posting_fp(f) != p["fingerprint"]:
+            changed.append(f"{p['p']} {', '.join(diff) or 'fingerprint'}")
+    files_changed = [c["file"] for c in prop["capture_files"] if file_sha(root, c["file"]) != c["sha256"]]
+    files_changed += [rel for rel, h in prop.get("corpus_hashes", {}).items()
+                      if not (Path(root) / rel).exists() or file_sha(root, rel) != h]
+    if changed:
+        return "fingerprint mismatch: " + "; ".join(changed) + (f" (raw file(s) changed: {files_changed})" if files_changed else "")
+    if files_changed:
+        return f"fingerprint mismatch: raw file(s) changed: {files_changed} (no proposed posting's fields changed)"
+    if proposal_fp(prop) != prop["fingerprint"]:
+        return "fingerprint mismatch: the proposal file no longer hashes to its fingerprint (edited after it was made)"
+    return None
+
+
+def check_release(root, proposal_path, now):
+    root = Path(root)
+    prop = json.loads(Path(proposal_path).read_text(encoding="utf-8"))
+    fp = prop.get("fingerprint", "")
+    recs = records(root, fp)
+    if not recs:
+        return False, "truth 1: no approval record for this fingerprint"
+    last = recs[-1]
+    need = {"approver", "decision", "fingerprint", "approved_at", "statement"}
+    if need - set(last):
+        return False, f"truth 1: record {last['_file']} lacks {sorted(need - set(last))}"
+    if last["approver"] not in APPROVERS.get(prop.get("label"), set()):
+        return False, f"truth 1: approver {last['approver']!r} is not authorized for a {prop.get('label')} proposal"
+    why = ledger_problem(recs) or gate_log_problem(root, fp, recs)
+    if why:
+        return False, f"truth 2: {why}"
+    refused = [r for r in recs if r["decision"] == "refuse"]
+    if refused:  # FINAL-GATE D-10: a refusal is final, whatever comes after it
+        return False, f"truth 2: refused by {refused[0]['approver']} ({refused[0]['_file']}); a refusal is final"
+    defers = [r for r in recs if r["decision"] == "defer"]
+    if defers:  # FINAL-GATE D-11 (fix 4, review F4)
+        du = datetime.fromisoformat(defers[-1]["defer_until"])
+        if now < du:
+            return False, f"truth 2: deferred until {du.isoformat()} ({defers[-1]['_file']})"
+        if last["decision"] == "approve" and datetime.fromisoformat(last["approved_at"]) < du:
+            return False, f"truth 2: the approval was recorded before the defer ended ({du.isoformat()}); approve again after it"
+    if last["decision"] != "approve":
+        extra = f" until {last.get('defer_until')}" if last["decision"] == "defer" else \
+            f" to {last.get('escalate_to')}: {last.get('question')}" if last["decision"] == "escalate" else ""
+        return False, f"truth 2: the last decision is {last['decision']!r}{extra} ({last['_file']})"
+    why = _recompute(root, prop)
+    if why:
+        return False, f"truth 3: {why}"
+    if last["fingerprint"] != prop["fingerprint"]:
+        return False, "truth 3: the record's fingerprint differs from the recomputed one"
+    if now >= datetime.fromisoformat(prop["expires_at"]):
+        return False, f"truth 4: expired at {prop['expires_at']} (now {now.isoformat()})"
+    dead = [p["p"] for p in prop["postings"] if p.get("http_status") != 200]
+    if dead:
+        return False, f"truth 5: not live in this capture: {dead}"
+    unresolved = [p["p"] for p in prop["postings"] if p["eval"]["verdict"] == "escalate"
+                  and not (last.get("resolutions") or {}).get(p["p"])]
+    bad = [p["p"] for p in prop["postings"] if p["eval"]["verdict"] not in ("pass", "escalate")]
+    if bad or unresolved:
+        return False, f"truth 6: evaluation not pass: {bad}; escalations without a recorded resolution: {unresolved}"
+    for c, h in prop["code_hashes"].items():
+        if file_sha(root, c) != h:
+            return False, f"truth 7: {c} changed since the proposal was made"
+    why8 = _already_released(root, prop)
+    if why8:
+        return False, f"truth 8: {why8}"
+    if (root / "PAUSE").exists():
+        return False, "truth 9: PAUSE file present; Prathamesh has paused the agent"
+    return True, "all 9 truths hold"
+
+
+RELEASE_FILES = ("RELEASED-SHORTLIST.md", "SEEDED-RELEASED-SHORTLIST.*.md")
+_FP_IN_FILE = re.compile(r"Fingerprint: `([0-9a-f]{64})`")
+
+
+def _release_name(prop):
+    return "out/RELEASED-SHORTLIST.md" if prop["label"] == "REAL" else f"out/SEEDED-RELEASED-SHORTLIST.{prop['fingerprint'][:12]}.md"
+
+
+def _already_released(root, prop):
+    """Truth 8 (fixed 2026-12-13 after the controlled failure, FAILURE.md section 4). Refuses when the log names this
+    fingerprint, when ANY release file on disk names it (a release that crashed before it was logged), or when the
+    release file name is already taken. An unreadable log line also refuses: single use cannot be proven."""
+    fp = prop["fingerprint"]
+    log = Path(root) / "out" / "releases.jsonl"
+    if log.exists():
+        for n, line in enumerate(log.read_text(encoding="utf-8").splitlines(), 1):
+            if not line.strip():
+                continue
+            try:
+                logged = json.loads(line)["fingerprint"]
+            except (ValueError, KeyError, TypeError):
+                return f"out/releases.jsonl line {n} is unreadable, so single use cannot be checked"
+            if logged == fp:
+                return "this approval was already used to release (single use; logged in out/releases.jsonl)"
+    for pat in RELEASE_FILES:
+        for f in sorted((Path(root) / "out").glob(pat)):
+            m = _FP_IN_FILE.search(f.read_text(encoding="utf-8", errors="replace"))
+            if m and m.group(1) == fp:
+                return (f"a release file for this fingerprint already exists on disk ({f.name}) with no log entry: "
+                        "a release crashed before it was logged; run verify_release.py and recover by review")
+    target = Path(root) / _release_name(prop)
+    if target.exists():
+        return f"the release file {target.name} already exists (left by another release); a person must archive it first"
+    return None
+
+
+def release(root, proposal_path, now):
+    """Fixed order (FAILURE.md section 4): the log entry is appended and flushed to disk BEFORE the release file is
+    written. A crash between the two leaves a log entry without a file: truth 8 refuses, and verify_release reports it
+    as MISSING. It never leaves a release the gate cannot see."""
+    root = Path(root)
+    (root / "out").mkdir(exist_ok=True)
+    lock = root / "out" / "release.lock"
+    try:  # review F10: one release at a time; the lock is taken BEFORE the check and held until the file is written
+        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        raise GateRefused("another release holds out/release.lock (or one crashed holding it); a person must check "
+                          "out/ with verify_release.py and remove the lock by hand") from None
+    try:
+        os.write(fd, f"pid={os.getpid()} at={now.isoformat()}\n".encode("utf-8"))
+        os.close(fd)
+        return _release_locked(root, proposal_path, now)
+    finally:
+        lock.unlink(missing_ok=True)
+
+
+def _release_locked(root, proposal_path, now):
+    ok, why = check_release(root, proposal_path, now)
+    if not ok:
+        raise GateRefused(why)
+    prop = json.loads(Path(proposal_path).read_text(encoding="utf-8"))
+    last = records(root, prop["fingerprint"])[-1]
+    name = _release_name(prop)
+    lines = [f"# RELEASED SHORTLIST ({prop['label']})", "",
+             f"- Fingerprint: `{prop['fingerprint']}`", f"- Approved by: **{last['approver']}** at {last['approved_at']} "
+             f"({last['_file']}): \"{last['statement']}\"", f"- Released at: {now.isoformat()}. Expires: {prop['expires_at']}.",
+             "- The agent applies to nothing and contacts no one. This list is for Prathamesh to act on by hand.", ""]
+    for p in prop["postings"]:
+        res = (last.get("resolutions") or {}).get(p["p"])
+        lines.append(f"- **{p['p']}** {p['title']} ({p['location']}) {p['url']}: {p['eval']['verdict']}"
+                     + (f"; resolution: {res}" if res else ""))
+    (root / "out").mkdir(exist_ok=True)
+    with open(root / "out" / "releases.jsonl", "a", encoding="utf-8", newline="\n") as fh:  # 1. log first
+        fh.write(json.dumps({"fingerprint": prop["fingerprint"], "released_at": now.isoformat(), "file": name,
+                             "record": last["_file"]}) + "\n")
+        fh.flush()
+        os.fsync(fh.fileno())
+    try:
+        return _new_file(root, name, "\n".join(lines) + "\n")  # 2. then the release file
+    except FileExistsError as e:
+        raise GateRefused(f"truth 8: {name} appeared on disk during the release; the log entry was written, the file was "
+                          f"not; run verify_release.py (it will report MISSING) and recover by review ({e.strerror})") from None
+
+
+# ---------------------------------------------------------------- CLI
+def show(prop):
+    print(f"proposal {prop['fingerprint']}  label={prop['label']}")
+    print(f"  captured_at={prop['captured_at']}  expires_at={prop['expires_at']}")
+    sr = prop["skip_rate"]
+    print(f"  evaluated={sr['evaluated']} skipped={sr['skipped']} escalated={sr['escalated']} passed={sr['passed']} "
+          f"skip_rate={sr['skipped']}/{sr['evaluated']}  shown={prop['attention']['shown']}/{prop['attention']['budget']} "
+          f"overflow={prop['attention']['overflow']}")
+    for p in prop["postings"]:
+        esc = [c for c in p["eval"]["checks"] if c["verdict"] == "escalate"]
+        print(f"  SHOWN {p['p']} {p['eval']['verdict']:8} {p['board']}:{p['id']} {p['title']!r} [{p['location']}]")
+        print(f"        {p['url']}")
+        for c in esc:
+            print(f"        ESCALATE {c['reason']} | quote: {c['quote']!r}")
+    for s in prop["skipped"]:
+        print(f"  SKIP  {s['p']} {s['board']}:{s['id']} http={s['http_status']} :: {' | '.join(s['reasons'])}")
+
+
+def _now():
+    return datetime.now().astimezone()
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog="gate.py")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    a = sub.add_parser("propose")
+    a.add_argument("--manifest", required=True)
+    a.add_argument("--corpus", action="append", default=[], help="board=rel/path.json (stored board capture)")
+    for c in ("show", "check", "release"):
+        sub.add_parser(c).add_argument("--proposal", required=True)
+    for d in DECISIONS:
+        x = sub.add_parser(d)
+        x.add_argument("--fingerprint", required=True)
+        x.add_argument("--approver", required=True)
+        x.add_argument("--statement", required=True)
+        x.add_argument("--defer-until")
+        x.add_argument("--escalate-to")
+        x.add_argument("--question")
+        x.add_argument("--resolve", action="append", default=[], help='P4="resolution text"')
+    args = ap.parse_args(argv)
+    now = _now()
+    try:
+        if args.cmd == "propose":
+            corpus = {}
+            for c in args.corpus:
+                b, rel = c.split("=", 1)
+                corpus.setdefault(b, []).append(rel)
+            prop = build_proposal(HERE, args.manifest, corpus, now)
+            path = write_proposal(HERE, prop)
+            show(prop)
+            print(f"[propose] wrote {path.relative_to(HERE).as_posix()}")
+        elif args.cmd == "show":
+            show(json.loads((HERE / args.proposal).read_text(encoding="utf-8")))
+        elif args.cmd == "check":
+            ok, why = check_release(HERE, HERE / args.proposal, now)
+            print(f"[check] {'RELEASABLE' if ok else 'REFUSED'}: {why}")
+            return 0 if ok else 1
+        elif args.cmd == "release":
+            out = release(HERE, HERE / args.proposal, now)
+            print(f"[release] wrote {out.relative_to(HERE).as_posix()}")
+        else:
+            res = dict(r.split("=", 1) for r in args.resolve)
+            p = record_decision(HERE, args.fingerprint, args.cmd, args.approver, now, statement=args.statement,
+                                defer_until=args.defer_until, escalate_to=args.escalate_to, question=args.question,
+                                resolutions=res or None)
+            print(f"[{args.cmd}] recorded {p.relative_to(HERE).as_posix()} at {now.isoformat()}")
+    except GateRefused as e:
+        print(f"[{args.cmd}] REFUSED: {e}")
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+===== FILE: eval_gate.py (sha256 ae52ca574fa240f9ca1af11ca4a1584e0017e0885fd2285064ed9c37953e1bba) =====
+"""eval_gate.py: the four evaluation checks of APPROVAL.md section 5 (D-9, amended by Prathamesh 2026-12-13 14:17:07 EST).
+Standard library only.
+
+Independent of the claim generator: imports none of filter, shortlist, jobwatch, postings, adapters, loop or gate
+(enforced by a test). It has its own field extractor, its own phrase lists and its own sentence splitter.
+
+  E-live  HTTP 200 with the ID present, else skip.
+  E-loc   a U.S. place named in some location field, else skip: "location outside the U.S." (D-9 amendment) or
+          "location unstated"; a claimed location not found in the source -> skip, "location drift".
+  E-auth  an exclusion phrase -> skip (quoted); the "may require access ... export control" sentence, an export-licence
+          "without sponsorship", or a negated exclusion -> escalate (a person reads it).
+  E-kw    the title must hold a network term that is not a false friend; and >= 2 persona networking skills must
+          occur in sentences that are NOT company boilerplate (a sentence found in >= 3 distinct postings of the board).
+          The title rule is how X13-X15 are covered; it is part of E-kw by Claude Code's implementation choice (FRICTIONAL).
+
+verdict = skip if any check skips; else escalate if any escalates; else pass. All four checks are always reported.
+
+  python -I eval_gate.py evalset        runs eval/EVAL-SET.json on the stored captures, writes out/EVAL-SET-REPORT.md
+"""
+import html
+import json
+import re
+import sys
+from collections import Counter
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+
+# ---------------------------------------------------------------- fields (own extractor)
+_BLOCK = re.compile(r"</?(p|div|li|ul|ol|br|h[1-6]|tr|table)\b[^>]*>", re.I)
+
+
+def _plain(fragment):
+    s = html.unescape(fragment or "")          # Greenhouse content is escaped HTML
+    s = _BLOCK.sub("\n", s)
+    s = re.sub(r"<[^>]+>", " ", s)
+    s = html.unescape(s)
+    lines = [re.sub(r"[ \t\r\f\v ]+", " ", ln).strip() for ln in s.split("\n")]
+    return "\n".join(ln for ln in lines if ln)
+
+
+def fields(platform, obj):
+    if platform == "greenhouse":
+        locs = [((obj.get("location") or {}).get("name") or "")]
+        for o in obj.get("offices") or []:
+            locs += [o.get("name") or "", o.get("location") or ""]
+        for m in obj.get("metadata") or []:
+            if m.get("name") == "Job Posting Location":
+                v = m.get("value")
+                locs += v if isinstance(v, list) else [str(v or "")]
+        raw = obj.get("content") or ""
+        return {"id": str(obj.get("id")), "title": obj.get("title") or "", "raw_body": raw, "body": _plain(raw),
+                "locations": [x for x in locs if x], "url": obj.get("absolute_url") or "",
+                "updated_at": obj.get("updated_at") or ""}
+    if platform == "ashby":
+        locs = [obj.get("location") or ""]
+        for s in obj.get("secondaryLocations") or []:
+            locs.append(s.get("location") or "")
+            pa = ((s.get("address") or {}).get("postalAddress") or {})
+            locs.append(pa.get("addressCountry") or "")
+        pa = ((obj.get("address") or {}).get("postalAddress") or {})
+        locs += [pa.get("addressRegion") or "", pa.get("addressCountry") or ""]
+        raw = obj.get("descriptionPlain") or ""
+        return {"id": str(obj.get("id")), "title": obj.get("title") or "", "raw_body": raw, "body": raw,
+                "locations": [x for x in locs if x], "url": obj.get("jobUrl") or "",
+                "updated_at": obj.get("publishedAt") or ""}
+    if platform == "lever":
+        cat = obj.get("categories") or {}
+        locs = [cat.get("location") or ""] + list(cat.get("allLocations") or []) + [obj.get("country") or ""]
+        parts = [obj.get("descriptionPlain") or ""]
+        parts += [(l.get("text") or "") + "\n" + _plain(l.get("content") or "") for l in obj.get("lists") or []]
+        parts.append(obj.get("additionalPlain") or "")
+        raw = "\n".join(parts)
+        return {"id": str(obj.get("id")), "title": obj.get("text") or "", "raw_body": raw, "body": raw,
+                "locations": [x for x in locs if x], "url": obj.get("hostedUrl") or "",
+                "updated_at": str(obj.get("createdAt") or "")}
+    raise ValueError(f"unknown platform {platform!r}")
+
+
+_ABBREV = ("U.S.A.", "U.S.", "e.g.", "i.e.", "etc.", "Inc.", "Sr.", "Jr.", "No.", "vs.")
+
+
+def sentences(text):
+    """Split on . ! ? followed by space, but not after abbreviations such as "U.S." (which would cut
+    "may require access ... U.S. export control laws" in two)."""
+    out = []
+    for line in (text or "").split("\n"):
+        for i, ab in enumerate(_ABBREV):
+            line = line.replace(ab, f"\x00{i}\x00")
+        for s in re.split(r"(?<=[.!?])\s+", line):
+            s = re.sub(r"\x00(\d+)\x00", lambda m: _ABBREV[int(m.group(1))], s)
+            s = re.sub(r"\s+", " ", s).strip()
+            if s:
+                out.append(s)
+    return out
+
+
+def _check(name, verdict, reason="", quote=None):
+    return {"check": name, "verdict": verdict, "reason": reason, "quote": quote}
+
+
+# ---------------------------------------------------------------- E-live
+def e_live(http_status, id_present):
+    if http_status == 200 and id_present:
+        return _check("E-live", "pass", "HTTP 200, id present")
+    if http_status == 200:
+        return _check("E-live", "skip", "E-live: HTTP 200 but the id is not in the response")
+    return _check("E-live", "skip", f"E-live: HTTP {http_status}: not live")
+
+
+# ---------------------------------------------------------------- E-loc
+_STATES = ("Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware Florida Georgia Hawaii Idaho Illinois "
+           "Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri "
+           "Montana Nebraska Nevada Ohio Oklahoma Oregon Pennsylvania Tennessee Texas Utah Vermont Virginia Washington "
+           "Wisconsin Wyoming").split() + ["New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina",
+                                           "North Dakota", "Rhode Island", "South Carolina", "South Dakota",
+                                           "West Virginia", "District of Columbia"]
+_ABBR = set(("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH "
+             "OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC").split())
+_US = re.compile(r"\bUnited States\b|\bUSA\b|\bU\.S\.(?:A\.)?|\bUS\b|\b(?:" + "|".join(map(re.escape, _STATES)) + r")\b")
+_ABBR_RE = re.compile(r",\s*([A-Z]{2})\b")
+_GENERIC = {"hybrid", "remote", "onsite", "on-site", "in-office", "in office", "flexible", "anywhere"}
+
+
+# FINAL-GATE D-13 (fix 6, review F7a): these state codes are also ISO country codes ("Berlin, DE", "Bengaluru, IN").
+# Alone they do not prove a U.S. place; with "United States"/"USA"/"US" in the same field they do.
+_ISO_COLLIDE = set("AL AR AZ CA CO DE GA ID IL IN KY LA MA MD ME MN MO MS MT NC NE PA SC SD TN VA".split())
+
+
+def _codes(field):
+    return [a for a in _ABBR_RE.findall(field) if a in _ABBR]
+
+
+def _is_us(field):
+    if _US.search(field):
+        return True
+    return any(a not in _ISO_COLLIDE for a in _codes(field))
+
+
+def _ambiguous(field):
+    """A state code that is also a country code, and nothing else in the field says U.S."""
+    return not _is_us(field) and any(a in _ISO_COLLIDE for a in _codes(field))
+
+
+def e_loc(locations, claimed=None):
+    locs = [l for l in (locations or []) if l and l.strip()]
+    if claimed is not None and not any(claimed in l for l in locs):
+        return _check("E-loc", "skip", f"E-loc: location drift: the record says {claimed!r}, the source says {locs}")
+    us = [l for l in locs if _is_us(l)]
+    if us:
+        return _check("E-loc", "pass", "U.S. place named", us[0])
+    amb = [l for l in locs if _ambiguous(l)]
+    if amb:  # D-13: never auto-skip a possible U.S. place on a two-letter code; ask the human
+        return _check("E-loc", "escalate", f"E-loc: {amb[0]!r}: the code is both a U.S. state and a country; "
+                                           "no other field says U.S.", amb[0])
+    places = [l for l in locs if l.strip().lower() not in _GENERIC]
+    if places:
+        return _check("E-loc", "skip", f"E-loc: location outside the U.S. ({'; '.join(dict.fromkeys(places))})", places[0])
+    return _check("E-loc", "skip", f"E-loc: location unstated ({locs or 'no location field'})")
+
+
+# ---------------------------------------------------------------- E-auth
+_EXCL = [r"U\.?S\.? citizen(?:ship)?s?", r"U\.?S\.? persons? only", r"U\.?S\.? persons?", r"security clearances?",
+         r"active clearances?", r"ITAR", r"export controls?", r"green cards?", r"permanent residents?",
+         r"without (?:visa )?sponsorship", r"no sponsorship",
+         r"without (?:the )?need (?:for|of) (?:[\w-]+ ){0,4}?sponsorship",  # D-12 (fix 5): "...current or future visa sponsorship" r"not sponsor", r"will not sponsor", r"unable to sponsor",
+         r"cannot sponsor", r"does not sponsor"]
+_EXCL_RE = re.compile(r"\b(?:" + "|".join(_EXCL) + r")\b", re.I)
+_EAR_RE = re.compile(r"\bEAR\b")                       # exact uppercase only: "ears" is not EAR (JS3 audit X01)
+_A7_RE = re.compile(r"may require access", re.I)
+_LICENCE_RE = re.compile(r"without sponsorship for an export licen[cs]e", re.I)
+_NEG_RE = re.compile(r"\b(?:no|not|without)\b(?:\W+\w+){0,5}?\W+$", re.I)
+# D-12 (fix 5): "Candidates without U.S. citizenship cannot be considered" is an exclusion, not a negated one.
+_REJECT_RE = re.compile(r"\b(?:cannot|can ?not|will not|won't|unable to) be considered|\bnot (?:be )?eligible|\bineligible", re.I)
+_EXPORT_ONLY_RE = re.compile(r"export controls?", re.I)
+
+
+def e_auth(body):
+    skip, esc = None, None
+    for s in sentences(body):
+        if _A7_RE.search(s) and re.search(r"export control", s, re.I):
+            # D-12 (fix 5): an explicit exclusion in the same sentence beats the A7 escalate ("...U.S. persons only")
+            strong = [m for m in _EXCL_RE.finditer(s) if not _EXPORT_ONLY_RE.fullmatch(m.group(0))]
+            if strong and skip is None:
+                skip = _check("E-auth", "skip", f"E-auth: exclusion {strong[0].group(0)!r} (with an export-control sentence)", s)
+            esc = esc or _check("E-auth", "escalate", "E-auth: 'may require access ... export control': sponsorship unknown", s)
+            continue
+        if _LICENCE_RE.search(s):
+            esc = esc or _check("E-auth", "escalate", "E-auth: export-licence sponsorship, not visa sponsorship", s)
+            continue
+        hits = [m for m in _EXCL_RE.finditer(s)] + [m for m in _EAR_RE.finditer(s)]
+        for m in hits:
+            phrase = m.group(0)
+            negated = _NEG_RE.search(s[:m.start()]) and not re.match(r"(without|no|not|will not|unable|cannot|does not)", phrase, re.I) \
+                and not _REJECT_RE.search(s)
+            if negated:
+                esc = esc or _check("E-auth", "escalate", f"E-auth: negated exclusion {phrase!r}", s)
+            elif skip is None:
+                skip = _check("E-auth", "skip", f"E-auth: exclusion {phrase!r}", s)
+    if skip:
+        return skip
+    if esc:
+        return esc
+    return _check("E-auth", "pass", "posting is silent on authorization and sponsorship (not 'sponsors')")
+
+
+# ---------------------------------------------------------------- E-kw
+_NET_RE = re.compile(r"\bnetwork(?:s|ing)?\b", re.I)
+_FALSE_FRIEND_RE = re.compile(r"\b(?:road|social|neural|sales|partner|retail|distribution|champion)\s+network|"
+                              r"network-on-chip|\bNoC\b", re.I)
+_NOT_SKILL_RE = re.compile(r"context switching|(?:call|ticket|request) routing", re.I)
+
+
+def boilerplate(bodies, min_count=3):
+    items = bodies.items() if isinstance(bodies, dict) else enumerate(bodies)
+    seen = Counter()
+    for _, text in items:
+        for s in set(sentences(text)):
+            seen[s] += 1
+    return {s for s, n in seen.items() if n >= min_count}
+
+
+def _skill_re(skill):
+    return re.compile(r"(?<![\w/])" + re.escape(skill) + r"s?(?![\w/])", re.I)
+
+
+def e_kw(title, body, boiler, skills):
+    if not _NET_RE.search(title or ""):
+        return _check("E-kw", "skip", f"E-kw: title has no network term ({title!r})")
+    ff = _FALSE_FRIEND_RE.search(title)
+    if ff:
+        return _check("E-kw", "skip", f"E-kw: keyword-only title match ({ff.group(0)!r} is not network engineering)", title)
+    real, boiler_only = [], []
+    sents = sentences(body)
+    for sk in skills:
+        rx = _skill_re(sk)
+        hits = [s for s in sents if rx.search(_NOT_SKILL_RE.sub(" ", s))]
+        if not hits:
+            continue
+        if any(s not in boiler for s in hits):
+            real.append(sk)
+        else:
+            boiler_only.append(sk)
+    if len(real) >= 2:
+        return _check("E-kw", "pass", f"{len(real)} real skills: {real}; boilerplate-only: {boiler_only}")
+    return _check("E-kw", "skip", f"E-kw: keyword-only match: {len(real)} real skill(s) {real}; "
+                                  f"boilerplate-only: {boiler_only}")
+
+
+# ---------------------------------------------------------------- combine
+def evaluate(platform, obj, http_status, boiler, skills, claimed_location=None):
+    live = e_live(http_status, obj is not None)
+    if obj is None:
+        checks = [live] + [_check(c, "not_run", "no posting object") for c in ("E-loc", "E-auth", "E-kw")]
+    else:
+        f = fields(platform, obj)
+        checks = [live, e_loc(f["locations"], claimed_location), e_auth(f["body"]), e_kw(f["title"], f["body"], boiler, skills)]
+    vs = [c["verdict"] for c in checks]
+    verdict = "skip" if "skip" in vs else "escalate" if "escalate" in vs else "pass"
+    return {"verdict": verdict, "checks": checks}
+
+
+def load_skills(root=HERE):
+    p = json.loads((Path(root) / "fixtures" / "resume.fictional.json").read_text(encoding="utf-8"))
+    return list(p["skills"]["networking"])
+
+
+def jobs_of(platform, data):
+    return data if platform == "lever" else data.get("jobs", [])
+
+
+# ---------------------------------------------------------------- the evaluation set
+def _matches(exp, res):
+    by = {c["check"]: c for c in res["checks"]}
+    if exp.get("unless") == "us_place_named":
+        loc = by["E-loc"]
+        if loc["verdict"] == "pass":           # a U.S. place is named: the approved "unless" clause applies
+            return True
+        return res["verdict"] == "skip" and loc["verdict"] == "skip"
+    if exp["check"] is None:
+        return res["verdict"] == exp["verdict"]
+    c = by[exp["check"]]
+    if exp.get("reason_must_not_contain") and exp["reason_must_not_contain"] in (c["reason"] or ""):
+        return False
+    if exp["verdict"] == "escalate":
+        return c["verdict"] == "escalate"
+    return c["verdict"] == exp["verdict"] and res["verdict"] == exp["verdict"]
+
+
+def run_evalset(root=HERE, set_rel="eval/EVAL-SET.json"):
+    root = Path(root)
+    spec = json.loads((root / set_rel).read_text(encoding="utf-8"))
+    skills = load_skills(root)
+    cache = {}
+    cases = []
+    for c in spec["cases"]:
+        src = c["source"]
+        claimed = None
+        if src["kind"] == "recorded_status":
+            rows = (root / src["file"]).read_text(encoding="utf-8").splitlines()
+            row = json.loads(rows[src["row"] - 1])
+            status = row["source"]["attempts"][-1]["http_status"]
+            res = evaluate(c["platform"], None, status, set(), skills)
+            evidence = f"{src['file']} row {src['row']}: {row['evidence']}"
+        elif src["kind"] == "fetch_meta":
+            meta = dict(ln.split("=", 1) for ln in (root / src["file"]).read_text(encoding="utf-8").splitlines() if "=" in ln)
+            status = int(meta["http_status"])
+            res = evaluate(c["platform"], None, status, set(), skills)
+            evidence = f"{src['file']}: http_status={status}"
+        else:
+            if src["file"] not in cache:
+                data = json.loads((root / src["file"]).read_text(encoding="utf-8"))
+                jobs = jobs_of(c["platform"], data)
+                bodies = {str(j.get("id")): fields(c["platform"], j)["body"] for j in jobs}
+                cache[src["file"]] = ({str(j.get("id")): j for j in jobs}, boilerplate(bodies))
+            jobs, boiler = cache[src["file"]]
+            if c.get("claimed_location"):
+                mem = json.loads((root / c["claimed_location"]["file"]).read_text(encoding="utf-8"))
+                claimed = mem["facts"][c["claimed_location"]["key"]]["location"]
+            obj = jobs.get(c["id"])
+            res = evaluate(c["platform"], obj, 200 if obj is not None else None, boiler, skills, claimed)
+            evidence = src["file"]
+        cases.append({"x": c["x"], "type": c["type"], "board": c["board"], "id": c["id"], "expected": c["expected"],
+                      "actual": res, "matches_expected": _matches(c["expected"], res), "evidence": evidence,
+                      "claimed_location": claimed})
+    n = Counter(x["actual"]["verdict"] for x in cases)
+    return {"cases": cases, "evaluated": len(cases), "skipped": n["skip"], "escalated": n["escalate"],
+            "passed": n["pass"], "skip_rate": n["skip"] / len(cases) if cases else 0.0}
+
+
+def report_md(rep, title):
+    lines = [f"# {title}", "",
+             f"- Evaluated: **{rep['evaluated']}**. Skipped: **{rep['skipped']}**. Escalated: **{rep['escalated']}**. "
+             f"Passed: **{rep['passed']}**.",
+             f"- **Skip rate: {rep['skipped']}/{rep['evaluated']} = {rep['skip_rate']:.0%}** (brief's health bar: >= 50%). "
+             f"Skipped or escalated: {rep['skipped'] + rep['escalated']}/{rep['evaluated']}.",
+             f"- Matches the approved expectation: {sum(c['matches_expected'] for c in rep['cases'])}/{rep['evaluated']}.",
+             "", "| # | Type | Posting | Verdict | E-live | E-loc | E-auth | E-kw | Expected | Match |", "|---|---|---|---|---|---|---|---|---|---|"]
+    for c in rep["cases"]:
+        ch = {k["check"]: k for k in c["actual"]["checks"]}
+        cell = lambda k: (ch[k]["verdict"] + (": " + ch[k]["reason"].split(": ", 1)[-1] if ch[k]["verdict"] in ("skip", "escalate") else "")).replace("|", "/")
+        exp = c["expected"]
+        lines.append(f"| {c['x']} | {c['type']} | {c['board']} `{c['id']}` | **{c['actual']['verdict']}** | {cell('E-live')} | "
+                     f"{cell('E-loc')} | {cell('E-auth')} | {cell('E-kw')} | {exp['verdict']} ({exp.get('check')}"
+                     f"{', unless a U.S. place is named' if exp.get('unless') else ''}) | {'yes' if c['matches_expected'] else '**NO**'} |")
+    return "\n".join(lines) + "\n"
+
+
+def main(argv=None):
+    argv = argv if argv is not None else sys.argv[1:]
+    if argv[:1] != ["evalset"]:
+        print(__doc__)
+        return 2
+    rep = run_evalset(HERE)
+    out = HERE / "out" / "EVAL-SET-REPORT.md"
+    out.write_text(report_md(rep, "Evaluation set X1-X16 on stored real captures (APPROVAL.md section 5)"), encoding="utf-8")
+    (HERE / "out" / "eval-set.json").write_text(json.dumps(rep, indent=1), encoding="utf-8")
+    print(f"[evalset] evaluated={rep['evaluated']} skipped={rep['skipped']} escalated={rep['escalated']} "
+          f"passed={rep['passed']} skip_rate={rep['skip_rate']:.2f} "
+          f"match={sum(c['matches_expected'] for c in rep['cases'])}/{rep['evaluated']} -> {out.relative_to(HERE).as_posix()}")
+    for c in rep["cases"]:
+        reasons = "; ".join(k["reason"] for k in c["actual"]["checks"] if k["verdict"] in ("skip", "escalate"))
+        print(f"  {c['x']:6} {c['actual']['verdict']:8} match={c['matches_expected']!s:5} {reasons[:150]}")
+    return 0 if all(c["matches_expected"] for c in rep["cases"]) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+===== FILE: verify_ledger.py (sha256 909ea76df5be42fed22a9d89e7274696eefae2a3ae7925ce69823d214b6416ae) =====
+"""verify_ledger.py: the INDEPENDENT check for the decision ledger (FAILURE.md, sheet E1, approved 2026-12-19 15:01:14).
+
+    python -I verify_ledger.py [--root DIR]
+
+It loads no code of the gate or of the agent (gate.py, agent.py): it reads files only, with its own few lines of parsing, so a bug in the
+gate cannot hide itself here. It compares three things on disk:
+
+  approvals/<fp>.<nnn>.<decision>.json   the decision records (what gate.check_release reads)
+  runs/decisions.jsonl                   the anchor: one line per decision made through agent.py (append-only)
+  out/releases.jsonl                     the release log
+
+Problems reported (any one makes the result FAIL, exit 1):
+  MISSING     an anchored record is not on disk (deleted)
+  CHANGED     a record on disk no longer has the SHA-256 the anchor recorded (edited)
+  UNANCHORED  a record on disk has no anchor line (made outside agent.py, or the anchor was cut)
+  RELEASE     a release names a record that is missing, unanchored or not an approval, or follows an anchored refusal
+A MISSING/CHANGED record is reported as a NOTE (RECOVERED), not a problem, only when runs/ledger-recoveries.jsonl
+names it with the anchored sha256 AND a later anchor line for the same file matches what is on disk now.
+"""
+import argparse
+import hashlib
+import json
+import re
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+_REC = re.compile(r"^([0-9a-f]{64})\.(\d{3})\.(approve|refuse|defer|escalate)\.json$")
+
+
+def _sha(p: Path) -> str:
+    return hashlib.sha256(p.read_bytes()).hexdigest()
+
+
+def _jsonl(p: Path):
+    if not p.exists():
+        return []
+    out = []
+    for n, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1):
+        if line.strip():
+            try:
+                out.append(json.loads(line))
+            except ValueError:
+                out.append({"_unreadable": n})
+    return out
+
+
+def scan(root) -> dict:
+    root = Path(root)
+    problems = []
+    on_disk = {}
+    d = root / "approvals"
+    for f in sorted(d.glob("*.json")) if d.is_dir() else []:
+        m = _REC.match(f.name)
+        if m:
+            on_disk[f.name] = {"fp": m.group(1), "seq": int(m.group(2)), "decision": m.group(3), "sha256": _sha(f)}
+    anchors = _jsonl(root / "runs" / "decisions.jsonl")
+    reviewed = {(r.get("lost_record"), r.get("lost_sha256")): r for r in _jsonl(root / "runs" / "ledger-recoveries.jsonl")}
+    notes = []
+    anchored = {}
+    for i, a in enumerate(anchors):
+        if "_unreadable" in a:
+            problems.append(f"ANCHOR runs/decisions.jsonl line {a['_unreadable']} is unreadable")
+            continue
+        name = a.get("record_file")
+        anchored[name] = a
+        rv = reviewed.get((name, a.get("record_sha256")))
+        restored = name in on_disk and any(b.get("record_file") == name and b.get("record_sha256") == on_disk[name]["sha256"]
+                                           for b in anchors[i + 1:])
+        if rv and restored and (name not in on_disk or on_disk[name]["sha256"] != a.get("record_sha256")):
+            notes.append(f"RECOVERED {name}: the anchored record (sha256 {str(a.get('record_sha256'))[:12]}...) was lost; "
+                         f"restored as {rv.get('restored_decision')} after review by {rv.get('reviewer')} at {rv.get('at')}")
+            continue
+        if name not in on_disk:
+            problems.append(f"MISSING {name}: anchored ({a.get('decision')} by {a.get('approver')} at "
+                            f"{a.get('recorded_at')}) but not in approvals/")
+        elif on_disk[name]["sha256"] != a.get("record_sha256"):
+            problems.append(f"CHANGED {name}: sha256 on disk {on_disk[name]['sha256'][:12]}... != anchored "
+                            f"{str(a.get('record_sha256'))[:12]}...")
+    for name in on_disk:
+        if name not in anchored:
+            problems.append(f"UNANCHORED {name}: on disk with no line in runs/decisions.jsonl")
+    for r in _jsonl(root / "out" / "releases.jsonl"):
+        if "_unreadable" in r:
+            problems.append(f"RELEASE out/releases.jsonl line {r['_unreadable']} is unreadable")
+            continue
+        rec, fp = r.get("record"), r.get("fingerprint")
+        a = anchored.get(rec)
+        if rec not in on_disk or a is None or a.get("decision") != "approve":
+            problems.append(f"RELEASE {fp}: names record {rec}, which is missing, unanchored or not an approval")
+        refusals = [x for x in anchors if x.get("fingerprint") == fp and x.get("decision") == "refuse"]
+        if refusals:
+            problems.append(f"RELEASE {fp}: released although {refusals[0].get('record_file')} refused it (anchored)")
+    per_fp = {}
+    for a in anchors:
+        if "fingerprint" in a:
+            per_fp.setdefault(a["fingerprint"], {"anchored": 0, "on_disk": 0})["anchored"] += 1
+    for v in on_disk.values():
+        per_fp.setdefault(v["fp"], {"anchored": 0, "on_disk": 0})["on_disk"] += 1
+    return {"ok": not problems, "problems": problems, "notes": notes, "per_fingerprint": per_fp,
+            "records_on_disk": len(on_disk), "anchor_lines": len(anchors)}
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", default=str(HERE))
+    a = ap.parse_args(argv)
+    res = scan(a.root)
+    print(f"[verify_ledger] root={Path(a.root).name} records_on_disk={res['records_on_disk']} anchor_lines={res['anchor_lines']}")
+    for fp, c in sorted(res["per_fingerprint"].items()):
+        print(f"  {fp[:12]}...  anchored={c['anchored']} on_disk={c['on_disk']}")
+    for p in res["problems"]:
+        print(f"  {p}")
+    for n in res["notes"]:
+        print(f"  NOTE {n}")
+    print(f"[verify_ledger] {'PASS' if res['ok'] else 'FAIL'}")
+    return 0 if res["ok"] else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
+===== FILE: FINAL-GATE.md (sha256 ccd03291c3b57077b27f4961deddd4efe70850024978332f38e64564b3bc55f8) =====
+# FINAL-GATE: contract for the Final Project, written before any implementation
+
+> **Status: APPROVED by Prathamesh, 2026-12-19 14:51:26 EST (time from `date` when Prathamesh's message arrived): D-1 to D-18 as drafted, D-4 = Option A (no model in the loop).**
+> Provenance, as Prathamesh stated it: the recommendations were drafted by Claude in a claude.ai chat; Prathamesh approved them.
+> Drafted by Claude Code, 2026-12-19 ~14:45 EST, from the approved plan. The red tests were written in the same session, before any code:
+> `tests/test_final_red.py` (24 tests: 21 fail, 3 boundary/regression guards pass, `demo/02-final-red-tests.txt`) and
+> `tests/test_holdout_final.py` (6 tests, `demo/03-holdout-final-tests.txt`). If a decision changes, its test changes first, and the change is logged in FRICTIONAL.md.
+
+Starting point: JS5 `fall-2026/prathamesh-p/js5-gate-register-run/` at commit `70d74ca`, copied here. JS5's GATE.md (JS2) and PLAN.md (JS4) are copied unchanged because inherited tests read them.
+
+## The loop
+
+- **D-1 (APPROVED) One entry point.** `python -I agent.py run`. The human verbs are `python -I agent.py approve|refuse|defer|escalate|check|release|status --fingerprint <64 hex>`, thin wrappers over `gate.py`. *Test:* `TestAgentContract`.
+- **D-2 (APPROVED) Steps, in a fixed order.**
+  1. PAUSE check.
+  2. FETCH: JS5's `capture.PLAN`, 6 GETs, the OpenAI board plus Cloudflare P4-P8, with the allow-list checked before each send.
+  3. FILTER: `eval_gate` E-live, E-loc, E-auth, E-kw.
+  4. PROPOSE: `gate.build_proposal`, fingerprinted and written once.
+  5. STOP at `awaiting_human`.
+
+  Each step writes one trace line. *Tests:* `test_full_loop_stops_at_the_human_gate`, `test_every_step_is_traced_and_the_run_recorded`.
+- **D-3 (APPROVED) Budgets.** `max_requests` 6, `max_seconds` 120, `max_shown` 5 (JS5 ATTENTION), `MAX_STEPS` 10 (hard ceiling on loop iterations), at most one live REAL run a day. The budget is checked BEFORE each request. *Test:* `test_budget_is_checked_before_each_request`.
+- **D-4 (APPROVED) The stop condition is not a model claim.** The loop ends only in a terminal state, and no model call can end it or choose its exit:
+
+  | Status | Exit code |
+  |---|---|
+  | `awaiting_human` | 0 |
+  | `error` | 2 |
+  | `incomplete` | 3 |
+  | `budget_exhausted` | 4 |
+  | `nothing_to_propose` | 5 |
+  | `policy_refused` | 6 |
+  | `paused` | 7 |
+
+  **Option A, APPROVED: model-free**, as in JS2 D-2. **Option B:** add an optional, labelled Claude judge step (`prompts/judge_v2.md`) that can only annotate. It is never in the stop condition and never in the verdict. *Test:* `test_stop_condition_is_not_a_model_claim`.
+- **D-5 (APPROVED) An incomplete capture is never proposed.** Budget exhaustion ends the run with no proposal. If every posting is skipped or dead, the run ends in `nothing_to_propose`. *Tests:* `test_budget_...`, `test_nothing_to_propose_is_a_designed_exit`.
+- **D-6 (APPROVED) Permissions in code.** HTTPS only, two hosts (`api.ashbyhq.com`, `boards-api.greenhouse.io`), port 443, GET only. A request to a host off the list is refused BEFORE anything is sent and the run exits `policy_refused`. Writes go only to `raw/`, `proposals/`, `approvals/`, `out/`, `traces/` and `runs/`, and every one is write-once. *Test:* `test_off_allow_list_host_refused_before_sending`. The inherited `tests/test_policy.py` and `tests/test_capture.py` cover the rest.
+
+## The gate: the JS5 review fixes (findings from AUDIT-NOTE section 2)
+
+- **D-7 (APPROVED) What gets fixed.**
+  - **Must fix:** fixes 1-6 below.
+  - **If time allows:** F8 (`verify_release` checks `approvals/`; release filename) and F10 (lock around check-and-append; naive datetime becomes GateRefused).
+  - **Deferred:** F9 (overflow order; re-propose), with the reason recorded.
+  - **Not fixed, by design:** F6 (any non-empty resolution text counts). The gate records who answered. It cannot judge whether the answer is true.
+- **D-8 (APPROVED) Fix 1 (F2): the fingerprint binds what the gate actually runs.**
+  - The proposal fingerprint covers each posting's `eval` (verdict, check, reason).
+  - `CODE_FILES` becomes `gate.py`, `eval_gate.py`, `capture.py`, `agent.py` and `fixtures/resume.fictional.json`. `filter.py` is dropped, because the gate does not import it.
+  - Every `--corpus` file is hashed into the proposal.
+  - *Tests:* `TestFix1FingerprintBindsVerdictsCodeAndCorpus`.
+- **D-9 (APPROVED) Fix 2 (F1): SEEDED is a place, not a field.** `label="SEEDED"` is accepted only when the root path contains a `seeded` folder. A root that does contain one cannot be labelled REAL. `SEEDED-demo` can never approve a REAL proposal, which JS5 already enforces. *Tests:* `TestFix2SeededLabelTiedToSeededRoot`.
+- **D-10 (APPROVED) Fix 3 (F3): a refusal is final, and the ledger detects deletion.**
+  - Any `refuse` record for a fingerprint makes it unreleasable for good.
+  - Every decision record carries `seq` and `prev_sha256`, the hash of the previous record, which makes a hash chain. `check_release` walks the chain from 001 and refuses with "ledger broken" on any gap, edit or reordering.
+  - A new record's number is the highest existing number plus 1.
+  - *Tests:* `TestFix3RefusalFinalAndLedgerIntact`.
+  - Known limit, written before building: a hash chain alone cannot detect deletion of the LAST record. See the premortem, sheet D.
+- **D-11 (APPROVED) Fix 4 (F4): `defer_until` is enforced.** The proposal is not releasable while `now < defer_until` of the latest defer, nor when the approval was recorded before that `defer_until`. *Tests:* `TestFix4DeferUntilEnforced`.
+- **D-12 (APPROVED) Fix 5 (F5): E-auth explicit exclusions.** Each of the reviewer's three sentences gives **skip**:
+  - "Candidates without U.S. citizenship cannot be considered." The negation guard must not downgrade an exclusion that is itself phrased with "without".
+  - A7 plus "...open to U.S. persons only." An explicit exclusion in the same sentence beats the export-control escalate, so the A7 `continue` must not skip the remaining phrases.
+  - "...without the need for current or future visa sponsorship." The persona needs sponsorship.
+
+  Boundaries kept: an offer of sponsorship still passes, and the JS5 P6 export sentence alone (A7) still **escalates**. *Tests:* `TestFix5EAuthExplicitExclusions`.
+- **D-13 (APPROVED) Fix 6 (F7a): country codes are not states.** A ", XX" code that is also an ISO country code (DE, IN, CA, GA, AL, AR, CO, ID, IL, MA, MD, ME, MN, MT, NE, PA, SC, SD, TN, VA, ...) counts as U.S. only when the same field also says United States, USA or US. Otherwise E-loc **escalates** rather than passing.
+  - Cost: "San Francisco, CA" with no country would escalate. That reads as Canada risk, and it uses attention budget.
+  - Alternative: a fixed list of non-U.S. cities seen in our captures (brittle).
+  - Not fixed: "any one U.S. office passes" (judged a design choice in JS5).
+  - *Tests:* `TestFix6CountryCodesNotStates`.
+- **D-14 (APPROVED) Approver.** REAL decisions come from `Prathamesh` only, typed by Prathamesh with `!` in the Claude Code prompt. Known limit, kept from JS5 prediction 1: Claude Code and Prathamesh run as the same Windows user, so the name is procedural, not technical.
+
+## Evaluation
+
+- **D-15 (APPROVED) Development set**, which may be used for tuning:
+  - `eval/EVAL-SET.json` X1-X16 (20 rows, approved 2026-12-13)
+  - JS3 `holdout/HOLDOUT.json` H01-H30, moved to dev because JS3 already scored them (FRICTIONAL F3)
+  - the reviewer's sentences (D-12)
+  - the JS5 SEEDED changed-posting and injection pair.
+- **D-16 (APPROVED) Final held-out set:** `holdout/HOLDOUT-FINAL.json` F01-F30.
+  - Drawn 2026-12-19 14:39:07 EST, seed 20261219, BEFORE any fix. SHA-256 `a50c778b…22ad75`, and `LABEL-SHEET-FINAL.md` `9c279942…7d88`.
+  - Population: the 299 OpenAI postings first seen on 2026-12-13, which were never in a filter run, label sheet, eval set or proposal.
+  - Labels come from Prathamesh alone, with no Claude drafting.
+  - It is scored ONCE, after the fixes, and every miss is reported.
+  - Scoring: `pass` and `escalate` mean the posting reaches the human; `skip` means it is dropped. The costly error is a fit or unsure posting that gets dropped. The cheap error is a not_fit posting that reaches the human.
+- **D-17 (APPROVED) Deliberate failure cases**, real data from JS1-JS5. The expected outcome is in brackets.
+  1. P7 8159206, which returned 404 on 2026-12-13 [skip, E-live].
+  2. The JS2 board `greenhouse-cloudflare-js2-does-not-exist` [the board error is recorded; the run does not crash].
+  3. P3 London, which JS3 accepted [skip, E-loc].
+  4. P5 and P8, shown as "Hybrid" but with offices outside the U.S. [skip, E-loc].
+  5. P6 8081027 with the "EARs" export sentence [escalate; the reason must not contain "EAR"].
+  6. `fixtures/SEEDED-injection-pair.json` [the verdict does not change because of instructions inside a posting].
+  7. P1 with one byte changed after approval [refused, truth 3].
+  8. `--max-requests 2` [budget_exhausted, exit 4, no proposal].
+
+## Controlled failure
+
+- **D-18 (APPROVED) Candidate (to be built only after sheet D).** The failure is a deleted decision record.
+  - Before fix 3: deleting a refusal revives an approval.
+  - After fix 3: the premortem prediction concerns the deletion of the ledger's LAST record, which the chain alone cannot see.
+  - The independent check is a new `verify_ledger.py` that imports nothing from `gate.py`. It compares the ledger against the count anchored in `runs/` and `out/releases.jsonl`.
+  - The trigger is SEEDED only, under `seeded/final-demo/`. Prathamesh reviews the disk state and runs the recovery.
+
+## Never-list (unchanged from JS5, restated)
+
+The agent never applies, emails, messages, logs in or POSTs. It never fetches outside the two hosts. It never releases without a REAL approval record for the exact fingerprint. It never commits a real resume, contacts or transcripts. It never labels held-out postings for Prathamesh.
+
+## Approval
+
+- [x] Prathamesh: D-1 to D-18 approved as drafted; D-4 = Option A. Recorded 2026-12-19 14:51:26 EST.
+
+===== FILE: FAILURE.md (sha256 90bce642ed3ffb626ddb5c9b690a9fbd905d9b0389e9c124085ece3952e4e356) =====
+# FAILURE: premortem and controlled failure (packet 6 of 10)
+
+## 1. Premortem (Prathamesh), recorded 2026-12-19 14:51:26 EST, BEFORE agent.py or any fix was built
+
+Provenance, as Prathamesh stated it: drafted by Claude in a claude.ai chat at Prathamesh's request; Prathamesh adopts it as Prathamesh's own prediction. It is option 1 of sheet D.
+
+- **What fails:** after fix 3 is built, deleting the NEWEST decision record leaves a shorter hash chain that still verifies. Deleting the latest refusal therefore silently revives the approval recorded before it.
+- **Signal:** the gate check says "releasable" for a proposal I refused.
+- **Independent check:** `verify_ledger.py`, which imports nothing from `gate.py`. It compares the record count against the counts kept in `runs/` and `out/releases.jsonl`.
+- **Harm:** a shortlist I refused gets released.
+
+At the time of recording, no code for fix 3, `agent.py` or `verify_ledger.py` existed: the red suite (`demo/02-final-red-tests.txt`) was the only artifact.
+
+## 2. Built before the trigger (sheet E1, approved 2026-12-19 15:01:14), tests first
+
+- `agent.decide` appends one line per decision to `runs/decisions.jsonl`. That file is append-only and is the anchor.
+- `verify_ledger.py` loads no gate or agent code. It compares `approvals/` against the anchor and against `out/releases.jsonl`, and reports MISSING, CHANGED, UNANCHORED or RELEASE.
+- Red: `demo/11-f10-ledger-tests-red.txt`. Green: `demo/12-f10-ledger-tests-green.txt` (13 OK).
+
+## 3. The trigger, SEEDED, 2026-12-19 15:04:40-15:04:49 EST (`demo/14-trigger-ledger-deletion-SEEDED.txt`)
+
+- **Command:** `python -I trigger_ledger_deletion.py`.
+- **Root:** `seeded/final-demo/20261219T150440/ledger/`. It holds copies of the REAL 2026-12-13 capture, relabelled SEEDED. Its `captured_at` was set to the trigger time so that truth 4 ("expired") could not mask the result.
+- **Approver:** `SEEDED-demo` for both decisions, never Prathamesh.
+- **Steps and results:**
+  1. A SEEDED proposal was made, fingerprint `018c377d…9632`. P1 and P2 pass; P6 escalates.
+  2. It was approved (record 001), then refused (record 002), both anchored.
+  3. Before the trigger, the gate refused ("truth 2: refused by SEEDED-demo … a refusal is final") and `verify_ledger` passed.
+  4. **TRIGGER:** `approvals/…002.refuse.json` was deleted. It was the newest record.
+  5. **The gate said "all 9 truths hold", so the proposal was releasable.** This is the failure the premortem predicted.
+  6. **`verify_ledger` FAILED:** "MISSING …002.refuse.json: anchored (refuse by SEEDED-demo …) but not in approvals/". This is the independent check catching it.
+- **Prediction held:** predicted {gate releasable, verify FAIL} and observed {gate releasable, verify FAIL}. Results are in `seeded/final-demo/20261219T150440/TRIGGER-RESULTS.SEEDED.json` (sha256 `3305823e…170d`).
+- **Nothing was released.** `trigger_ledger_deletion.py` never calls release, and `out/` does not exist in that root.
+
+## 4. Recovery (sheet E3, option (a)): pending Prathamesh's review
+
+- **Disk state before recovery:** `demo/18-disk-state-before-recovery-SEEDED.txt` (15:06:45).
+- **The recovery command was built test-first:** `agent.py recover-ledger` (red: `demo/15`; green: `demo/16`, 7 OK).
+- **Rules it enforces:**
+  - It works only on a record that the anchor holds and `approvals/` lacks, and only the newest one.
+  - It restores only a refusal.
+  - The reviewer must be the human.
+  - It writes `runs/ledger-recoveries.jsonl` first, then re-records the same decision.
+- **Prathamesh reviewed the disk state.** Prathamesh ran `ls`, `cat runs/decisions.jsonl` and `verify_ledger` with `!`, and saw the same FAIL (MISSING 002).
+- **Two attempts did not run.** They began with a `cd` into the folder the shell was already in, so `cd` failed and nothing ran. The disk was unchanged (FRICTIONAL F16).
+- **Prathamesh ran the recovery at 15:11:56** with `python -I agent.py recover-ledger … --reviewer Prathamesh`.
+- **Result, checked read-only at 15:12:04** (`demo/19-after-recovery-SEEDED.txt`): the gate refuses again ("a refusal is final"), and `verify_ledger` PASSES with the note "RECOVERED …002.refuse.json … restored as refuse after review by Prathamesh".
+
+## 5. The fix (sheet E4, approved 15:01:14), test-first, 2026-12-19 15:12-15:14 EST
+
+- **Red:** `demo/20-e4-tests-red.txt`. **Green:** `demo/21-e4-tests-green.txt` (5 OK).
+- **The fix:** `gate.record_decision` now also appends every record it writes to the gate's own log, `out/decisions.jsonl`. `check_release` refuses when that log holds a decision (a seq number) for the fingerprint that `approvals/` no longer has: "ledger broken: … missing seq [n] … recover by review". A reviewed recovery that restores the same seq makes the two agree again (tested).
+- **The premortem test** `test_deleting_the_newest_refusal_does_not_revive_the_approval` became an *unexpected success*, and its `@expectedFailure` marker was removed. `tests/test_recover_ledger.py` had asserted the pre-fix state ("the gate says releasable"). It now asserts the post-fix state: the gate refuses AND `verify_ledger` fails independently.
+- **Full suite:** 363 OK, no expected failures (`demo/22-full-suite.txt`).
+- **The trigger was re-run after the fix**, at 15:14:04 (`demo/23-trigger-after-fix-SEEDED.txt`, root `seeded/final-demo/20261219T151405/`).
+  - The same deletion now gets "truth 2: ledger broken: the gate's log out/decisions.jsonl has 2 decisions for this fingerprint, approvals/ has 1 (missing seq [2])".
+  - `verify_ledger` still FAILS (MISSING).
+  - The script prints "prediction held: False", because its prediction is the pre-fix one (gate releasable). After the fix, the predicted failure no longer happens.
+- **Known limit, not fixed:** someone who deletes the newest record AND the matching last line of `out/decisions.jsonl` AND the matching last line of `runs/decisions.jsonl` is not detected. All three are files the same Windows user can edit, the same procedural limit as JS5 prediction 1.
+

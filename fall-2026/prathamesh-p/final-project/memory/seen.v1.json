@@ -1,0 +1,4425 @@
+{
+ "facts": {
+  "greenhouse-datadog:1497543": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - Boston"
+  },
+  "greenhouse-datadog:1694375": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:3851927": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer - Distributed Systems"
+  },
+  "greenhouse-datadog:3851935": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer "
+  },
+  "greenhouse-datadog:4599111": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer - Distributed Systems"
+  },
+  "greenhouse-datadog:5283132": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive (DACH)"
+  },
+  "greenhouse-datadog:5486716": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Associate"
+  },
+  "greenhouse-datadog:5511968": {
+   "location": "Austria, Remote ; Germany, Remote; Poland, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (DACH)"
+  },
+  "greenhouse-datadog:5622381": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (UKI)"
+  },
+  "greenhouse-datadog:5742916": {
+   "location": "Italy, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Italy)"
+  },
+  "greenhouse-datadog:5798241": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:5925905": {
+   "location": "Stockholm, Sweden",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (Sweden) "
+  },
+  "greenhouse-datadog:6009777": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:6009779": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Associate"
+  },
+  "greenhouse-datadog:6163246": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:6185452": {
+   "location": "Amsterdam, The Netherlands",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (Benelux)"
+  },
+  "greenhouse-datadog:6379544": {
+   "location": "Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (SLED)"
+  },
+  "greenhouse-datadog:6427176": {
+   "location": "Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive UKI/Nordics"
+  },
+  "greenhouse-datadog:6430289": {
+   "location": "Osaka, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Engineer"
+  },
+  "greenhouse-datadog:6430945": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (SLED)"
+  },
+  "greenhouse-datadog:6512321": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:6512326": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:6512586": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:6522009": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:6522720": {
+   "location": "Georgia, USA, Remote; Tennessee, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:6522736": {
+   "location": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:6522747": {
+   "location": "Minnesota, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:6522865": {
+   "location": "Canada, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:6523631": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:6572669": {
+   "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "AI Research Scientist – Datadog AI Research"
+  },
+  "greenhouse-datadog:6652564": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "AI Research Scientist - Datadog AI Research"
+  },
+  "greenhouse-datadog:6665385": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:6677658": {
+   "location": "Copenhagen, Denmark",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive - Denmark"
+  },
+  "greenhouse-datadog:6703351": {
+   "location": "Osaka, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Engineer"
+  },
+  "greenhouse-datadog:6741571": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative - Boston"
+  },
+  "greenhouse-datadog:6798820": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive - Boston"
+  },
+  "greenhouse-datadog:6836442": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Account Executive - UKI"
+  },
+  "greenhouse-datadog:6925405": {
+   "location": "Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7003239": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative (LATAM - Spanish Speaking)"
+  },
+  "greenhouse-datadog:7055008": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7057036": {
+   "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7101117": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive - Paris"
+  },
+  "greenhouse-datadog:7117086": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7128703": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Customer Success Manager (Key Accounts)"
+  },
+  "greenhouse-datadog:7129425": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Security Sales Specialist"
+  },
+  "greenhouse-datadog:7131363": {
+   "location": "North Carolina, USA, Remote; South Carolina, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131386": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131396": {
+   "location": "Mexico City, Mexico",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131404": {
+   "location": "Chile, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131445": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131495": {
+   "location": "Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7131726": {
+   "location": "Jakarta, Indonesia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7132132": {
+   "location": "District of Columbia, USA, Remote; North Carolina, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Security Sales Specialist"
+  },
+  "greenhouse-datadog:7134079": {
+   "location": "Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7142205": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7155024": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7194969": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "AI Research Engineer - Datadog AI Research"
+  },
+  "greenhouse-datadog:7232590": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Customer Success Manager (Key Accounts) - Denver or San Francisco"
+  },
+  "greenhouse-datadog:7244867": {
+   "location": "United Kingdom, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Major Account Manager (UK)"
+  },
+  "greenhouse-datadog:7297575": {
+   "location": "Israel, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive - Israel"
+  },
+  "greenhouse-datadog:7314667": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (SLED)"
+  },
+  "greenhouse-datadog:7329207": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - LATAM (Spanish Speaking) - Boston"
+  },
+  "greenhouse-datadog:7338800": {
+   "location": "Riyadh, Saudi Arabia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Saudi Arabia)"
+  },
+  "greenhouse-datadog:7405822": {
+   "location": "Georgia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7405831": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7409198": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Major Account Manager"
+  },
+  "greenhouse-datadog:7409236": {
+   "location": "Atlanta, Georgia, USA; Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Key Accounts Executive"
+  },
+  "greenhouse-datadog:7409247": {
+   "location": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Key Accounts Executive"
+  },
+  "greenhouse-datadog:7410254": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7412010": {
+   "location": "Atlanta, Georgia, USA; Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (SLED)"
+  },
+  "greenhouse-datadog:7421284": {
+   "location": "Maryland, USA, Remote; Virginia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (FED)"
+  },
+  "greenhouse-datadog:7426680": {
+   "location": "Washington, District of Columbia, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (FED)"
+  },
+  "greenhouse-datadog:7426707": {
+   "location": "Washington, District of Columbia, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7426752": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (SLED)"
+  },
+  "greenhouse-datadog:7435209": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager"
+  },
+  "greenhouse-datadog:7436312": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager"
+  },
+  "greenhouse-datadog:7439145": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:7439149": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive, Public Sector Japan, FED"
+  },
+  "greenhouse-datadog:7439152": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive, Public Sector Japan, SLED"
+  },
+  "greenhouse-datadog:7439569": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive, Public Sector Japan, FED"
+  },
+  "greenhouse-datadog:7439573": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive, Public Sector Japan, SLED"
+  },
+  "greenhouse-datadog:7452669": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer - Boston"
+  },
+  "greenhouse-datadog:7453034": {
+   "location": "Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (SLED)"
+  },
+  "greenhouse-datadog:7453039": {
+   "location": "Illinois, USA, Remote; Michigan, USA, Remote; Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive (SLED)"
+  },
+  "greenhouse-datadog:7463138": {
+   "location": "Michigan, USA, Remote; Ohio, USA, Remote; Pennsylvania, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7463765": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive"
+  },
+  "greenhouse-datadog:7465857": {
+   "location": "North Carolina, USA, Remote; Tennessee, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7466155": {
+   "location": "Florida, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7476847": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive (DACH)"
+  },
+  "greenhouse-datadog:7487353": {
+   "location": "Dublin, Ireland; United Kingdom, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Engineer - UK/Ireland"
+  },
+  "greenhouse-datadog:7492312": {
+   "location": "Florida, USA, Remote; North Carolina, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Major Account Manager"
+  },
+  "greenhouse-datadog:7496237": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Premier Support Engineering - EMEA"
+  },
+  "greenhouse-datadog:7515110": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Vietnam Market)"
+  },
+  "greenhouse-datadog:7516279": {
+   "location": "Arizona, USA, Remote; California, USA, Remote; Nevada, USA, Remote; Oregon, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Key Accounts"
+  },
+  "greenhouse-datadog:7526356": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Field CTO (Japan)"
+  },
+  "greenhouse-datadog:7530418": {
+   "location": "Amsterdam, The Netherlands",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive (CEE)"
+  },
+  "greenhouse-datadog:7531575": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative"
+  },
+  "greenhouse-datadog:7536402": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Solution Architect, Datadog for Startups"
+  },
+  "greenhouse-datadog:7554877": {
+   "location": "Illinois, USA, Remote; Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Security Sales Engineer"
+  },
+  "greenhouse-datadog:7555575": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Product Strategy and Corporate Development Lead, AI"
+  },
+  "greenhouse-datadog:7558666": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Executive Sourcer"
+  },
+  "greenhouse-datadog:7560494": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Applied Science - Frontier Agentic Models"
+  },
+  "greenhouse-datadog:7579684": {
+   "location": "Illinois, USA, Remote; Michigan, USA, Remote; Minnesota, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Key Accounts Executive"
+  },
+  "greenhouse-datadog:7582681": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Partner Manager - Channels (Security)"
+  },
+  "greenhouse-datadog:7583609": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Director, Product Management - Platforms"
+  },
+  "greenhouse-datadog:7591735": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (UKI) - Public Sector"
+  },
+  "greenhouse-datadog:7599334": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Account Executive (UKI) - Public Sector"
+  },
+  "greenhouse-datadog:7630041": {
+   "location": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Major Account Manager"
+  },
+  "greenhouse-datadog:7645709": {
+   "location": "Canberra, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (FED)"
+  },
+  "greenhouse-datadog:7650367": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter II, Business Recruiting"
+  },
+  "greenhouse-datadog:7703288": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7703553": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Field CTO (Japan)"
+  },
+  "greenhouse-datadog:7728298": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "People Solutions Coordinator (NYC)"
+  },
+  "greenhouse-datadog:7729887": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Head of Enterprise Sales, Japan"
+  },
+  "greenhouse-datadog:7730200": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Head of Enterprise Sales, Japan"
+  },
+  "greenhouse-datadog:7785319": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:7792997": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - Sao Paulo (Portuguese Speaking)"
+  },
+  "greenhouse-datadog:7800409": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Mid Market - Brazil"
+  },
+  "greenhouse-datadog:7811662": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer"
+  },
+  "greenhouse-datadog:7857714": {
+   "location": "Colorado, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Engineer - Rockies"
+  },
+  "greenhouse-datadog:7858788": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Denver"
+  },
+  "greenhouse-datadog:7904634": {
+   "location": "Denmark, Remote; Sweden, Remote; The Netherlands, Remote; United Kingdom, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Majors (UK/Nordics/Netherlands)"
+  },
+  "greenhouse-datadog:7905276": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Commercial Counsel"
+  },
+  "greenhouse-datadog:7917340": {
+   "location": "New York, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Majors (East)"
+  },
+  "greenhouse-datadog:7919037": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive (Hong Kong and Taiwan Market)"
+  },
+  "greenhouse-datadog:7927485": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter, GTM"
+  },
+  "greenhouse-datadog:7939175": {
+   "location": "Mexico City, Mexico",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Sales Executive"
+  },
+  "greenhouse-datadog:7939294": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Services Architect"
+  },
+  "greenhouse-datadog:7947683": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Platform Product Manager - AI SDLC Trusted Throughput"
+  },
+  "greenhouse-datadog:7959705": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Husky"
+  },
+  "greenhouse-datadog:7960450": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Product Solutions Architecture"
+  },
+  "greenhouse-datadog:7966795": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Distinguished Architect, AI"
+  },
+  "greenhouse-datadog:7982644": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Deal Desk Analyst - Dublin"
+  },
+  "greenhouse-datadog:7984983": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Principal Partner Program Manager - Resellers"
+  },
+  "greenhouse-datadog:7985840": {
+   "location": "California, USA, Remote; Nevada, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Developer Advocate - Modern App Development"
+  },
+  "greenhouse-datadog:8002771": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Financial Systems Analyst"
+  },
+  "greenhouse-datadog:8003181": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Forward Deployed Engineering Manager - Datadog for Startups"
+  },
+  "greenhouse-datadog:8003531": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Manager, Sales Engineering - Public Sector"
+  },
+  "greenhouse-datadog:8010585": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Technical Program Management - Technical Solutions Operations"
+  },
+  "greenhouse-datadog:8011158": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Product Strategy and Corporate Development Lead, AI"
+  },
+  "greenhouse-datadog:8021535": {
+   "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (FED)"
+  },
+  "greenhouse-datadog:8026831": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - West"
+  },
+  "greenhouse-datadog:8026835": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - Boston"
+  },
+  "greenhouse-datadog:8028422": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Manager - Application Performance Monitoring"
+  },
+  "greenhouse-datadog:8030214": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Public Sector (UK)"
+  },
+  "greenhouse-datadog:8035351": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager (German Speaking)"
+  },
+  "greenhouse-datadog:8041182": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter II, Business Recruiting"
+  },
+  "greenhouse-datadog:8042600": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative"
+  },
+  "greenhouse-datadog:8046392": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 3 - East"
+  },
+  "greenhouse-datadog:8047666": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Sales Field Enablement, APJ"
+  },
+  "greenhouse-datadog:8051616": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Engineering Compensation Partner"
+  },
+  "greenhouse-datadog:8053714": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer 2 (AMER - West)"
+  },
+  "greenhouse-datadog:8054420": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Head of Competitive Intelligence"
+  },
+  "greenhouse-datadog:8059382": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Commercial Sales"
+  },
+  "greenhouse-datadog:8080601": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer 2 (Sao Paulo)"
+  },
+  "greenhouse-datadog:8082007": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Principal Partner Manager - Channels (UKI)"
+  },
+  "greenhouse-datadog:8083563": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Premier Support Engineering - Denver"
+  },
+  "greenhouse-datadog:8088095": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Engineer - Enterprise"
+  },
+  "greenhouse-datadog:8090275": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Engineer - Enterprise"
+  },
+  "greenhouse-datadog:8091967": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Indirect Tax Manager"
+  },
+  "greenhouse-datadog:8094179": {
+   "location": "Germany, Remote; The Netherlands, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Partner Solutions Architect (Pan-EMEA GSI)"
+  },
+  "greenhouse-datadog:8094924": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Program Manager, AI and Developer Community Content and Events"
+  },
+  "greenhouse-datadog:8095826": {
+   "location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Escalations Engineer II (Revenue and Cost Management) - APJ"
+  },
+  "greenhouse-datadog:8096105": {
+   "location": "Amsterdam, The Netherlands",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive - Benelux"
+  },
+  "greenhouse-datadog:8096181": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Support Engineer 2, Premier - Sao Paulo"
+  },
+  "greenhouse-datadog:8096400": {
+   "location": "Dublin, Ireland; London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter, Enterprise Sales"
+  },
+  "greenhouse-datadog:8097533": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Support Engineer 3, Premier - Sao Paulo"
+  },
+  "greenhouse-datadog:8098863": {
+   "location": "Tel Aviv, Israel",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Engineering"
+  },
+  "greenhouse-datadog:8098939": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Engineering Manager I, Commercial Audit"
+  },
+  "greenhouse-datadog:8100001": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Staff Product Designer, Design Lab"
+  },
+  "greenhouse-datadog:8102794": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Sensitive Data Scanner"
+  },
+  "greenhouse-datadog:8103045": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Developer Engagement Lead"
+  },
+  "greenhouse-datadog:8113562": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Manager, Sales Engineering - Public Sector"
+  },
+  "greenhouse-datadog:8113654": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Marketing Manager"
+  },
+  "greenhouse-datadog:8114161": {
+   "location": "Madrid, Spain",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Software Engineering Intern"
+  },
+  "greenhouse-datadog:8114186": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Software Engineering Intern"
+  },
+  "greenhouse-datadog:8115033": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Manager - Journey Monitoring"
+  },
+  "greenhouse-datadog:8121553": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Marketing Manager - Incident Response"
+  },
+  "greenhouse-datadog:8125958": {
+   "location": "Michigan, USA, Remote; Ohio, USA, Remote; Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Major Account Manager"
+  },
+  "greenhouse-datadog:8126596": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Majors (West)"
+  },
+  "greenhouse-datadog:8128182": {
+   "location": "London, United Kingdom; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Services Architect 3 - Paris/London"
+  },
+  "greenhouse-datadog:8128450": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Engineer - Cloud Networks"
+  },
+  "greenhouse-datadog:8128810": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Internal Product Analytics"
+  },
+  "greenhouse-datadog:8129799": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "IT Support Technician Intern"
+  },
+  "greenhouse-datadog:8130580": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial & Mid-Market Sales Engineer"
+  },
+  "greenhouse-datadog:8131949": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial & Mid-Market Sales Engineer"
+  },
+  "greenhouse-datadog:8139190": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Partner Marketing Manager"
+  },
+  "greenhouse-datadog:8139396": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative (LATAM - Portuguese Speaking)"
+  },
+  "greenhouse-datadog:8139662": {
+   "location": "California, USA, Remote; New York, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Developer Advocate - Service Management"
+  },
+  "greenhouse-datadog:8141240": {
+   "location": "Florida, USA, Remote; Georgia, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Security Sales Engineer"
+  },
+  "greenhouse-datadog:8141243": {
+   "location": "California, USA, Remote; Colorado, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Security Sales Engineer"
+  },
+  "greenhouse-datadog:8141670": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Technical Program Manager"
+  },
+  "greenhouse-datadog:8142150": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Paris"
+  },
+  "greenhouse-datadog:8144018": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Program Manager II"
+  },
+  "greenhouse-datadog:8144628": {
+   "location": "District of Columbia, USA, Remote; Maryland, USA, Remote; Virginia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - FED"
+  },
+  "greenhouse-datadog:8146986": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager (Key Accounts) Commercial Customer Success"
+  },
+  "greenhouse-datadog:8147489": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - LATAM (Portuguese Speaking) - Boston"
+  },
+  "greenhouse-datadog:8147740": {
+   "location": "Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager - Dublin"
+  },
+  "greenhouse-datadog:8147903": {
+   "location": "Chicago, Illinois, USA; Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager"
+  },
+  "greenhouse-datadog:8148092": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Enablement Program Manager, Sales Engineering"
+  },
+  "greenhouse-datadog:8155867": {
+   "location": "Melbourne, Australia; Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Higher Education)"
+  },
+  "greenhouse-datadog:8157360": {
+   "location": "Florida, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:8161455": {
+   "location": "France, Remote; Spain, Remote; The Netherlands, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Developer Advocate - Service Management EMEA"
+  },
+  "greenhouse-datadog:8163359": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Executive Assistant II"
+  },
+  "greenhouse-datadog:8164588": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Partner Manager - Channels (Security)"
+  },
+  "greenhouse-datadog:8166231": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Partner Manager - Channels (Security)"
+  },
+  "greenhouse-datadog:8170639": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Field Enablement Manager"
+  },
+  "greenhouse-datadog:8172091": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Commercial Sales"
+  },
+  "greenhouse-datadog:8172864": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Sales Engineering - ASEAN"
+  },
+  "greenhouse-datadog:8173964": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland; London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Field Enablement EMEA"
+  },
+  "greenhouse-datadog:8174592": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Product Manager - Self Improving Software"
+  },
+  "greenhouse-datadog:8174661": {
+   "location": "Amsterdam, The Netherlands",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Field Enablement Manager (EMEA)"
+  },
+  "greenhouse-datadog:8181440": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Applied Science Intern"
+  },
+  "greenhouse-datadog:8184643": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:8185903": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Engineer 2 (Customer Success) - Denver"
+  },
+  "greenhouse-datadog:8189660": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Legal Operations Manager"
+  },
+  "greenhouse-datadog:8191288": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Mid Market Sales"
+  },
+  "greenhouse-datadog:8196248": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Enterprise Sales"
+  },
+  "greenhouse-datadog:8196977": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Principal Copywriter, Brand Editorial"
+  },
+  "greenhouse-datadog:8197674": {
+   "location": "Denver, Colorado, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Deal Desk Analyst"
+  },
+  "greenhouse-datadog:8200728": {
+   "location": "Amsterdam, The Netherlands",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive (Benelux)"
+  },
+  "greenhouse-datadog:8202699": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Software Engineer - Frontend"
+  },
+  "greenhouse-datadog:8203657": {
+   "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Research Science Intern (PhD)"
+  },
+  "greenhouse-datadog:8203733": {
+   "location": "United Kingdom, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Principal GSI Partner Manager - Accenture (EMEA)"
+  },
+  "greenhouse-datadog:8204554": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "FP&A Analyst R&D"
+  },
+  "greenhouse-datadog:8206747": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Manager"
+  },
+  "greenhouse-datadog:8206923": {
+   "location": "Seoul, South Korea",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Manager"
+  },
+  "greenhouse-datadog:8210153": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Director - Enterprise Sales"
+  },
+  "greenhouse-datadog:8210323": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Director - Enterprise Sales"
+  },
+  "greenhouse-datadog:8211078": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Commercial Sales Engineering (Sao Paulo)"
+  },
+  "greenhouse-datadog:8211090": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer (Sao Paulo)"
+  },
+  "greenhouse-datadog:8212114": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Engineering - AI DBM"
+  },
+  "greenhouse-datadog:8213715": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Code Intelligence"
+  },
+  "greenhouse-datadog:8214090": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sponsorship Sales Manager - Global Conferences"
+  },
+  "greenhouse-datadog:8219989": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Principal GSI Partner Manager - Accenture (EMEA)"
+  },
+  "greenhouse-datadog:8221611": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Recruiter - Enterprise"
+  },
+  "greenhouse-datadog:8221667": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Group Manager, Experience Design"
+  },
+  "greenhouse-datadog:8222279": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Associate (Commercial Accounts)"
+  },
+  "greenhouse-datadog:8223733": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Executive Recruiter"
+  },
+  "greenhouse-datadog:8223855": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Design Manager - Design Systems"
+  },
+  "greenhouse-datadog:8223858": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Business Recruiting - Enterprise Sales"
+  },
+  "greenhouse-datadog:8226275": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Manager - Feature Flagging"
+  },
+  "greenhouse-datadog:8226352": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Program Manager, Recruiting Enablement"
+  },
+  "greenhouse-datadog:8226522": {
+   "location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Technical Enablement Management"
+  },
+  "greenhouse-datadog:8230270": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Executive Assistant II - San Francisco"
+  },
+  "greenhouse-datadog:8230620": {
+   "location": "Boston, Massachusetts, USA; California, USA, Remote; Colorado, USA, Remote; Denver, Colorado, USA; Massachusetts, USA, Remote; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Accounts Payable"
+  },
+  "greenhouse-datadog:8231811": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Business Systems Analyst"
+  },
+  "greenhouse-datadog:8233540": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Technical Enablement Management"
+  },
+  "greenhouse-datadog:8234190": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "People Business Partner"
+  },
+  "greenhouse-datadog:8237332": {
+   "location": "Chicago, Illinois, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Security Sales Specialist"
+  },
+  "greenhouse-datadog:8237428": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiting Operations Program Manager"
+  },
+  "greenhouse-datadog:8237641": {
+   "location": "Boston, Massachusetts, USA; Denver, Colorado, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter II, Technical Solutions"
+  },
+  "greenhouse-datadog:8238132": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Revenue Accounting"
+  },
+  "greenhouse-datadog:8238444": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Compensation Specialist, Executive"
+  },
+  "greenhouse-datadog:8238455": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - AI Accounts"
+  },
+  "greenhouse-datadog:8238457": {
+   "location": "Illinois, USA, Remote; Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Majors (Central)"
+  },
+  "greenhouse-datadog:8238495": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Compensation Program Manager"
+  },
+  "greenhouse-datadog:8238714": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Business Recruiting"
+  },
+  "greenhouse-datadog:8240769": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Research Manager - Foundation & World Models"
+  },
+  "greenhouse-datadog:8242795": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Event Marketing Manager - Global Sponsorships (NAMER/LATAM)"
+  },
+  "greenhouse-datadog:8243071": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Manager (Key Accounts) - DACH"
+  },
+  "greenhouse-datadog:8243549": {
+   "location": "Mexico City, Mexico",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive (Mexico)"
+  },
+  "greenhouse-datadog:8243668": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Security Sales Specialist"
+  },
+  "greenhouse-datadog:8243782": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "VP, Investor Relations"
+  },
+  "greenhouse-datadog:8245889": {
+   "location": "Tel Aviv, Israel",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive - Israel"
+  },
+  "greenhouse-datadog:8246307": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Content Optimization Specialist"
+  },
+  "greenhouse-datadog:8247250": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "GTM Strategy & Operations Senior Associate"
+  },
+  "greenhouse-datadog:8247329": {
+   "location": "Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiting Coordinator (12-Month Fixed Term Contract)"
+  },
+  "greenhouse-datadog:8247346": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiting Coordinator"
+  },
+  "greenhouse-datadog:8247435": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Contracts Manager"
+  },
+  "greenhouse-datadog:8247518": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Malaysia Market)"
+  },
+  "greenhouse-datadog:8247540": {
+   "location": "Mumbai, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive"
+  },
+  "greenhouse-datadog:8247686": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Technology Partner Engineer"
+  },
+  "greenhouse-datadog:8248968": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer - Autonomous Ops & Maintenance (ATOM)"
+  },
+  "greenhouse-datadog:8250109": {
+   "location": "Denver, Colorado, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Customer Success (San Francisco or Denver)"
+  },
+  "greenhouse-datadog:8255788": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive (Philippines Market)"
+  },
+  "greenhouse-datadog:8256245": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Security Sales Specialist"
+  },
+  "greenhouse-datadog:8257217": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Technology Partner Manager"
+  },
+  "greenhouse-datadog:8258855": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Engineer"
+  },
+  "greenhouse-datadog:8259180": {
+   "location": "Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Product Solutions Architect - FinOps"
+  },
+  "greenhouse-datadog:8259839": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Anomaly Detection"
+  },
+  "greenhouse-datadog:8260933": {
+   "location": "Madrid, Spain; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Language Platform"
+  },
+  "greenhouse-datadog:8261223": {
+   "location": "Lisbon, Portugal",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Language Platform"
+  },
+  "greenhouse-datadog:8261861": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Engineering - Datadog Agent SDLC"
+  },
+  "greenhouse-datadog:8261934": {
+   "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Research Scientist - Post-Training for Observability Native Models"
+  },
+  "greenhouse-datadog:8261937": {
+   "location": "New York, New York, USA; Pittsburgh, Pennsylvania, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Research Scientist - Foundation & World Models "
+  },
+  "greenhouse-datadog:8262004": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Design Manager - AI Monitoring & Management"
+  },
+  "greenhouse-datadog:8263113": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Compensation Specialist"
+  },
+  "greenhouse-datadog:8263146": {
+   "location": "Denver, Colorado, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Incident and Escalations Manager 3 - US-West"
+  },
+  "greenhouse-datadog:8263229": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Recruiting Operations"
+  },
+  "greenhouse-datadog:8263526": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Incident and Escalations Manager"
+  },
+  "greenhouse-datadog:8267437": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "FP&A Analyst, Cloud Finance"
+  },
+  "greenhouse-datadog:8267546": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Manager - Agent Observability"
+  },
+  "greenhouse-datadog:8267561": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Network Engineer, Office Technology"
+  },
+  "greenhouse-datadog:8273655": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Deal Desk Analyst - Dublin"
+  },
+  "greenhouse-datadog:8279173": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Research Manager - Post-Training for Observability Native Models"
+  },
+  "greenhouse-datadog:8279650": {
+   "location": "Madrid, Spain; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Product Design - Security"
+  },
+  "greenhouse-datadog:8279776": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Enablement Program Associate - Technical Solutions Enablement"
+  },
+  "greenhouse-datadog:8281102": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Product Design - Security"
+  },
+  "greenhouse-datadog:8281450": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Payroll Specialist"
+  },
+  "greenhouse-datadog:8282140": {
+   "location": "California, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager II, Developer Advocacy"
+  },
+  "greenhouse-datadog:8282212": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Enterprise Customer Success Manager - Boston/New York"
+  },
+  "greenhouse-datadog:8282537": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Learning Technology Specialist"
+  },
+  "greenhouse-datadog:8282552": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Product Operations Manager"
+  },
+  "greenhouse-datadog:8284995": {
+   "location": "New York, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Manager, Sales Engineering - Key Accounts (East)"
+  },
+  "greenhouse-datadog:8284998": {
+   "location": "California, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Regional Manager, Sales Engineering - AI Accounts"
+  },
+  "greenhouse-datadog:8285486": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative - Summer 2027 Graduates (Denver)"
+  },
+  "greenhouse-datadog:8285495": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Global Entity Management"
+  },
+  "greenhouse-datadog:8287316": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative - Summer 2027 Graduates (Boston)"
+  },
+  "greenhouse-datadog:8289964": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Key Accounts"
+  },
+  "greenhouse-datadog:8300636": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Field Enablement Manager"
+  },
+  "greenhouse-datadog:8301039": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Deal Desk Analyst"
+  },
+  "greenhouse-datadog:8301102": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Associate Customer Success Manager - Boston"
+  },
+  "greenhouse-datadog:8303221": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Enterprise Sales"
+  },
+  "greenhouse-datadog:8303404": {
+   "location": "Sao Paulo, Brazil",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive (Brazil)"
+  },
+  "greenhouse-datadog:8305959": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Mid-Market Sales (South EMEA)"
+  },
+  "greenhouse-datadog:8306557": {
+   "location": "Boston, Massachusetts, USA; New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Business Recruiting - GTM"
+  },
+  "greenhouse-datadog:8312438": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "FP&A Analyst GTM"
+  },
+  "greenhouse-datadog:8314006": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Group Product Manager - Code Security"
+  },
+  "greenhouse-datadog:8314112": {
+   "location": "District of Columbia, USA, Remote; Georgia, USA, Remote; North Carolina, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Enterprise Sales (SLED)"
+  },
+  "greenhouse-datadog:8314268": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Strategic Sourcing Analyst"
+  },
+  "greenhouse-datadog:8315971": {
+   "location": "Mexico City, Mexico",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - Mexico City"
+  },
+  "greenhouse-datadog:8318034": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - San Francisco"
+  },
+  "greenhouse-datadog:8323909": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Engineer"
+  },
+  "greenhouse-datadog:8324702": {
+   "location": "District of Columbia, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Field Marketing Manager - Public Sector, Federal & Defense"
+  },
+  "greenhouse-datadog:8326311": {
+   "location": "Bangalore, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer"
+  },
+  "greenhouse-datadog:8328266": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Immigration and Mobility Program Lead"
+  },
+  "greenhouse-datadog:8329276": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Recruiter II"
+  },
+  "greenhouse-datadog:8329282": {
+   "location": "Sydney, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sourcer II"
+  },
+  "greenhouse-datadog:8330344": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Customer Success Manager (Key Accounts)"
+  },
+  "greenhouse-datadog:8331059": {
+   "location": "Dublin, Ireland; London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Executive Recruiter"
+  },
+  "greenhouse-datadog:8334237": {
+   "location": "Riyadh, Saudi Arabia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive"
+  },
+  "greenhouse-datadog:8334261": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive - Nordics"
+  },
+  "greenhouse-datadog:8334294": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Account Executive (France)"
+  },
+  "greenhouse-datadog:8334640": {
+   "location": "Melbourne, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer"
+  },
+  "greenhouse-datadog:8335047": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Product Manager, Chat, Video, and Collaboration Integrations"
+  },
+  "greenhouse-datadog:8335262": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Delivery Manager, Web"
+  },
+  "greenhouse-datadog:8335703": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Vice President, People Business Partner"
+  },
+  "greenhouse-datadog:8336601": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Product Design"
+  },
+  "greenhouse-datadog:8336757": {
+   "location": "Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Commercial Account Executive (UKI)"
+  },
+  "greenhouse-datadog:8337954": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Product Manager, Metering and Attribution"
+  },
+  "greenhouse-datadog:8345039": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Sales Development"
+  },
+  "greenhouse-datadog:8345094": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Sales Development"
+  },
+  "greenhouse-datadog:8346056": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, People Business Partner"
+  },
+  "greenhouse-datadog:8346246": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Video Script Writer"
+  },
+  "greenhouse-datadog:8349721": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Demand Generation Marketing Manager – Integrated Campaigns"
+  },
+  "greenhouse-datadog:8350101": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Video Editor"
+  },
+  "greenhouse-datadog:8350419": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Zero Trust Networking"
+  },
+  "greenhouse-datadog:8350824": {
+   "location": "Denver, Colorado, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 3 - Denver"
+  },
+  "greenhouse-datadog:8351509": {
+   "location": "Seoul, South Korea; Sydney, Australia; Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Escalations Engineer 2 (Web Platform)"
+  },
+  "greenhouse-datadog:8352757": {
+   "location": "Dublin, Ireland; London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - Dublin/London"
+  },
+  "greenhouse-datadog:8354556": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive (Singapore & Philippines Market)"
+  },
+  "greenhouse-datadog:8356637": {
+   "location": "Colombia, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Strategic Account Executive "
+  },
+  "greenhouse-datadog:8357178": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 2 - New York"
+  },
+  "greenhouse-datadog:8359339": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Engineering - Graphing and Visualization"
+  },
+  "greenhouse-datadog:8359575": {
+   "location": "Dublin, Ireland; London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Technical Account Manager 3 - Dublin/London"
+  },
+  "greenhouse-datadog:8360403": {
+   "location": "Dublin, Ireland; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Talent Engagement Marketing Manager"
+  },
+  "greenhouse-datadog:8364908": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior AI Research Engineer - LLM Training & Inference Infrastructure"
+  },
+  "greenhouse-datadog:8365206": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior AI Research Engineer - GPU Systems & Kernels"
+  },
+  "greenhouse-datadog:8366583": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Counsel, Enterprise"
+  },
+  "greenhouse-datadog:8368886": {
+   "location": "Colombia, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Enterprise Sales"
+  },
+  "greenhouse-datadog:8377133": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Public Sector"
+  },
+  "greenhouse-datadog:8377430": {
+   "location": "Tokyo, Japan",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Sales Engineer - Public Sector"
+  },
+  "greenhouse-datadog:8378413": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Commercial Account Executive (DACH)"
+  },
+  "greenhouse-datadog:8378768": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager I, Engineering - Observability Pipelines"
+  },
+  "greenhouse-datadog:8380309": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager 2, Forward Deployed Engineering - Implementation Services"
+  },
+  "greenhouse-datadog:8383509": {
+   "location": "Chicago, Illinois, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Mid-market Sales Engineering"
+  },
+  "greenhouse-datadog:8383542": {
+   "location": "Dubai, United Arab Emirates",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Sales Engineer (Arabic Speaking) - Dubai "
+  },
+  "greenhouse-datadog:8384194": {
+   "location": "Atlanta, Georgia, USA; Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "National Partner Manager"
+  },
+  "greenhouse-datadog:8385200": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Research Scientist - Post-Training for Observability Native Models"
+  },
+  "greenhouse-datadog:8385205": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Staff Research Scientist - Foundation & World Models"
+  },
+  "greenhouse-datadog:8385561": {
+   "location": "Chicago, Illinois, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid-Market Sales Engineer"
+  },
+  "greenhouse-datadog:8386199": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Spanish Speaking"
+  },
+  "greenhouse-datadog:8386590": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sales Development Representative - Summer 2027 Graduates - LATAM Portuguese Speaking"
+  },
+  "greenhouse-datadog:8393631": {
+   "location": "Dublin, Ireland; Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Director, Technical Support Engineering, Premier - EMEA"
+  },
+  "greenhouse-datadog:8394802": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Mid Market Account Executive"
+  },
+  "greenhouse-datadog:8398016": {
+   "location": "Melbourne, Australia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Commercial Counsel"
+  },
+  "greenhouse-datadog:8398414": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Sourcer II, Business Recruiting"
+  },
+  "greenhouse-datadog:8398963": {
+   "location": "Amsterdam, The Netherlands; Dublin, Ireland",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Sales Engineer (Italian Speaking)"
+  },
+  "greenhouse-datadog:8400585": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Art Director - Brand"
+  },
+  "greenhouse-datadog:8400860": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager, Corporate Security"
+  },
+  "greenhouse-datadog:8402937": {
+   "location": "Texas, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "National Partner Manager"
+  },
+  "greenhouse-datadog:8403219": {
+   "location": "Boston, Massachusetts, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Manager,  Commercial Sales Engineering"
+  },
+  "greenhouse-datadog:8404061": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Automation Engineer"
+  },
+  "greenhouse-datadog:8405975": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Group Product Management, Cloud Security and Shared Capabilities"
+  },
+  "greenhouse-datadog:8411119": {
+   "location": "Riyadh, Saudi Arabia",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Commercial Account Executive (Saudi Arabia)"
+  },
+  "greenhouse-datadog:8414413": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Platform Product Manager, FinOps"
+  },
+  "greenhouse-datadog:8414502": {
+   "location": "San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Vice President, Technical Solutions Operations"
+  },
+  "greenhouse-datadog:8416965": {
+   "location": "New York, New York, USA; San Francisco, California, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Director, Growth Marketing"
+  },
+  "greenhouse-datadog:8417250": {
+   "location": "New York, New York, USA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Certification Program Lead"
+  },
+  "greenhouse-datadog:8417469": {
+   "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Certification Program Lead"
+  },
+  "greenhouse-datadog:8418089": {
+   "location": "California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:36Z",
+    "file": "raw/2026-11-25/greenhouse-datadog.20261125T184034-139103.a1.json",
+    "sha256": "bc34356f804f7ea3523d4aa11d83dceaf8cbe78b9f2827932f7c38d866a4e895"
+   },
+   "status": "listed",
+   "title": "Senior Developer Advocate, OpenTelemetry"
+  },
+  "greenhouse-fastly:7733190": {
+   "location": "Denver, CO; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Technical Solutions Engineer, Streaming Media "
+  },
+  "greenhouse-fastly:7858609": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Engineer - Network Management Platform"
+  },
+  "greenhouse-fastly:7901940": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Engineering - Platform Security"
+  },
+  "greenhouse-fastly:7992339": {
+   "location": "Pune, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Sales Support Analyst (Tier 1)- AMERICAS"
+  },
+  "greenhouse-fastly:8045052": {
+   "location": "United Kingdom (Remote)",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior SRE - Networks"
+  },
+  "greenhouse-fastly:8079946": {
+   "location": "New York City, NY",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Technical Product Manager, Runtimes"
+  },
+  "greenhouse-fastly:8089199": {
+   "location": "New York City, NY",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Enterprise Account Executive (NYC)"
+  },
+  "greenhouse-fastly:8103116": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Partner Marketing Manager - EMEA"
+  },
+  "greenhouse-fastly:8105433": {
+   "location": "New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Assistant General Counsel, Commercial"
+  },
+  "greenhouse-fastly:8153142": {
+   "location": "Denver, CO; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Backend Software Engineer (APIs)"
+  },
+  "greenhouse-fastly:8160641": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Counsel, Product"
+  },
+  "greenhouse-fastly:8180885": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Contracts Manager"
+  },
+  "greenhouse-fastly:8184616": {
+   "location": "Mumbai, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Strategic Sales Account Manager"
+  },
+  "greenhouse-fastly:8188597": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Operations Analyst"
+  },
+  "greenhouse-fastly:8220907": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Technical Product Manager, API Traffic and Enforcement"
+  },
+  "greenhouse-fastly:8226276": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Engineer - Cloud and Container Services"
+  },
+  "greenhouse-fastly:8237482": {
+   "location": "Denver, CO",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Account Executive Enterprise"
+  },
+  "greenhouse-fastly:8237486": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Product Manager, Compliance"
+  },
+  "greenhouse-fastly:8237553": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Product Manager, Storage & Edge Data"
+  },
+  "greenhouse-fastly:8239218": {
+   "location": "Paris, France",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Partner Development Lead - France"
+  },
+  "greenhouse-fastly:8249816": {
+   "location": "New York City, NY; San Francisco, CA; San Jose, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Legal Operations Manager"
+  },
+  "greenhouse-fastly:8249951": {
+   "location": "Denver, CO; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Software Engineer, Compute Platform"
+  },
+  "greenhouse-fastly:8257627": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Security Engineer - Detection Engineering"
+  },
+  "greenhouse-fastly:8260015": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer, Platform Security"
+  },
+  "greenhouse-fastly:8261429": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Software Engineer - Linux Kernel"
+  },
+  "greenhouse-fastly:8263424": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "People Systems Architect"
+  },
+  "greenhouse-fastly:8278933": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Brand Marketing Manager"
+  },
+  "greenhouse-fastly:8280745": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Enterprise Customer Success Manager - UK"
+  },
+  "greenhouse-fastly:8282340": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior SaaS Operations Engineer"
+  },
+  "greenhouse-fastly:8284458": {
+   "location": "Australia (Remote)",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Threat Detection Analyst (Japanese Speaking desirable)"
+  },
+  "greenhouse-fastly:8284505": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Threat Detection Analyst (Japanese Speaking desirable)"
+  },
+  "greenhouse-fastly:8289709": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Account Executive - Brazil"
+  },
+  "greenhouse-fastly:8300769": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Engineering Manager, Edge Delivery"
+  },
+  "greenhouse-fastly:8301586": {
+   "location": "Denver, CO; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Global AV Events and Production Engineer"
+  },
+  "greenhouse-fastly:8304308": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Director, PR & Communications"
+  },
+  "greenhouse-fastly:8334023": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Software Engineer, Edge Security"
+  },
+  "greenhouse-fastly:8337296": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Corporate FP&A Manager"
+  },
+  "greenhouse-fastly:8337806": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Technical Product Marketing Manager, Performance"
+  },
+  "greenhouse-fastly:8347932": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Director of Partnerships - Brazil"
+  },
+  "greenhouse-fastly:8349719": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Director, Order-to-Cash Operations"
+  },
+  "greenhouse-fastly:8351092": {
+   "location": "Denver, CO",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Account Executive - M&E"
+  },
+  "greenhouse-fastly:8364688": {
+   "location": "Singapore, Singapore",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "People Operations Analyst (6 months contract)"
+  },
+  "greenhouse-fastly:8370658": {
+   "location": "Bangalore, India; India (Remote); Mumbai, India; Pune, India",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Channel Account Manager"
+  },
+  "greenhouse-fastly:8371972": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Manager, Accounting"
+  },
+  "greenhouse-fastly:8373849": {
+   "location": "Denver, CO; New York City, NY; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Technical Marketing Engineer"
+  },
+  "greenhouse-fastly:8397718": {
+   "location": "London, United Kingdom",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Staff Talent Acquisition Partner, EMEA"
+  },
+  "greenhouse-fastly:8399827": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Manager - Pricing & Packaging"
+  },
+  "greenhouse-fastly:8399830": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "FP&A Manager - GTM"
+  },
+  "greenhouse-fastly:8404656": {
+   "location": "San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Senior Executive Assistant to the CLAO"
+  },
+  "greenhouse-fastly:8407013": {
+   "location": "Denver, CO; San Francisco, CA",
+   "source": {
+    "fetched_at": "2026-11-25T23:40:35Z",
+    "file": "raw/2026-11-25/greenhouse-fastly.20261125T184034-139103.a1.json",
+    "sha256": "58719b0841fcdafa53f269d7dd4c5d962e271511384504699cf24e28ca5e7544"
+   },
+   "status": "listed",
+   "title": "Tech Compliance Lead (FedRAMP)"
+  }
+ },
+ "version": 1
+}

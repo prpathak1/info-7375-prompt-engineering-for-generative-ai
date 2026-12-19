@@ -1,0 +1,13 @@
+{
+ "fingerprint": "b2d21980654f013ec0c8c7e75875a398aef8a58202747dddd62221ed4f563085",
+ "decision": "approve",
+ "approver": "SEEDED-demo",
+ "approved_at": "2026-12-19T15:14:06.068925-05:00",
+ "statement": "SEEDED demo approval, not a human",
+ "label": "SEEDED",
+ "resolutions": {
+  "P6": "SEEDED: no human resolution (demo approver)"
+ },
+ "seq": 1,
+ "prev_sha256": null
+}

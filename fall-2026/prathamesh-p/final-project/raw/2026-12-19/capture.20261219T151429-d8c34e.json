@@ -1,0 +1,64 @@
+{
+ "run_id": "20261219T151429-d8c34e",
+ "label": "REAL",
+ "captured_at": "2026-12-19T15:14:29.518562-05:00",
+ "requests_sent": 6,
+ "budget": 6,
+ "requests": [
+  {
+   "key": "ashby-openai",
+   "url": "https://api.ashbyhq.com/posting-api/job-board/openai",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/ashby-openai.20261219T151429-d8c34e.json",
+   "sha256": "e187ca582867cd42a2f00a21bfd647c0240f5ceff5b15dccb87903ba03a386a3",
+   "fetched_at": "2026-12-19T15:14:29.778146-05:00",
+   "error": null
+  },
+  {
+   "key": "greenhouse-cloudflare-7446310",
+   "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/7446310",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/greenhouse-cloudflare-7446310.20261219T151429-d8c34e.json",
+   "sha256": "5b1a483bef921895401c2c5fad0fd1689a281b4e487cff511b68edbc51e91b4e",
+   "fetched_at": "2026-12-19T15:14:30.248245-05:00",
+   "error": null
+  },
+  {
+   "key": "greenhouse-cloudflare-8081027",
+   "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8081027",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/greenhouse-cloudflare-8081027.20261219T151429-d8c34e.json",
+   "sha256": "4ba6caa15bf98cf14a08a3b02ac5fb6ff859d38bb4f03d90db779cd58c960b38",
+   "fetched_at": "2026-12-19T15:14:30.369798-05:00",
+   "error": null
+  },
+  {
+   "key": "greenhouse-cloudflare-8088751",
+   "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8088751",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/greenhouse-cloudflare-8088751.20261219T151429-d8c34e.json",
+   "sha256": "8bb2335db9861cce02068f95e0aaa8407d1a2df48bc8da086cb7a063ed0aaa5f",
+   "fetched_at": "2026-12-19T15:14:30.476132-05:00",
+   "error": null
+  },
+  {
+   "key": "greenhouse-cloudflare-8159206",
+   "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8159206",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/greenhouse-cloudflare-8159206.20261219T151429-d8c34e.json",
+   "sha256": "bf11216f9d6272426d60cd43c3d8a4f84e2b33de274ecb7b6b5bcf4214387b86",
+   "fetched_at": "2026-12-19T15:14:30.577320-05:00",
+   "error": null
+  },
+  {
+   "key": "greenhouse-cloudflare-8311376",
+   "url": "https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs/8311376",
+   "http_status": 200,
+   "raw_file": "raw/2026-12-19/greenhouse-cloudflare-8311376.20261219T151429-d8c34e.json",
+   "sha256": "4ef86019381b8e0010e3b76960d061a4579b5cfba641741c5a289804a720682b",
+   "fetched_at": "2026-12-19T15:14:30.677880-05:00",
+   "error": null
+  }
+ ],
+ "complete": true
+}

@@ -1,0 +1,5 @@
+{"run_id": "20261219T145730-8398da", "step": "pause_check", "at": "2026-12-19T14:57:30.406761-05:00", "decision": "continue", "pause_file": false}
+{"run_id": "20261219T145730-8398da", "step": "fetch", "at": "2026-12-19T14:57:30.407898-05:00", "decision": "replay", "manifest": "raw/2026-12-13/capture.20261213T142716-3c2130.json"}
+{"run_id": "20261219T145730-8398da", "step": "filter", "at": "2026-12-19T14:57:33.296233-05:00", "evaluated": 8, "skipped": 5, "escalated": 1, "passed": 2, "verdicts": {"P1": "pass", "P2": "pass", "P6": "escalate", "P3": "skip", "P4": "skip", "P5": "skip", "P7": "skip", "P8": "skip"}}
+{"run_id": "20261219T145730-8398da", "step": "propose", "at": "2026-12-19T14:57:33.300686-05:00", "decision": "write_proposal", "fingerprint": "89d342fb39be42753879024fc60a5c0d5bc2ff55e8a6a310172f07f6c3824836", "shown": ["P1", "P2", "P6"], "expires_at": "2026-12-14T14:27:16.090699-05:00"}
+{"run_id": "20261219T145730-8398da", "step": "stop", "at": "2026-12-19T14:57:33.301159-05:00", "status": "awaiting_human", "exit": 0, "proposal": "proposals/89d342fb39be42753879024fc60a5c0d5bc2ff55e8a6a310172f07f6c3824836.json", "error": null}

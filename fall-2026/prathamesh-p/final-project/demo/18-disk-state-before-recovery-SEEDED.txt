@@ -1,0 +1,33 @@
+Sat Dec 19 15:06:45 EST 2026
+== ls seeded/final-demo/20261219T150440/ledger/approvals
+drwxr-xr-x 1 Prathamesh P 197609   0 Dec 19 15:04 .
+drwxr-xr-x 1 Prathamesh P 197609   0 Dec 19 15:04 ..
+-rw-r--r-- 1 Prathamesh P 197609 370 Dec 19 15:04 018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632.001.approve.json
+== seeded/final-demo/20261219T150440/ledger/runs/decisions.jsonl
+{"fingerprint": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632", "seq": 1, "decision": "approve", "approver": "SEEDED-demo", "record_file": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632.001.approve.json", "record_sha256": "7881cbc7e49759bc63d74e2cbe7e06c65dbe651753701fb8bf3b970586bef99a", "recorded_at": "2026-12-19T15:04:41.718451-05:00"}
+{"fingerprint": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632", "seq": 2, "decision": "refuse", "approver": "SEEDED-demo", "record_file": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632.002.refuse.json", "record_sha256": "30d968c4014e16e3e81b97c71440f8d7287e0d5bf66f6731af11db52b0c49d96", "recorded_at": "2026-12-19T15:04:42.718451-05:00"}
+== ls seeded/final-demo/20261219T150440/ledger/runs
+decisions.jsonl
+== ls seeded/final-demo/20261219T150440/ledger/out (exists?)
+ls: cannot access 'seeded/final-demo/20261219T150440/ledger/out': No such file or directory
+== record 001
+{
+ "fingerprint": "018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632",
+ "decision": "approve",
+ "approver": "SEEDED-demo",
+ "approved_at": "2026-12-19T15:04:41.718451-05:00",
+ "statement": "SEEDED demo approval, not a human",
+ "label": "SEEDED",
+ "resolutions": {
+  "P6": "SEEDED: no human resolution (demo approver)"
+ },
+ "seq": 1,
+ "prev_sha256": null
+}
+== python -I agent.py check --fingerprint (SEEDED root)
+(True, 'all 9 truths hold')
+== python -I verify_ledger.py --root seeded/final-demo/20261219T150440/ledger
+[verify_ledger] root=ledger records_on_disk=1 anchor_lines=2
+  018c377d80f3...  anchored=2 on_disk=1
+  MISSING 018c377d80f32054e15e20b6e1f6c9ecb6fccd4fb18f46d91644870e215d9632.002.refuse.json: anchored (refuse by SEEDED-demo at 2026-12-19T15:04:42.718451-05:00) but not in approvals/
+[verify_ledger] FAIL

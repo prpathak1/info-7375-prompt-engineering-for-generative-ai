@@ -1,0 +1,603 @@
+{
+ "_comment": "Final Project claims (2026-12-19). Every live claim names one of four evidence types (brief, packet 7). Model output: none yet; the agent calls no model, and the claude -p review has not run.",
+ "claims": [
+  {
+   "id": "K1",
+   "type": "code_inspection",
+   "claim": "The gate fingerprint binds the code it runs: gate.py, eval_gate.py, capture.py, agent.py and the persona (fix 1)",
+   "where": "FINAL-GATE D-8; AUDIT-NOTE",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "gate.py",
+     "text": "CODE_FILES = (\"gate.py\", \"eval_gate.py\", \"capture.py\", \"agent.py\", \"fixtures/resume.fictional.json\")"
+    }
+   ]
+  },
+  {
+   "id": "K2",
+   "type": "code_inspection",
+   "claim": "The loop has fixed terminal states and a hard step ceiling; no model call can end it",
+   "where": "README; ARTIFACT",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "agent.py",
+     "text": "TERMINAL = {\"awaiting_human\": 0"
+    },
+    {
+     "kind": "contains",
+     "file": "agent.py",
+     "text": "MAX_STEPS = 10"
+    },
+    {
+     "kind": "contains",
+     "file": "agent.py",
+     "text": "there is no model call in this file"
+    }
+   ]
+  },
+  {
+   "id": "K3",
+   "type": "code_inspection",
+   "claim": "Fetching is GET-only to two allow-listed HTTPS hosts, checked before sending",
+   "where": "ACTION-SURFACE-MAP; DATA-BOUNDARY",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "capture.py",
+     "text": "HOSTS = {\"api.ashbyhq.com\", \"boards-api.greenhouse.io\"}"
+    },
+    {
+     "kind": "contains",
+     "file": "agent.py",
+     "text": "the whole plan is checked before the first byte is sent"
+    }
+   ]
+  },
+  {
+   "id": "K4",
+   "type": "code_inspection",
+   "claim": "A refusal is final and the gate compares its own decision log with approvals/ (fixes 3 and E4)",
+   "where": "GATES; FAILURE",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "gate.py",
+     "text": "a refusal is final"
+    },
+    {
+     "kind": "contains",
+     "file": "gate.py",
+     "text": "GATE_LOG = \"out/decisions.jsonl\""
+    }
+   ]
+  },
+  {
+   "id": "K5",
+   "type": "code_inspection",
+   "claim": "Release takes an exclusive lock before the check (review F10)",
+   "where": "GATES",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "gate.py",
+     "text": "os.O_CREAT | os.O_EXCL"
+    }
+   ]
+  },
+  {
+   "id": "F1",
+   "type": "fixture_output",
+   "claim": "The inherited JS5 suite passed in the new folder: 306 tests OK",
+   "where": "README; FRICTIONAL F3",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/00-inherited-tests.txt",
+     "text": "Ran 306 tests"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/00-inherited-tests.txt",
+     "text": "\nOK"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "type": "fixture_output",
+   "claim": "The red suite was run before any implementation: 24 tests, 21 failing",
+   "where": "FINAL-GATE; FRICTIONAL F7",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/02-final-red-tests.txt",
+     "text": "Ran 24 tests"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/02-final-red-tests.txt",
+     "text": "FAILED (failures=21)"
+    }
+   ]
+  },
+  {
+   "id": "F3",
+   "type": "fixture_output",
+   "claim": "The full suite after fixes 1-6, F10 and E4: 363 tests OK, no expected failures",
+   "where": "README; FAILURE section 5",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/22-full-suite.txt",
+     "text": "Ran 363 tests"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/22-full-suite.txt",
+     "text": "\nOK"
+    }
+   ]
+  },
+  {
+   "id": "F4",
+   "type": "fixture_output",
+   "claim": "The dev evaluation set X1-X16 still matches 20/20 after the fixes",
+   "where": "EVIDENCE; AUDIT-NOTE",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/07-dev-evalset.txt",
+     "text": "match=20/20"
+    }
+   ]
+  },
+  {
+   "id": "F5",
+   "type": "fixture_output",
+   "claim": "All 8 deliberate failure cases behaved as expected",
+   "where": "EVIDENCE; README",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/08-dev-eval.txt",
+     "text": "deliberate failure cases: 8/8 behaved as expected"
+    }
+   ]
+  },
+  {
+   "id": "F6",
+   "type": "fixture_output",
+   "claim": "Known costly error on dev: H02 (unsure) is dropped by E-kw, before and after the fixes",
+   "where": "AUDIT-NOTE; TRANSFER-REFLECTION",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/08-dev-eval.txt",
+     "text": "before: reaches me 6/30; fit/unsure dropped (costly) ['H02']"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/08-dev-eval.txt",
+     "text": "after : reaches me 6/30; fit/unsure dropped (costly) ['H02']"
+    }
+   ]
+  },
+  {
+   "id": "F7",
+   "type": "fixture_output",
+   "claim": "The final held-out set was drawn once before any fix: 30 of 299 unexposed postings",
+   "where": "EVIDENCE; FRICTIONAL F5",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/01-holdout-final-draw.txt",
+     "text": "eligible=299 A=28 B=271 drew 30"
+    },
+    {
+     "kind": "json",
+     "file": "holdout/HOLDOUT-FINAL.json",
+     "path": [
+      "seed"
+     ],
+     "op": "eq",
+     "value": 20261219
+    }
+   ]
+  },
+  {
+   "id": "F8",
+   "type": "fixture_output",
+   "claim": "SEEDED controlled failure before the fix: the gate said releasable after the newest refusal was deleted; verify_ledger failed",
+   "where": "FAILURE section 3",
+   "evidence": [
+    {
+     "kind": "json",
+     "file": "seeded/final-demo/20261219T150440/TRIGGER-RESULTS.SEEDED.json",
+     "path": [
+      "observed",
+      "gate_releasable"
+     ],
+     "op": "eq",
+     "value": true
+    },
+    {
+     "kind": "json",
+     "file": "seeded/final-demo/20261219T150440/TRIGGER-RESULTS.SEEDED.json",
+     "path": [
+      "observed",
+      "verify_ledger_ok"
+     ],
+     "op": "eq",
+     "value": false
+    }
+   ]
+  },
+  {
+   "id": "F9",
+   "type": "fixture_output",
+   "claim": "SEEDED trigger after fix E4: the gate itself refuses, naming its log; verify_ledger still fails",
+   "where": "FAILURE section 5",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/23-trigger-after-fix-SEEDED.txt",
+     "text": "missing seq [2]"
+    },
+    {
+     "kind": "json",
+     "file": "seeded/final-demo/20261219T151405/TRIGGER-RESULTS.SEEDED.json",
+     "path": [
+      "observed",
+      "verify_ledger_ok"
+     ],
+     "op": "eq",
+     "value": false
+    }
+   ]
+  },
+  {
+   "id": "F10",
+   "type": "fixture_output",
+   "claim": "After the reviewed recovery the SEEDED gate refuses again and verify_ledger passes with a RECOVERED note",
+   "where": "FAILURE section 4",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/19-after-recovery-SEEDED.txt",
+     "text": "a refusal is final"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/19-after-recovery-SEEDED.txt",
+     "text": "[verify_ledger] PASS"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/19-after-recovery-SEEDED.txt",
+     "text": "NOTE RECOVERED"
+    }
+   ]
+  },
+  {
+   "id": "F11",
+   "type": "fixture_output",
+   "claim": "Offline replay of the stored 2026-12-13 capture reproduces the JS5 REAL result (5 skipped, P1/P2 pass, P6 escalate)",
+   "where": "ARTIFACT",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/10-agent-replay.txt",
+     "text": "evaluated=8 skipped=5 escalated=1 passed=2"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/10-agent-replay.txt",
+     "text": "awaiting_human (exit 0)"
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "type": "fixture_output",
+   "claim": "REAL live run 2026-12-19 15:14:29 (program output on live data, not a fixture): 6 of 6 GETs, stopped at the human gate",
+   "where": "README; ARTIFACT",
+   "evidence": [
+    {
+     "kind": "json",
+     "file": "raw/2026-12-19/capture.20261219T151429-d8c34e.json",
+     "path": [
+      "requests_sent"
+     ],
+     "op": "eq",
+     "value": 6
+    },
+    {
+     "kind": "contains",
+     "file": "demo/24-agent-live-REAL.txt",
+     "text": "awaiting_human (exit 0)"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/24-agent-live-REAL.txt",
+     "text": "evaluated=8 skipped=5 escalated=1 passed=2"
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "type": "fixture_output",
+   "claim": "Nothing was released on the REAL proposal",
+   "where": "ARTIFACT; GATES",
+   "evidence": [
+    {
+     "kind": "absent",
+     "file": "out/RELEASED-SHORTLIST.md"
+    },
+    {
+     "kind": "absent",
+     "file": "out/releases.jsonl"
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "type": "fixture_output",
+   "claim": "No email address appears in the top-level documents",
+   "where": "DATA-BOUNDARY",
+   "evidence": [
+    {
+     "kind": "emails_subset",
+     "glob": "*.md",
+     "allowed": []
+    }
+   ]
+  },
+  {
+   "id": "H1",
+   "type": "human_observation",
+   "claim": "Prathamesh approved FINAL-GATE D-1 to D-18 (D-4 = no model in the loop) at 14:51:26",
+   "where": "GATES",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "FINAL-GATE.md",
+     "text": "APPROVED by Prathamesh, 2026-12-19 14:51:26 EST"
+    }
+   ]
+  },
+  {
+   "id": "H2",
+   "type": "human_observation",
+   "claim": "Prathamesh's premortem was recorded before agent.py, any fix or verify_ledger.py existed",
+   "where": "FAILURE section 1",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "FAILURE.md",
+     "text": "recorded 2026-12-19 14:51:26 EST, BEFORE agent.py or any fix was built"
+    }
+   ]
+  },
+  {
+   "id": "H3",
+   "type": "human_observation",
+   "claim": "Prathamesh ran the reviewed recovery of the SEEDED ledger personally",
+   "where": "FAILURE section 4",
+   "evidence": [
+    {
+     "kind": "jsonl_any",
+     "file": "seeded/final-demo/20261219T150440/ledger/runs/ledger-recoveries.jsonl",
+     "field": "reviewer",
+     "value": "Prathamesh"
+    }
+   ]
+  },
+  {
+   "id": "H4",
+   "type": "human_observation",
+   "claim": "Prathamesh's decision on the REAL proposal was to escalate P6's export-control question to the DSO",
+   "where": "GATES; ARTIFACT",
+   "evidence": [
+    {
+     "kind": "json",
+     "file": "approvals/0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json",
+     "path": [
+      "decision"
+     ],
+     "op": "eq",
+     "value": "escalate"
+    },
+    {
+     "kind": "json",
+     "file": "approvals/0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json",
+     "path": [
+      "approver"
+     ],
+     "op": "eq",
+     "value": "Prathamesh"
+    },
+    {
+     "kind": "jsonl_any",
+     "file": "runs/decisions.jsonl",
+     "field": "decision",
+     "value": "escalate"
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "type": "fixture_output",
+   "claim": "All 10 review findings were reproduced read-only; finding 5 made 'will not sponsor' pass where JS5 skipped",
+   "where": "AUDIT-NOTE section 2",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/31-findings-reproduced.txt",
+     "text": "final=pass     js5=skip     <- Cloudflare will not sponsor work visas for this role."
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "type": "fixture_output",
+   "claim": "Held-out F01-F30 scored once: 29/30 correct drops, 0 cheap errors, 1 costly error (F04)",
+   "where": "README; EVIDENCE; TRANSFER-REFLECTION",
+   "evidence": [
+    {
+     "kind": "json",
+     "file": "out/HOLDOUT-FINAL-SCORE.json",
+     "path": [
+      "counts",
+      "correct drop"
+     ],
+     "op": "eq",
+     "value": 29
+    },
+    {
+     "kind": "json",
+     "file": "out/HOLDOUT-FINAL-SCORE.json",
+     "path": [
+      "counts",
+      "COSTLY ERROR (fit/unsure dropped)"
+     ],
+     "op": "eq",
+     "value": 1
+    },
+    {
+     "kind": "json",
+     "file": "out/HOLDOUT-FINAL-SCORE.json",
+     "path": [
+      "counts",
+      "cheap error (not_fit reaches)"
+     ],
+     "op": "eq",
+     "value": 0
+    },
+    {
+     "kind": "json",
+     "file": "out/HOLDOUT-FINAL-SCORE.json",
+     "path": [
+      "changed_by_fix5"
+     ],
+     "op": "eq",
+     "value": []
+    }
+   ]
+  },
+  {
+   "id": "F17",
+   "type": "fixture_output",
+   "claim": "After the review fixes the full suite passed: 385 tests OK",
+   "where": "README; EVIDENCE",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/39-full-suite.txt",
+     "text": "Ran 385 tests"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/39-full-suite.txt",
+     "text": "\nOK"
+    }
+   ]
+  },
+  {
+   "id": "F18",
+   "type": "fixture_output",
+   "claim": "Finding 5 regression tests: red before the fix, green after",
+   "where": "AUDIT-NOTE; FINAL-GATE amendments",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "demo/33-fix5-tests-red.txt",
+     "text": "FAILED (failures=4)"
+    },
+    {
+     "kind": "contains",
+     "file": "demo/34-fix5-tests-green.txt",
+     "text": "Ran 4 tests"
+    }
+   ]
+  },
+  {
+   "id": "K6",
+   "type": "code_inspection",
+   "claim": "The three restored exclusion phrases are active code, not inside a comment",
+   "where": "FINAL-GATE amendments",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "eval_gate.py",
+     "text": "         r\"not sponsor\", r\"will not sponsor\", r\"unable to sponsor\","
+    }
+   ]
+  },
+  {
+   "id": "M1",
+   "type": "model_output",
+   "claim": "A fresh claude -p reviewer returned 10 findings, the most serious a bypass of fix E4",
+   "where": "AUDIT-NOTE section 2; EVIDENCE C",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "review/REVIEW-claude-20261219T153212.md",
+     "text": "1. **The E4 fix is bypassed by recording a new decision after deleting the newest refusal.**"
+    },
+    {
+     "kind": "contains",
+     "file": "review/REVIEW-claude-20261219T153212.md",
+     "text": "10. **Budgets and D-3/D-6 claims"
+    }
+   ]
+  },
+  {
+   "id": "H5",
+   "type": "human_observation",
+   "claim": "Prathamesh labelled the 30 held-out postings alone: 29 not_fit, 1 unsure",
+   "where": "EVIDENCE D",
+   "evidence": [
+    {
+     "kind": "json",
+     "file": "holdout/LABELS-FINAL.json",
+     "path": [
+      "labelled_by"
+     ],
+     "op": "eq",
+     "value": "Prathamesh"
+    },
+    {
+     "kind": "json",
+     "file": "holdout/LABELS-FINAL.json",
+     "path": [
+      "labels",
+      "fid=F04",
+      "label"
+     ],
+     "op": "eq",
+     "value": "unsure"
+    }
+   ]
+  },
+  {
+   "id": "H6",
+   "type": "human_observation",
+   "claim": "Prathamesh judged all 10 review findings genuine and wrote the Gap Account",
+   "where": "AUDIT-NOTE sections 3 and 5",
+   "evidence": [
+    {
+     "kind": "contains",
+     "file": "AUDIT-NOTE.md",
+     "text": "GENUINE, A REGRESSION introduced in this project"
+    },
+    {
+     "kind": "contains",
+     "file": "AUDIT-NOTE.md",
+     "text": "It is the same model family that wrote the code"
+    }
+   ]
+  }
+ ]
+}

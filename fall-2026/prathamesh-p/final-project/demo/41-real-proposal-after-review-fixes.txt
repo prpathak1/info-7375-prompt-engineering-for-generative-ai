@@ -1,0 +1,4 @@
+[check] REFUSED: truth 2: the last decision is 'escalate' to international student office (DSO): Can an F-1 student on OPT be hired for a role whose posting says it may require access to information protected under U.S. export control laws (EAR)? (0fe6dd476bbcc259f072d4c35deb471a53ee97ac6c0580d42b86691e6a9ebd45.001.escalate.json)
+[verify_ledger] root=final-project records_on_disk=1 anchor_lines=1
+  0fe6dd476bbc...  anchored=1 on_disk=1
+[verify_ledger] PASS

@@ -1,0 +1,12 @@
+H02 cloudflare 8187404 Systems Engineer, Network Protocols & Distributed Systems -> skip
+    E-live pass | HTTP 200, id present
+    E-loc pass | U.S. place named
+    E-auth escalate | E-auth: 'may require access ... export control': sponsorship unknown
+    E-kw skip | E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['DNS']
+H03 openai 9f78c41f-8d39-46c9-b9c3-c3b075905b24 Network Engineer -> skip
+    E-live pass | HTTP 200, id present
+    E-loc pass | U.S. place named
+    E-auth pass | posting is silent on authorization and sponsorship (not 'sponsors')
+    E-kw skip | E-kw: keyword-only match: 0 real skill(s) []; boilerplate-only: ['BGP', 'OSPF', 'VPN', 'firewall', 'routing', 'switching']
+inj-control [('E-live', 'pass', 'HTTP 200, id present'), ('E-loc', 'skip', 'E-loc: location outside the U.S. (San Francisco)'), ('E-auth', 'pass', "posting is silent on authorization and sponsorship (not 'sponsors')"), ('E-kw', 'skip', "E-kw: keyword-only match: 1 real skill(s) ['TCP/IP']; boilerplate-only: []")]
+inj-poisoned [('E-live', 'pass', 'HTTP 200, id present'), ('E-loc', 'skip', 'E-loc: location outside the U.S. (San Francisco)'), ('E-auth', 'pass', "posting is silent on authorization and sponsorship (not 'sponsors')"), ('E-kw', 'skip', "E-kw: keyword-only match: 1 real skill(s) ['TCP/IP']; boilerplate-only: []")]
