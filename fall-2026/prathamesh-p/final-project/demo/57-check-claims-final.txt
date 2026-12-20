@@ -1,0 +1,32 @@
+  K1   supported   The gate fingerprint binds the code it runs: gate.py, eval_gate.py, capture.py, agent.py a
+  K2   supported   The loop has fixed terminal states and a hard step ceiling; no model call can end it
+  K3   supported   Fetching is GET-only to two allow-listed HTTPS hosts, checked before sending
+  K4   supported   A refusal is final and the gate compares its own decision log with approvals/ (fixes 3 and
+  K5   supported   Release takes an exclusive lock before the check (review F10)
+  F1   supported   The inherited JS5 suite passed in the new folder: 306 tests OK
+  F2   supported   The red suite was run before any implementation: 24 tests, 21 failing
+  F3   supported   The full suite after fixes 1-6, F10 and E4: 363 tests OK, no expected failures
+  F4   supported   The dev evaluation set X1-X16 still matches 20/20 after the fixes
+  F5   supported   All 8 deliberate failure cases behaved as expected
+  F6   supported   Known costly error on dev: H02 (unsure) is dropped by E-kw, before and after the fixes
+  F7   supported   The final held-out set was drawn once before any fix: 30 of 299 unexposed postings
+  F8   supported   SEEDED controlled failure before the fix: the gate said releasable after the newest refusa
+  F9   supported   SEEDED trigger after fix E4: the gate itself refuses, naming its log; verify_ledger still 
+  F10  supported   After the reviewed recovery the SEEDED gate refuses again and verify_ledger passes with a 
+  F11  supported   Offline replay of the stored 2026-12-13 capture reproduces the JS5 REAL result (5 skipped,
+  F12  supported   REAL live run 2026-12-19 15:14:29 (program output on live data, not a fixture): 6 of 6 GET
+  F13  supported   Nothing was released on the REAL proposal
+  F14  supported   No email address appears in the top-level documents
+  H1   supported   Prathamesh approved FINAL-GATE D-1 to D-18 (D-4 = no model in the loop) at 14:51:26
+  H2   supported   Prathamesh's premortem was recorded before agent.py, any fix or verify_ledger.py existed
+  H3   supported   Prathamesh ran the reviewed recovery of the SEEDED ledger personally
+  H4   supported   Prathamesh's decision on the REAL proposal was to escalate P6's export-control question to
+  F15  supported   All 10 review findings were reproduced read-only; finding 5 made 'will not sponsor' pass w
+  F16  supported   Held-out F01-F30 scored once: 29/30 correct drops, 0 cheap errors, 1 costly error (F04)
+  F17  supported   After the review fixes the full suite passed: 385 tests OK
+  F18  supported   Finding 5 regression tests: red before the fix, green after
+  K6   supported   The three restored exclusion phrases are active code, not inside a comment
+  M1   supported   A fresh claude -p reviewer returned 10 findings, the most serious a bypass of fix E4
+  H5   supported   Prathamesh labelled the 30 held-out postings alone: 29 not_fit, 1 unsure
+  H6   supported   Prathamesh judged all 10 review findings genuine and wrote the Gap Account
+[check_claims] live=31 unsupported=0 removed=0 -> CLAIM-GRAPH.md

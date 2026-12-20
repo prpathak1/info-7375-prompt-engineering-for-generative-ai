@@ -21,7 +21,7 @@ Reading job boards by hand wastes most of a session on postings that are dead, a
 
 - **The loop ends only in a designed state.** Every run ends in one of seven terminal statuses, within its budgets: 6 requests, 120 s, 10 steps. It never releases on its own. Evidence: [ARTIFACT.md](ARTIFACT.md) and [EVIDENCE.md](EVIDENCE.md).
 - **The gate binds the exact proposal reviewed.** Any later change to a posting, verdict, code or ledger is refused. Evidence: [GATES.md](GATES.md).
-- **The evaluation can say no.** The final held-out set (F01-F30) was drawn before any fix. It is scored once against Prathamesh's own labels, and every miss is reported. *Not yet scored: the labels are pending.*
+- **The evaluation can say no.** The final held-out set (F01-F30) was drawn before any fix. It is scored once against Prathamesh's own labels, and every miss is reported. Scored once on 2026-12-19 at 15:42:33: 29/30 correct drops, 0 cheap errors, 1 costly error (F04). The evaluator skipped all 30, so this sample cannot show that it finds real fits ([out/HOLDOUT-FINAL-SCORE.md](out/HOLDOUT-FINAL-SCORE.md)) (updated 2026-12-20; FRICTIONAL F34).
 - **Not a success measure:** how many postings pass. A run that shows nothing can be the right result.
 
 ## Exclusions (out of scope)

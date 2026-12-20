@@ -2,7 +2,7 @@
 
 > Structure and section 4 by Claude Code, 2026-12-19, between 15:21 and 15:26 EST.
 > - **Prathamesh writes:** sections 1 and 3 (predictions, then verdicts) and section 5 (Gap Account).
-> - **The review in section 2 has NOT run.** It runs only after the predictions are recorded (sheet G).
+> - **Order kept:** the predictions (section 1, 15:31:54) were recorded before the review ran (section 2, 15:32:22-15:35:09).
 >
 > Packet index: [PACKET.md](PACKET.md).
 
@@ -68,7 +68,7 @@ Provenance, as Prathamesh stated it: the predictions were drafted by Claude in a
 - **Already known and raised:** `max_seconds` (part of 10). Finding 6 corrects the stated three-file limit.
 - **Not predicted and not known:** 1, 2, 4, 7, 9, most of 10.
 
-**Packet statements these findings contradict.** They are left as written until Prathamesh's verdicts, and listed so that nobody relies on them:
+**Packet statements these findings contradict.** They were listed here first, then corrected after Prathamesh's verdicts, each with a dated note "Correction 2026-12-19 15:47":
 - GATES.md "Binding": "Change one byte and the gate refuses" (findings 2 and 4B).
 - FAILURE.md section 5's limit statement (finding 6).
 - FAILURE.md section 5: "the same deletion now gets … ledger broken" holds only if nothing is recorded afterwards (finding 1).

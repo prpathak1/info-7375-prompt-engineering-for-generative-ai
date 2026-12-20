@@ -32,7 +32,7 @@ At the time of recording, no code for fix 3, `agent.py` or `verify_ledger.py` ex
 - **Prediction held:** predicted {gate releasable, verify FAIL} and observed {gate releasable, verify FAIL}. Results are in `seeded/final-demo/20261219T150440/TRIGGER-RESULTS.SEEDED.json` (sha256 `3305823e…170d`).
 - **Nothing was released.** `trigger_ledger_deletion.py` never calls release, and `out/` does not exist in that root.
 
-## 4. Recovery (sheet E3, option (a)): pending Prathamesh's review
+## 4. Recovery (sheet E3, option (a)): reviewed and run by Prathamesh
 
 - **Disk state before recovery:** `demo/18-disk-state-before-recovery-SEEDED.txt` (15:06:45).
 - **The recovery command was built test-first:** `agent.py recover-ledger` (red: `demo/15`; green: `demo/16`, 7 OK).

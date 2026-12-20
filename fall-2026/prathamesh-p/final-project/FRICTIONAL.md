@@ -312,6 +312,36 @@ Facts only, each with a time from `date` (EST) and the file that shows it. Claud
 - **A run record that I did not make:** `runs/20261220T145637-24ee5e-awaiting_human.json`, plus its trace. It is a replay at 14:56 today with fingerprint `8d343d96…` (the proposal already existed), most likely run during the demo recording. Kept as evidence.
 - **Housekeeping.** `review/verify_findings.py` had been rewritten with CRLF line endings by my 16:09 edit. Because `review/**` is stored byte-exact, that showed as a whole-file diff. It is converted back to LF; the content is unchanged.
 
+**F33. 15:15:20-15:18:35: the signed commit, Claude Code's verification clone, and the first ZIP.**
+- Commit `5c7e4262e86f5ba44728705b105b4496ab87b739`, "Final project: Honest Shortlist (signed)": 26 files, this folder only. Pushed to `fork`; `git ls-remote` and local `HEAD` agree.
+- **Claude Code's own verification clone** (not the stranger run) into `C:\fpfc` at 15:15:30-15:16:39:
+  - `git clone --branch prathamesh-p-final-project …` gave `HEAD` 5c7e4262;
+  - Python 3.13.1;
+  - **389 tests OK**, verify_ledger PASS, claims 31/31, links 141 with 0 problems.
+  - The folder was left in place for Prathamesh to delete.
+- **ZIP 1:** `Downloads\Pathak_Prathamesh_INFO7375_FinalProject.zip`, made by `git archive --format=zip --prefix=final-project/` from `5c7e4262:fall-2026/prathamesh-p/final-project`.
+  - 10,309,246 bytes, 279 files, SHA-256 `9a37d609…615af`.
+  - Audited: no `__pycache__`, MP4, SEEDED raw copies, real `resume.json`, credential-like names or lock file; no home paths or NEU email addresses. The account name appears only in the README demo link.
+  - **Superseded** by the ZIP built from the next commit (F34).
+
+**F34. ~15:23-15:27: the demo link changed, and stale wording was fixed.**
+- **Link.** Prathamesh gave a new OneDrive sharing link (`/:v:/g/personal/…/IQBnDO8J…`). It replaces the 15:10 link (`/:v:/r/personal/…/Documents/…mp4?d=w09ef…`) in README.md, the only file that held the URL; PACKET and SIGNOFF point to the README. The new link also contains Prathamesh's Northeastern account name.
+- **Stale wording, found by searching every top-level .md** for "pending", "not yet", "still open", "not run yet", "Prathamesh to state", "blank" and "has NOT run". Fixed only where it was no longer true:
+  - ACTION-SURFACE-MAP: the reviewer row said "not yet"; now "yes, 15:32:22-15:35:09".
+  - BRIEF: "Not yet scored: the labels are pending"; now the held-out result and its limit.
+  - DATA-BOUNDARY: `LABELS-FINAL.json` "(not yet written)"; now "(written 2026-12-19 15:40:50)".
+  - FAILURE section 4 heading: "pending Prathamesh's review"; now "reviewed and run by Prathamesh".
+  - AUDIT-NOTE header: "The review in section 2 has NOT run"; now the order kept (predictions 15:31:54, then the review).
+  - AUDIT-NOTE: "left as written until Prathamesh's verdicts"; now "corrected after Prathamesh's verdicts … 15:47".
+  - PACKET "Still open in the packet: AUDIT-NOTE sections 1, 3 and 5 …"; now "nothing", with what was completed.
+  - SOURCES: seven log rows whose decision column said "pending". Each now says "pending at the time; …" plus when it was decided. The history is kept.
+- **Left unchanged, because still true:**
+  - the definition of the label "unknown" ("Not yet classified") and its PACKET quote;
+  - the README "Still open: nothing in the folder";
+  - the H11 "blank" display quirk;
+  - the inherited JS2 GATE.md wording;
+  - all FRICTIONAL history.
+
 ## Claude suggestions and their fate
 
 | When | Suggestion | Status |

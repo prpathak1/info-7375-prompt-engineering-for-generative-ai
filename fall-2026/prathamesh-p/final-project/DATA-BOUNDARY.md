@@ -23,7 +23,7 @@
 | `raw/2026-10-30/` … `raw/2026-12-13/` | public | JS1-JS5 board and posting captures | Kept until the grade is final (about 2026-12-31). | Delete the local file. **Committed copies stay in git history** (JS5 R-2). |
 | `raw/2026-12-19/` (live run, 15:14:29) | public | 6 responses plus the manifest | Same | Same |
 | `holdout/HOLDOUT-FINAL.json`, `LABEL-SHEET-FINAL.md` | public (IDs, titles, quoted lines) | The final held-out sample | Kept | Delete the file. Its sha256 is in FRICTIONAL F5. |
-| `holdout/LABELS-FINAL.json` (not yet written) | personal: Prathamesh's own judgments | The labels Prathamesh makes alone | Kept | Prathamesh deletes it |
+| `holdout/LABELS-FINAL.json` (written 2026-12-19 15:40:50) | personal: Prathamesh's own judgments | The labels Prathamesh makes alone | Kept | Prathamesh deletes it |
 | `holdout/HOLDOUT.json`, `holdout/LABELS.json`, `eval/EVAL-SET.json` | internal (on public postings) | JS3/JS5 dev labels and cases | Kept | Delete the file |
 | `proposals/`, `traces/`, `runs/*-<status>.json`, `out/EVAL-SET-REPORT.md` | internal | The agent's outputs | Kept as evidence | Delete the file |
 | `approvals/`, `runs/decisions.jsonl`, `out/decisions.jsonl` | **personal**: Prathamesh's name, decisions, statement and question | The REAL decision ledger and its two logs | Permanent (audit trail) | Prathamesh may delete. The gate then refuses at truth 2, because the ledger is broken. |

@@ -118,7 +118,7 @@ The same pattern works for `refuse`, `defer` (add `--defer-until <ISO time with 
 - **File:** `Pathak_Prathamesh_FinalProject_demo.mp4`. It is **kept out of git and out of the ZIP**.
 - **Length:** 4:30 (Prathamesh). `ffprobe` measures 273.1 s (4:33), checked by Claude Code on 2026-12-20. Under the 5-minute limit either way.
 - **SHA-256:** `bbf7e9cb7f1a6ba1e35eabcc905918f5d2bc5b2eeb9e8c7ee75f3b98efe6e7f9`. Given by Prathamesh, and re-computed by Claude Code from the file in Downloads on 2026-12-20: it matches.
-- **Link:** [Pathak_Prathamesh_FinalProject_demo.mp4 on Northeastern OneDrive](https://northeastern-my.sharepoint.com/:v:/r/personal/pathak_prat_northeastern_edu/Documents/Pathak_Prathamesh_FinalProject_demo.mp4?d=w09ef0c67a4f74443a7e2c09818940955&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=4d1jgH). Prathamesh's own account; viewing may require a Northeastern login.
+- **Link:** [Pathak_Prathamesh_FinalProject_demo.mp4 on Northeastern OneDrive](https://northeastern-my.sharepoint.com/:v:/g/personal/pathak_prat_northeastern_edu/IQBnDO8J96RDRKfiwJgYlAlVAdLZlhDdjhuAh5JCKx1cGOk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Urpgd6). Prathamesh's own account; viewing may require a Northeastern login.
 - **Provenance (as Prathamesh stated it):** recorded by Prathamesh and narrated in Prathamesh's own voice. The outline and script were drafted by Claude in claude.ai chat at Prathamesh's request.
 
 ## Packet and sign-off
