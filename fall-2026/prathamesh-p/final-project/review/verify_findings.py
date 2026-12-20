@@ -31,7 +31,7 @@ eg = _load("eval_gate", D / "eval_gate.py")
 agent = _load("agent", D / "agent.py")
 vl = _load("verify_ledger", D / "verify_ledger.py")
 tg = _load("test_gate", D / "tests" / "test_gate.py")
-eg_js5 = _load("eval_gate_js5", D.parent / "js5-gate-register-run" / "eval_gate.py")
+eg_js5 = _load("eval_gate_js5", D / "vendor" / "js5-gate-register-run" / "eval_gate.py")  # vendored JS5 copy (finding 6)
 T0 = tg.T0
 L = T0 + timedelta(minutes=10)
 

@@ -1,0 +1,21 @@
+# final-project/ copied ALONE to an empty scratch folder (no sibling js1-js5 folders), 2026-12-19 16:10 EST, after the finding-6 fix.
+# Copy made with: cp -r final-project <scratch>/final-project (git-ignored SEEDED raw copies and __pycache__ removed). Commands: unittest, dev_eval.py, check_claims.py, check_links.py.
+Ran 389 tests in 28.005s
+OK (skipped=1)
+dev_eval 2026-12-19T16:10:31-05:00  before=vendor/js5-gate-register-run/eval_gate.py  after=eval_gate.py
+  before: reaches me 6/30; fit/unsure dropped (costly) ['H02']; not_fit reaching me (cheap) ['H05', 'H14', 'H23', 'H24', 'H26']
+  deliberate failure cases: 8/8 behaved as expected
+[check_claims] live=31 unsupported=0 removed=0 -> CLAIM-GRAPH.md
+  PROBLEM PACKET.md: link [JS5 AUDIT-NOTE](../js5-gate-register-run/AUDIT-NOTE.md) -> file not found
+  PROBLEM PACKET.md: link [JS5 decision](../js5-gate-register-run/TRANSFER-REFLECTION.md) -> file not found
+[check_links] files=21 links=133 problems=9 -> FAIL
+# all 9 check_links problems:
+    PROBLEM BRIEF.md: link [JS1 CONTRACT](../js1-contract-and-watch/CONTRACT.md) -> file not found
+    PROBLEM BRIEF.md: link [JS5 BRIEF](../js5-gate-register-run/BRIEF.md) -> file not found
+    PROBLEM DATA-BOUNDARY.md: link [JS5 REGISTER](../js5-gate-register-run/REGISTER.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 BRIEF](../js5-gate-register-run/BRIEF.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 REGISTER](../js5-gate-register-run/REGISTER.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 map](../js5-gate-register-run/ACTION-SURFACE-MAP.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 FAILURE](../js5-gate-register-run/FAILURE.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 AUDIT-NOTE](../js5-gate-register-run/AUDIT-NOTE.md) -> file not found
+    PROBLEM PACKET.md: link [JS5 decision](../js5-gate-register-run/TRANSFER-REFLECTION.md) -> file not found

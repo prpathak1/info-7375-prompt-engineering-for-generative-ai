@@ -29,7 +29,7 @@ class TestFinding5RestoredPhrases(unittest.TestCase):
         self.assertEqual(r["verdict"], "skip")
 
     def test_every_js5_phrase_is_still_active(self):
-        js5 = (HERE.parent / "js5-gate-register-run" / "eval_gate.py").read_text(encoding="utf-8")
+        js5 = (HERE / "vendor" / "js5-gate-register-run" / "eval_gate.py").read_text(encoding="utf-8")  # vendored, finding 6
         block = js5.split("_EXCL = [")[1].split("]\n")[0]
         phrases = re.findall(r'r"([^"]+)"', block)
         self.assertGreaterEqual(len(phrases), 16)

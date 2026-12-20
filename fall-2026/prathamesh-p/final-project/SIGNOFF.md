@@ -3,7 +3,7 @@
 > Drafted by Claude Code, 2026-12-19 15:52 EST.
 > - **From the files, by Claude Code:** the structure, the "Checked" rows and the "what" columns of the driver's-seat table.
 > - **Prathamesh's:** the "Not checked" and "Not claiming" items. They are listed as Prathamesh asked for them, in Prathamesh's message of 15:51:28 (drafted by Claude in claude.ai chat; approved by Prathamesh).
-> - **The decision at the bottom is BLANK until Prathamesh signs or withholds.**
+> - **The decision at the bottom is Prathamesh's**, recorded 2026-12-20 15:08:43 EST (time from `date` when Prathamesh's message arrived).
 >
 > Packet index: [PACKET.md](PACKET.md).
 
@@ -23,10 +23,12 @@ Each row was re-checked from the files.
 | Claims are traced to evidence | `python -I check_claims.py` | all live claims supported, each typed (code inspection / program output / model output / human observation) | [CLAIM-GRAPH.md](CLAIM-GRAPH.md) |
 | Packet links and quotes | `python -I check_links.py` | PASS. This is a path-and-quote check, not a reading. | `demo/` (latest check output) |
 | Privacy | email-address check on the top-level documents (claim F14); user-path scan before commit | none found | FRICTIONAL, the commit entry |
+| Clean-clone run | Prathamesh, in a real CMD window, on `d534cfb2` | every README step matched | [STRANGER-RUN.md](STRANGER-RUN.md) |
+| Demo | recorded and narrated by Prathamesh; SHA-256 re-computed from the file | `Pathak_Prathamesh_FinalProject_demo.mp4`, 4:30 (ffprobe: 273.1 s), SHA-256 `bbf7e9cb…e6e7f9` (matches); link in the README | [README.md](README.md#demo) |
 
 ## Not checked (Prathamesh's list)
 
-1. The fresh-clone run: the README commands have not been run from a clean clone yet.
+1. A fresh-clone run of the final version. The clean clone was run by Prathamesh on commit `d534cfb2`, and every step matched (STRANGER-RUN.md). The later changes (the vendored JS5 evaluator, the README and the sign-off) were checked in the working folder and in a folder-alone copy (`demo/49`), not in a new clean clone. No stranger ran it.
 2. F8 (release-file archiving; `verify_release` ignores `approvals/`).
 3. Review findings 6, 7 and 8, and the rest of 10:
    - one live run a day;
@@ -68,7 +70,8 @@ Each row was re-checked from the files.
 
 ## Decision
 
-- **Signed / Withheld:** ______
-- **By:** ______
-- **When (from `date`):** ______
-- **Reasons, or conditions to sign:** ______
+- **Signed.**
+- **By:** Prathamesh.
+- **Statement (verbatim):** "I have read README.md and SIGNOFF.md and I stand behind them. Signed, Prathamesh, 2026-12-19"
+- **When:** Prathamesh dated it 2026-12-19. Claude Code recorded 2026-12-20 15:08:43 EST (time from `date` when Prathamesh's message arrived).
+- **Recorded with it:** the demo details (README), and the reworded "Not checked" item 1 above, in Prathamesh's terms.

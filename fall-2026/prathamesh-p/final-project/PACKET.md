@@ -24,7 +24,8 @@
 - [FRICTIONAL.md](FRICTIONAL.md)
 - [SOURCES.md](SOURCES.md)
 - [LABEL-SHEET-FINAL.md](LABEL-SHEET-FINAL.md)
-- SIGNOFF.md, not written yet
+- [SIGNOFF.md](SIGNOFF.md) (signed)
+- Demo: `Pathak_Prathamesh_FinalProject_demo.mp4`, 4:30, SHA-256 `bbf7e9cb7f1a6ba1e35eabcc905918f5d2bc5b2eeb9e8c7ee75f3b98efe6e7f9`. Kept out of git; the link is in [README.md](README.md#demo)
 
 **Still open in the packet:**
 - AUDIT-NOTE sections 1, 3 and 5 (sheet G and the review).

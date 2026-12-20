@@ -1,6 +1,9 @@
 """dev_eval.py: the DEVELOPMENT evaluation (FINAL-GATE D-15, D-17). Offline. Never reads holdout/HOLDOUT-FINAL.json.
 
-  python -I dev_eval.py [--js5 ../js5-gate-register-run]
+  python -I dev_eval.py [--js5-eval vendor/js5-gate-register-run/eval_gate.py]
+
+The "before" evaluator is the vendored JS5 copy (vendor/README.md, sha256 in vendor/SHA256SUMS), so this runs from
+final-project/ alone (ZIP), not only inside the full repository (Prathamesh's clean-clone finding 6, 2026-12-19).
 
 Part 1: the JS3 holdout H01-H30, now DEV (already scored in JS3; FRICTIONAL F4), evaluated by eval_gate before the
         fixes (the JS5 copy, read-only) and after (this folder), against holdout/LABELS.json. "Reaches me" = pass or
@@ -19,6 +22,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+JS5_EVAL = HERE / "vendor" / "js5-gate-register-run" / "eval_gate.py"
 
 
 def load_as(name, path):
@@ -186,14 +190,14 @@ def part2(eg, gate, agent):
 
 def main(argv=None):
     ap = argparse.ArgumentParser()
-    ap.add_argument("--js5", default=str(HERE.parent / "js5-gate-register-run"))
+    ap.add_argument("--js5-eval", default=str(JS5_EVAL))
     a = ap.parse_args(argv)
     sys.path.insert(0, str(HERE))
     eg_after = load_as("eval_gate", HERE / "eval_gate.py")
-    eg_before = load_as("eval_gate_js5", Path(a.js5) / "eval_gate.py")
+    eg_before = load_as("eval_gate_js5", Path(a.js5_eval))
     gate = load_as("gate", HERE / "gate.py")
     agent = load_as("agent", HERE / "agent.py")
-    print(f"dev_eval {datetime.now().astimezone().isoformat(timespec='seconds')}  before={Path(a.js5).name}/eval_gate.py  after=final-project/eval_gate.py")
+    print(f"dev_eval {datetime.now().astimezone().isoformat(timespec='seconds')}  before={Path(a.js5_eval).relative_to(HERE).as_posix() if Path(a.js5_eval).resolve().is_relative_to(HERE) else a.js5_eval}  after=eval_gate.py")
     part1(eg_before, eg_after)
     return 0 if part2(eg_after, gate, agent) else 1
 

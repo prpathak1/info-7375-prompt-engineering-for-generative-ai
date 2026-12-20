@@ -271,6 +271,47 @@ Facts only, each with a time from `date` (EST) and the file that shows it. Claud
   - claims 31/31 (`demo/45`);
   - links 133, 0 problems (`demo/46`), after fixing one anchor in ARTIFACT.md that pointed at the README's old heading.
 
+**F30. 15:59:14-15:59:24: committed and pushed** (authorized by Prathamesh, 15:51:28).
+- Commit `d534cfb2e402193eed3d662e5f722741449e05b0`, "Final project: Honest Shortlist (pre stranger-run and demo)", on `prathamesh-p-final-project`: 264 files, all under `fall-2026/prathamesh-p/final-project/`.
+- The untracked `final-project-film*/` folders were not added.
+- Pushed to `fork` (`github.com/prpathak1/…`). `git ls-remote fork refs/heads/prathamesh-p-final-project` returned `d534cfb2…05b0`, the same as local `HEAD`.
+- Git warned that it stores some text files with LF where the working copy has CRLF. The byte-exact evidence folders are marked `-text`. Code hashes recorded in proposals can therefore differ on another machine (the README says so).
+- This entry was written after the commit, so it is not in `d534cfb2`. It goes in the next commit.
+
+**F31. About 16:03-16:12: Prathamesh's clean-clone run, and the changes it led to.**
+- **Run.** Prathamesh ran it personally in a real CMD window on `C:\strangerfc`, commit `d534cfb2`, at about 16:03-16:08, without Claude Code. Every README step matched: 385 OK in 21.9 s; replay `awaiting_human`; check REFUSED at truth 2; verify_ledger PASS; 20/20; 8/8; the scorer refused; claims 31/31; links 0 problems.
+- **No stranger was available.** That is recorded, together with the limit that the builder knows what to expect (STRANGER-RUN.md).
+- **Findings and changes:**
+  1. Clone size about 927 MB: README warning added. The shallow-clone suggestion is marked "not measured".
+  2. Many expected FAIL, REFUSED and ConfigRefused lines appear during the tests: README now says all are expected if the run ends with `OK`.
+  3. Replay fingerprint `da2e8568…` (clone) vs `8d343d96…` (working folder): recorded as observed.
+  4. H11's dash shows as a blank in CMD: noted in the README as a display quirk.
+  5. "Access is denied" came from Prathamesh's own command, not a README step: no change.
+  6. **The ZIP holds `final-project/` alone, but `dev_eval.py`, `tests/test_review_fixes.py` and `review/verify_findings.py` read `../js5-gate-register-run/`.**
+     - Red: `tests/test_folder_alone.py`, 4 tests (`demo/47`).
+     - JS5's `eval_gate.py` was vendored to `vendor/js5-gate-register-run/eval_gate.py`. Its sha256 `75a53603…612e` equals the blob at commit `70d74ca` (checked with `git show`). It is recorded in `vendor/SHA256SUMS` and `vendor/README.md`, and `vendor/**` is byte-exact.
+     - The three readers were repointed. Green: `demo/48`.
+- **Folder-alone proof, 16:10** (`demo/49`): `final-project/` was copied into an empty scratch folder.
+  - suite `Ran 389 tests … OK (skipped=1)`;
+  - `dev_eval` 8/8;
+  - claims 31/31;
+  - **check_links: 9 problems**, all links into `../js1-contract-and-watch/` and `../js5-gate-register-run/` packet documents. Not changed: the README now states that check_links needs the full clone.
+- **Not re-tested:** the changes after `d534cfb2` have not run in a new clean clone.
+
+## Sunday 2026-12-20
+
+**F32. 15:08:43, then re-sent ~15:10: the demo and the sign-off.**
+- **Demo.** Prathamesh recorded and narrated it personally; the outline and script were drafted by Claude in claude.ai chat, as Prathamesh stated. File: `Pathak_Prathamesh_FinalProject_demo.mp4` (99,716,152 bytes, in Downloads; kept out of git and the ZIP).
+  - SHA-256 given by Prathamesh: `bbf7e9cb…e6e7f9`. **Re-computed by Claude Code from the file: it matches.**
+  - Prathamesh's first message at 15:08 left two template fields unfilled ("M:SS" and "PASTE THE LINK"). Claude Code measured the length with `ffprobe` (273.1 s) and marked the link "not yet provided". It did not invent one.
+  - Prathamesh then stopped that step and re-sent the message with **Length 4:30** and the **OneDrive link**. Both are recorded as given. The README also notes the `ffprobe` measurement (273.1 s = 4:33).
+  - **The link contains Prathamesh's Northeastern account name** (not repeated here). It is in the README because Prathamesh asked for it there. Viewing it may require a Northeastern login.
+- **Sign-off.** Recorded verbatim in SIGNOFF.md: "I have read README.md and SIGNOFF.md and I stand behind them. Signed, Prathamesh, 2026-12-19". The README header and the PACKET no longer say "not yet signed".
+  - "Not checked" item 1 is reworded as Prathamesh asked: the clean clone was run by Prathamesh on `d534cfb2`; the later changes were checked in the working folder and a folder-alone copy, not a new clean clone.
+  - New Checked rows: clean-clone run, demo.
+- **A run record that I did not make:** `runs/20261220T145637-24ee5e-awaiting_human.json`, plus its trace. It is a replay at 14:56 today with fingerprint `8d343d96…` (the proposal already existed), most likely run during the demo recording. Kept as evidence.
+- **Housekeeping.** `review/verify_findings.py` had been rewritten with CRLF line endings by my 16:09 edit. Because `review/**` is stored byte-exact, that showed as a whole-file diff. It is converted back to LF; the content is unchanged.
+
 ## Claude suggestions and their fate
 
 | When | Suggestion | Status |

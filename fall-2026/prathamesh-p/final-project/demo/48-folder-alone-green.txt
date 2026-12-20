@@ -1,0 +1,9 @@
+test_dev_eval_default_points_inside_this_folder (test_folder_alone.TestFolderAlone.test_dev_eval_default_points_inside_this_folder) ... ok
+test_no_script_or_test_reads_the_sibling_js5_folder (test_folder_alone.TestFolderAlone.test_no_script_or_test_reads_the_sibling_js5_folder) ... ok
+test_vendored_copy_equals_the_js5_original_when_present (test_folder_alone.TestFolderAlone.test_vendored_copy_equals_the_js5_original_when_present) ... ok
+test_vendored_js5_evaluator_exists_with_recorded_sha256 (test_folder_alone.TestFolderAlone.test_vendored_js5_evaluator_exists_with_recorded_sha256) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.015s
+
+OK

@@ -20,6 +20,10 @@
 - Python 3.13.1, standard library only. Windows 11, Git Bash.
 - Claude Code 2.1.353, model `claude-opus-5-5` (Opus 5.5).
 
+## Vendored copies
+
+- `vendor/js5-gate-register-run/eval_gate.py`: Prathamesh's own JS5 file, from commit `70d74ca`, copied unchanged (sha256 in `vendor/SHA256SUMS`). It lets `dev_eval.py` run from this folder alone.
+
 ## Third-party licenses
 - None. There are no third-party packages. Job-posting text belongs to the employers and is stored only as raw evidence of what the public API returned.
 
@@ -31,6 +35,8 @@
 - 15:19:33: REAL gate decision: escalated the live proposal `0fe6dd47…` to the DSO, with Prathamesh's own statement and question.
 - 15:31:54: review predictions (drafted by Claude in claude.ai chat; adopted).
 - 15:51:28: the October-change line, the delegation section, the NARROW decision, the Not-checked and Not-claiming lists, and authorization to commit and push (drafted by Claude in claude.ai chat; approved).
+- 2026-12-20: recorded and narrated the demo (the outline and script were drafted by Claude in claude.ai chat); signed the sign-off.
+- ~16:03-16:08: Prathamesh's own clean-clone run in CMD (commit `d534cfb2`) and its 6 findings.
 - 15:40:50: the 30 held-out labels, made alone with no Claude drafting; the review verdicts, the Gap Account and the fix choices (drafted by Claude in claude.ai chat; approved).
 
 ## Claude's contributions (dated)
@@ -47,5 +53,7 @@
 | 2026-12-19 15:32:22-15:35:09 | Fresh `claude -p`, claude-opus-5-5, tools off, no context | Reviewed 6 files; 10 findings; US$0.68 | Verdicts pending |
 | 2026-12-19 15:40-15:48 | Claude Code, Opus 5.5 | Recorded the labels (verbatim) and verdicts; finding 5 fixed test-first; `score_holdout_final.py` and the single scoring run (15:42:33); findings 1-4, 9 and part of 10 fixed test-first; three tests updated; packet corrections; claims and links | Labels: Prathamesh's own. Verdicts and fix choices: Prathamesh (drafted in claude.ai chat). Sign-off pending |
 | 2026-12-19 15:51-15:58 | Claude Code, Opus 5.5 | Recorded Prathamesh's README and TRANSFER text; drafted SIGNOFF (decision blank); README for bash/CMD with expected outputs; `.gitattributes`; privacy redaction; pre-commit checks; the commit and push (authorized 15:51:28) | Sign-off pending |
+| 2026-12-19 16:09-16:13 | Claude Code, Opus 5.5 | Recorded Prathamesh's clean-clone run in STRANGER-RUN.md; README changes for findings 1-4; finding 6 fixed test-first (vendored JS5 evaluator); folder-alone proof run | Prathamesh ran the clean clone personally |
+| 2026-12-20 15:08-15:20 | Claude Code, Opus 5.5 | Recorded the sign-off and the demo details (re-computed the SHA-256, measured the length); final checks; the commit, push, verification clone and ZIP (authorized 15:08:43) | **Signed by Prathamesh**: "I have read README.md and SIGNOFF.md and I stand behind them. Signed, Prathamesh, 2026-12-19" |
 
 Prathamesh remains responsible for every claim in this folder.
